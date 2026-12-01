@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameBoard : MonoBehaviour
 {
@@ -158,7 +159,8 @@ public class GameBoard : MonoBehaviour
     }
 
 void EndGame(){
-            UnityEditor.EditorApplication.isPlaying = false;
+            //UnityEditor.EditorApplication.isPlaying = false;
+            SceneManager.LoadScene("YouWinMenu");
         }  
     void ATileGotFlipped(fliptiledown ftd)
     {
@@ -175,7 +177,7 @@ void EndGame(){
             audioSource.Play();
             Debug.Log("You Win!");
             Debug.Log("Thanks for playing!");
-            Invoke("EndGame", 1.7f);
+            Invoke("EndGame", 1.7f); //calls the function EndGame listed a little bit above after 1.7 seconds.
         }
         else
         {

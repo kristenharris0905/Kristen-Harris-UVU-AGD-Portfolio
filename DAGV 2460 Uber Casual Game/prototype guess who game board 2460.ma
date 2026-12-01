@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: prototype guess who game board 2460.ma
-//Last modified: Mon, Nov 30, 2026 09:56:11 PM
+//Last modified: Tue, Dec 01, 2026 12:01:11 AM
 //Codeset: 1252
 requires maya "2026";
 requires "stereoCamera" "10.0";
@@ -11,18 +11,18 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26200)";
-fileInfo "UUID" "01FF953F-4CCD-DFCD-DEA5-7C991CEA4294";
+fileInfo "UUID" "C8761B0E-42A1-979E-87D3-FBA450BA0414";
 createNode transform -s -n "persp";
 	rename -uid "93B104B7-4A99-DEC7-4B44-59A273968CCC";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -0.77491034647941626 9.6658810841368474 21.278544693767088 ;
-	setAttr ".r" -type "double3" -25.200000000028627 358.3999999999848 0 ;
+	setAttr ".t" -type "double3" 15.469937936573055 14.61797464734709 10.635653627492148 ;
+	setAttr ".r" -type "double3" -38.40000000002442 415.99999999993776 0 ;
 	setAttr ".rpt" -type "double3" -1.1586214280068383e-16 -2.7883860358830498e-16 -1.5379128803958702e-17 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "639B20EF-4256-9620-C965-8888A3D48157";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 18.783881488974352;
+	setAttr ".coi" 19.82045416939431;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -107,13 +107,13 @@ createNode mesh -n "player_tile_Shape1" -p "player_tile_1";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
 	setAttr ".pv" -type "double2" 0.13618013184168376 0.19513034820556641 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.20206708 0.65148687
-		 0.27236027 7.7415025e-05 0.40980232 0.6519798 0.38768873 0.65148628 0.20377424 0.65148616
-		 0.36537686 0.65148628 0.41190881 0.8111968 0.36299053 0.89031076 0.43181041 0.6519804
-		 0.36537686 0.86451626 0.38990024 0.6519798 0.41190836 0.6519804 0.38768873 0.86451626
-		 0.20377424 0.89031076 0.00056382711 7.7415025e-05 0.36299053 0.65148616 0.27236027
-		 0.3902607 0.00056382711 0.3902607 0.18491006 0.65148687 0.4318108 0.8111968 0.38990024
-		 0.81119597 0.18491006 0.92852163 0.40980232 0.81119597 0.20206708 0.92852163;
+	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.28314042 0.68770146
+		 0.32123041 0.75256306 0.24343888 0.72949332 0.028804682 0.71352631 0.21964802 0.72949332
+		 0.34318906 0.93142664 0.19857544 0.96818268 0.36440998 0.76165569 0.21964802 0.95664495
+		 0.30000901 0.75256306 0.34318858 0.76165569 0.24343888 0.95664495 0.028804682 0.96818268
+		 0.19857544 0.71352631 0.26484603 0.68770146 0.36441031 0.93142664 0.30000901 0.92233306
+		 0.26484603 0.98310071 0.32123041 0.92233306 0.28314042 0.98310071 0.27334538 0 0
+		 0 0.27334538 0.38944951 0 0.38944951;
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcol" yes;
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
@@ -125,26 +125,20 @@ createNode mesh -n "player_tile_Shape1" -p "player_tile_1";
 		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
 	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
 		f 4 0 5 -2 -5
-		mu 0 4 14 1 16 17
+		mu 0 4 21 20 22 23
 		f 4 1 7 -3 -7
-		mu 0 4 2 22 20 10
+		mu 0 4 1 18 16 9
 		f 4 2 9 -4 -9
-		mu 0 4 4 15 7 13
+		mu 0 4 3 13 6 12
 		f 4 3 11 -1 -11
-		mu 0 4 6 11 8 19
+		mu 0 4 5 10 7 15
 		f 4 -12 -10 -8 -6
-		mu 0 4 12 9 5 3
+		mu 0 4 11 8 4 2
 		f 4 10 4 6 8
-		mu 0 4 18 0 23 21;
+		mu 0 4 14 0 19 17;
 	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 6 
-		0 0 
-		2 0 
-		3 0 
-		5 0 
-		6 0 
-		10 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "player_tile_2";
 	rename -uid "68D106A2-43A2-360E-E8F4-E5A3AFA67277";
@@ -175,13 +169,13 @@ createNode mesh -n "player_tile_Shape2" -p "player_tile_2";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
 	setAttr ".pv" -type "double2" 0.13549764375784434 0.19388407468795776 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.28193796 0.6232245
-		 0.29641542 0.6963917 0.28953612 0.69682109 0.28273734 0.62322366 0.28273734 0.69682109
-		 0.29733017 0.74490809 0.33125317 0.69599748 0.30339453 0.69639218 0.28273734 0.76173484
-		 0.29035091 0.6963917 0.29733002 0.69639218 0.28953612 0.76173484 0.28273734 0.69599748
-		 0.33125317 0.62322366 0.27670991 0.6232245 0.30339462 0.74490809 0.29035091 0.7449075
-		 0.27670991 0.7076416 0.29641542 0.7449075 0.28193796 0.7076416 0.27099529 0 -1.5716068e-09
-		 0 0.27099529 0.38776815 -1.5716068e-09 0.38776815;
+	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.28314042 0.68770146
+		 0.32123041 0.75256306 0.24343888 0.72949332 0.028804682 0.71352631 0.21964802 0.72949332
+		 0.34318906 0.93142664 0.19857544 0.96818268 0.36440998 0.76165569 0.21964802 0.95664495
+		 0.30000901 0.75256306 0.34318858 0.76165569 0.24343888 0.95664495 0.028804682 0.96818268
+		 0.19857544 0.71352631 0.26484603 0.68770146 0.36441031 0.93142664 0.30000901 0.92233306
+		 0.26484603 0.98310071 0.32123041 0.92233306 0.28314042 0.98310071 0.27334538 0 0
+		 0 0.27334538 0.38944951 0 0.38944951;
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcol" yes;
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
@@ -238,13 +232,13 @@ createNode mesh -n "player_tile_Shape3" -p "player_tile_3";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
 	setAttr ".pv" -type "double2" 0.21506153419613838 0.3073638491332531 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.089569695 0.68751121
-		 0.26861659 0.53988791 0.25879955 0.68751061 0.2149822 0.68751049 0.25200078 0.68751061
-		 0.2985324 0.58840442 0.26349801 0.7602843 0.30459675 0.5398885 0.25200078 0.75242436
-		 0.26255208 0.53988791 0.29853225 0.5398885 0.25879955 0.75242436 0.2149822 0.7602843
-		 0.26349801 0.68751049 0.084341653 0.68751121 0.30459684 0.58840442 0.26255208 0.5884037
-		 0.084341653 0.77192819 0.26861659 0.5884037 0.089569695 0.77192819 0.27099529 0 0
-		 0 0.27099529 0.38776815 0 0.38776815;
+	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.28314042 0.68770146
+		 0.32123041 0.75256306 0.24343888 0.72949332 0.028804682 0.71352631 0.21964802 0.72949332
+		 0.34318906 0.93142664 0.19857544 0.96818268 0.36440998 0.76165569 0.21964802 0.95664495
+		 0.30000901 0.75256306 0.34318858 0.76165569 0.24343888 0.95664495 0.028804682 0.96818268
+		 0.19857544 0.71352631 0.26484603 0.68770146 0.36441031 0.93142664 0.30000901 0.92233306
+		 0.26484603 0.98310071 0.32123041 0.92233306 0.28314042 0.98310071 0.27334538 0 0
+		 0 0.27334538 0.38944951 0 0.38944951;
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcol" yes;
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
@@ -301,15 +295,15 @@ createNode mesh -n "player_tile_Shape4" -p "player_tile_4";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
 	setAttr ".gtag[6].gtagnm" -type "string" "transferAttributes16";
 	setAttr ".gtag[6].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".pv" -type "double2" 0.13977270572691269 0.64652721445734906 ;
+	setAttr ".pv" -type "double2" 0.35379944741725922 0.84654116630554199 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.36875778 0.71521866
-		 0.10040429 0.5826807 0.13442291 0.71521711 0.16197294 0.66326225 0.11652882 0.71521711
-		 0.17914131 0.71037376 0.28966436 0.85479957 0.19510242 0.58268225 0.11652882 0.88606715
-		 0.084442765 0.5826807 0.17914096 0.58268225 0.13442291 0.88606715 0.16197294 0.85479957
-		 0.28966436 0.66326225 0.35499781 0.71521866 0.19510266 0.71037376 0.084442765 0.71037209
-		 0.35499781 0.93740052 0.10040429 0.71037209 0.36875778 0.93740052 0.27099529 0 0
-		 0 0.27099529 0.38776815 0 0.38776815;
+	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.28314042 0.68770146
+		 0.32123041 0.75256306 0.24343888 0.72949332 0.028804682 0.71352631 0.21964802 0.72949332
+		 0.34318906 0.93142664 0.19857544 0.96818268 0.36440998 0.76165569 0.21964802 0.95664495
+		 0.30000901 0.75256306 0.34318858 0.76165569 0.24343888 0.95664495 0.028804682 0.96818268
+		 0.19857544 0.71352631 0.26484603 0.68770146 0.36441031 0.93142664 0.30000901 0.92233306
+		 0.26484603 0.98310071 0.32123041 0.92233306 0.28314042 0.98310071 0.27334538 0 0
+		 0 0.27334538 0.38944951 0 0.38944951;
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcol" yes;
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
@@ -366,13 +360,13 @@ createNode mesh -n "player_tile_Shape5" -p "player_tile_5";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
 	setAttr ".pv" -type "double2" 0.25807623448917671 0.73420470854938635 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.089569695 0.68751121
-		 0.26861659 0.53988791 0.25879955 0.68751061 0.2149822 0.68751049 0.25200078 0.68751061
-		 0.2985324 0.58840442 0.26349801 0.7602843 0.30459675 0.5398885 0.25200078 0.75242436
-		 0.26255208 0.53988791 0.29853225 0.5398885 0.25879955 0.75242436 0.2149822 0.7602843
-		 0.26349801 0.68751049 0.084341653 0.68751121 0.30459684 0.58840442 0.26255208 0.5884037
-		 0.084341653 0.77192819 0.26861659 0.5884037 0.089569695 0.77192819 0.27099529 0 0
-		 0 0.27099529 0.38776815 0 0.38776815;
+	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.28314042 0.68770146
+		 0.32123041 0.75256306 0.24343888 0.72949332 0.028804682 0.71352631 0.21964802 0.72949332
+		 0.34318906 0.93142664 0.19857544 0.96818268 0.36440998 0.76165569 0.21964802 0.95664495
+		 0.30000901 0.75256306 0.34318858 0.76165569 0.24343888 0.95664495 0.028804682 0.96818268
+		 0.19857544 0.71352631 0.26484603 0.68770146 0.36441031 0.93142664 0.30000901 0.92233306
+		 0.26484603 0.98310071 0.32123041 0.92233306 0.28314042 0.98310071 0.27334538 0 0
+		 0 0.27334538 0.38944951 0 0.38944951;
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcol" yes;
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
@@ -429,13 +423,13 @@ createNode mesh -n "player_tile_Shape6" -p "player_tile_6";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
 	setAttr ".pv" -type "double2" -0.11870285868644714 0.28511520475149155 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.089569695 0.68751121
-		 0.26861659 0.53988791 0.25879955 0.68751061 0.2149822 0.68751049 0.25200078 0.68751061
-		 0.2985324 0.58840442 0.26349801 0.7602843 0.30459675 0.5398885 0.25200078 0.75242436
-		 0.26255208 0.53988791 0.29853225 0.5398885 0.25879955 0.75242436 0.2149822 0.7602843
-		 0.26349801 0.68751049 0.084341653 0.68751121 0.30459684 0.58840442 0.26255208 0.5884037
-		 0.084341653 0.77192819 0.26861659 0.5884037 0.089569695 0.77192819 0.27099529 0 0
-		 0 0.27099529 0.38776815 0 0.38776815;
+	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.28314042 0.68770146
+		 0.32123041 0.75256306 0.24343888 0.72949332 0.028804682 0.71352631 0.21964802 0.72949332
+		 0.34318906 0.93142664 0.19857544 0.96818268 0.36440998 0.76165569 0.21964802 0.95664495
+		 0.30000901 0.75256306 0.34318858 0.76165569 0.24343888 0.95664495 0.028804682 0.96818268
+		 0.19857544 0.71352631 0.26484603 0.68770146 0.36441031 0.93142664 0.30000901 0.92233306
+		 0.26484603 0.98310071 0.32123041 0.92233306 0.28314042 0.98310071 0.27334538 0 0
+		 0 0.27334538 0.38944951 0 0.38944951;
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcol" yes;
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
@@ -490,15 +484,15 @@ createNode mesh -n "com_tile_1Shape" -p "com_tile_1";
 	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
 	setAttr ".gtag[5].gtagnm" -type "string" "top";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".pv" -type "double2" 0.8040857280836633 0.78399701551002066 ;
+	setAttr ".pv" -type "double2" 0.81240609288215637 0.26730000972747803 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.91492701 0.56042552
-		 0.9370904 0.58448994 0.83565259 0.55817258 0.79309738 0.55722284 0.6695388 0.5687477
-		 0.75016057 0.55722284 0.8397063 0.86456883 0.93232524 0.96292746 0.87800485 0.55817366
-		 0.75016057 0.96717638 0.79735315 0.55817258 0.83970547 0.55817378 0.79309738 0.96717638
-		 0.6695388 0.96292746 0.67108107 0.58448994 0.93232524 0.5687477 0.9370904 0.98350406
-		 0.67108107 0.98350406 0.88915467 0.56042552 0.87800562 0.86456883 0.79735315 0.86456728
-		 0.88915467 0.97657043 0.83565259 0.86456728 0.91492701 0.97657043;
+	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.9240185 0.05736208
+		 0.94618189 0.081426501 0.84474409 0.055109143 0.80218887 0.054159403 0.67863029 0.065684259
+		 0.75925207 0.054159403 0.8487978 0.36150539 0.94141674 0.45986402 0.88709635 0.055110216
+		 0.75925207 0.46411294 0.80644464 0.055109143 0.84879696 0.055110335 0.80218887 0.46411294
+		 0.67863029 0.45986402 0.68017256 0.081426501 0.94141674 0.065684259 0.94618189 0.48044062
+		 0.68017256 0.48044062 0.89824617 0.05736208 0.88709712 0.36150539 0.80644464 0.36150384
+		 0.89824617 0.47350699 0.84474409 0.36150384 0.9240185 0.47350699;
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcol" yes;
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
@@ -540,6 +534,20 @@ createNode mesh -n "com_tile_Shape2" -p "com_tile_2";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.79278917801652149 0.7375521230422375 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcol" yes;
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr ".dr" 1;
+createNode mesh -n "com_tile_Shape2Orig" -p "com_tile_2";
+	rename -uid "6242F4C9-4A65-0BF5-7A8A-31AA7005EF75";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
@@ -553,7 +561,6 @@ createNode mesh -n "com_tile_Shape2" -p "com_tile_2";
 	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
 	setAttr ".gtag[5].gtagnm" -type "string" "top";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".pv" -type "double2" 0.79278917801652149 0.7375521230422375 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.70121849 0.59598833
 		 0.73682845 0.56148243 0.93939674 0.59655356 0.91404247 0.59598768 0.70317578 0.59598756
@@ -588,7 +595,6 @@ createNode mesh -n "com_tile_Shape2" -p "com_tile_2";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-	setAttr ".dr" 1;
 createNode transform -n "com_tile_3";
 	rename -uid "297C4E1B-4BDE-9C25-6B61-DDB0B387227E";
 	setAttr ".t" -type "double3" -3 1.7499999081305531 -1.5 ;
@@ -603,6 +609,19 @@ createNode mesh -n "com_tile_Shape3" -p "com_tile_3";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcol" yes;
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr ".dr" 1;
+createNode mesh -n "com_tile_Shape3Orig" -p "com_tile_3";
+	rename -uid "BE100509-4DA9-2EAC-4C9F-1C972AB9D54B";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
@@ -650,7 +669,6 @@ createNode mesh -n "com_tile_Shape3" -p "com_tile_3";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-	setAttr ".dr" 1;
 createNode transform -n "com_tile_4";
 	rename -uid "21DBB54F-444E-C004-46C2-47AD0DE3F60C";
 	setAttr ".t" -type "double3" 3 1.7499999081305531 -5.5 ;
@@ -665,6 +683,19 @@ createNode mesh -n "com_tile_Shape4" -p "com_tile_4";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcol" yes;
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr ".dr" 1;
+createNode mesh -n "com_tile_Shape4Orig" -p "com_tile_4";
+	rename -uid "057BE3E8-4941-4D5B-0CBE-7DBEC5861D1A";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
@@ -712,7 +743,6 @@ createNode mesh -n "com_tile_Shape4" -p "com_tile_4";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-	setAttr ".dr" 1;
 createNode transform -n "com_tile_5";
 	rename -uid "61E69142-41C0-4B97-1923-DDB5C35594DC";
 	setAttr ".t" -type "double3" 0 1.7499999081305531 -5.5 ;
@@ -727,66 +757,17 @@ createNode mesh -n "com_tile_Shape5" -p "com_tile_5";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.70121849 0.59598833
-		 0.73682845 0.56148243 0.93939674 0.59655356 0.91404247 0.59598768 0.70317578 0.59598756
-		 0.88846099 0.59598768 0.94181192 0.77910334 0.88572478 0.86981124 0.96463013 0.59655428
-		 0.88846099 0.84023654 0.91657805 0.59655356 0.94181138 0.59655428 0.91404247 0.84023654
-		 0.70317578 0.86981124 0.62094784 0.56148243 0.88572478 0.59598756 0.73682845 0.73530316
-		 0.62094784 0.73530316 0.68154728 0.59598833 0.9646306 0.77910334 0.91657805 0.77910244
-		 0.68154728 0.91362178 0.93939674 0.77910244 0.70121849 0.91362178;
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcol" yes;
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 14 1 16 17
-		f 4 1 7 -3 -7
-		mu 0 4 2 22 20 10
-		f 4 2 9 -4 -9
-		mu 0 4 4 15 7 13
-		f 4 3 11 -1 -11
-		mu 0 4 6 11 8 19
-		f 4 -12 -10 -8 -6
-		mu 0 4 12 9 5 3
-		f 4 10 4 6 8
-		mu 0 4 18 0 23 21;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dr" 1;
-createNode transform -n "com_tile_6";
-	rename -uid "2593A2C1-4A46-ABDD-ED87-1685A9EBFE97";
-	setAttr ".t" -type "double3" -3 1.7499999081305531 -5.5 ;
-	setAttr ".r" -type "double3" -194.99999999999898 0 180 ;
-	setAttr ".s" -type "double3" 2 3 0.25 ;
-	setAttr ".rp" -type "double3" 0 -1.4999999677351972 0.12499990056738425 ;
-	setAttr ".rpt" -type "double3" -1.3114509478384677e-15 0.073170703817919236 -0.010947608408333864 ;
-	setAttr ".sp" -type "double3" 0 -0.49999998924506778 0.49999960226953699 ;
-	setAttr ".spt" -type "double3" 0 -0.99999997849011357 -0.37499970170215274 ;
-createNode mesh -n "com_tile_Shape6" -p "com_tile_6";
-	rename -uid "84568906-4AB5-08B6-7414-D48230016AA2";
+createNode mesh -n "com_tile_Shape5Orig" -p "com_tile_5";
+	rename -uid "12B96E27-40B2-4453-D88A-1A8F97D850D5";
 	setAttr -k off ".v";
+	setAttr ".io" yes;
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
 	setAttr -s 6 ".gtag";
@@ -836,7 +817,80 @@ createNode mesh -n "com_tile_Shape6" -p "com_tile_6";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "com_tile_6";
+	rename -uid "2593A2C1-4A46-ABDD-ED87-1685A9EBFE97";
+	setAttr ".t" -type "double3" -3 1.7499999081305531 -5.5 ;
+	setAttr ".r" -type "double3" -194.99999999999898 0 180 ;
+	setAttr ".s" -type "double3" 2 3 0.25 ;
+	setAttr ".rp" -type "double3" 0 -1.4999999677351972 0.12499990056738425 ;
+	setAttr ".rpt" -type "double3" -1.3114509478384677e-15 0.073170703817919236 -0.010947608408333864 ;
+	setAttr ".sp" -type "double3" 0 -0.49999998924506778 0.49999960226953699 ;
+	setAttr ".spt" -type "double3" 0 -0.99999997849011357 -0.37499970170215274 ;
+createNode mesh -n "com_tile_Shape6" -p "com_tile_6";
+	rename -uid "84568906-4AB5-08B6-7414-D48230016AA2";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcol" yes;
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
 	setAttr ".dr" 1;
+createNode mesh -n "com_tile_Shape6Orig" -p "com_tile_6";
+	rename -uid "FF29BC1A-48E0-9364-B54C-0C878096D460";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 6 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
+	setAttr ".gtag[5].gtagnm" -type "string" "top";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 24 ".uvst[0].uvsp[0:23]" -type "float2" 0.70121849 0.59598833
+		 0.73682845 0.56148243 0.93939674 0.59655356 0.91404247 0.59598768 0.70317578 0.59598756
+		 0.88846099 0.59598768 0.94181192 0.77910334 0.88572478 0.86981124 0.96463013 0.59655428
+		 0.88846099 0.84023654 0.91657805 0.59655356 0.94181138 0.59655428 0.91404247 0.84023654
+		 0.70317578 0.86981124 0.62094784 0.56148243 0.88572478 0.59598756 0.73682845 0.73530316
+		 0.62094784 0.73530316 0.68154728 0.59598833 0.9646306 0.77910334 0.91657805 0.77910244
+		 0.68154728 0.91362178 0.93939674 0.77910244 0.70121849 0.91362178;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcol" yes;
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
+		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
+	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
+		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
+	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
+		f 4 0 5 -2 -5
+		mu 0 4 14 1 16 17
+		f 4 1 7 -3 -7
+		mu 0 4 2 22 20 10
+		f 4 2 9 -4 -9
+		mu 0 4 4 15 7 13
+		f 4 3 11 -1 -11
+		mu 0 4 6 11 8 19
+		f 4 -12 -10 -8 -6
+		mu 0 4 12 9 5 3
+		f 4 10 4 6 8
+		mu 0 4 18 0 23 21;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "board_base";
 	rename -uid "87BF85D8-4F4A-609D-4407-5A9AB05FBA28";
 	setAttr ".rp" -type "double3" 0 0.33572513199785142 0 ;
@@ -1235,8 +1289,43 @@ createNode file -n "file4";
 	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
 createNode place2dTexture -n "place2dTexture4";
 	rename -uid "F0AE8970-409A-5CA0-A1AF-DDB04A9257CD";
+createNode transferAttributes -n "transferAttributes1";
+	rename -uid "65D74EC6-4237-2CEB-AECE-01997B7B6856";
+	setAttr ".uvs" 2;
+	setAttr ".col" 2;
+	setAttr ".spa" 4;
+	setAttr ".sus" -type "string" "map1";
+	setAttr ".tus" -type "string" "map1";
+createNode transferAttributes -n "transferAttributes2";
+	rename -uid "776E5644-400A-2657-E2E3-699C9E8681FE";
+	setAttr ".uvs" 2;
+	setAttr ".col" 2;
+	setAttr ".spa" 4;
+	setAttr ".sus" -type "string" "map1";
+	setAttr ".tus" -type "string" "map1";
+createNode transferAttributes -n "transferAttributes3";
+	rename -uid "C154397D-4F5E-3A0C-C60E-B7AC7AA324E9";
+	setAttr ".uvs" 2;
+	setAttr ".col" 2;
+	setAttr ".spa" 4;
+	setAttr ".sus" -type "string" "map1";
+	setAttr ".tus" -type "string" "map1";
+createNode transferAttributes -n "transferAttributes4";
+	rename -uid "F895CE01-4E97-84E2-81B0-4CB581044EA7";
+	setAttr ".uvs" 2;
+	setAttr ".col" 2;
+	setAttr ".spa" 4;
+	setAttr ".sus" -type "string" "map1";
+	setAttr ".tus" -type "string" "map1";
+createNode transferAttributes -n "transferAttributes5";
+	rename -uid "9718BA0D-4C25-8955-43F6-22B1576EAE4F";
+	setAttr ".uvs" 2;
+	setAttr ".col" 2;
+	setAttr ".spa" 4;
+	setAttr ".sus" -type "string" "map1";
+	setAttr ".tus" -type "string" "map1";
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "BD5DDC7A-4F1F-F7FE-6F61-BD901A61AED6";
+	rename -uid "00BACFFA-45ED-ADCD-B85F-6DB32D33F467";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
 	setAttr ".tgi[0].vl" -type "double2" 5247.6188390974094 -1490.5064618523643 ;
 	setAttr ".tgi[0].vh" -type "double2" 6119.0473758985218 -104.7315699966671 ;
@@ -1376,6 +1465,11 @@ select -ne :hardwareRenderGlobals;
 	setAttr -k on ".hwcc";
 	setAttr -k on ".hwdp";
 	setAttr -k on ".hwql";
+connectAttr "transferAttributes1.og[0]" "com_tile_Shape2.i";
+connectAttr "transferAttributes2.og[0]" "com_tile_Shape3.i";
+connectAttr "transferAttributes3.og[0]" "com_tile_Shape4.i";
+connectAttr "transferAttributes4.og[0]" "com_tile_Shape5.i";
+connectAttr "transferAttributes5.og[0]" "com_tile_Shape6.i";
 connectAttr "groupId8.id" "pCubeShape1.iog.og[0].gid";
 connectAttr ":initialShadingGroup.mwc" "pCubeShape1.iog.og[0].gco";
 connectAttr "groupId10.id" "pCubeShape1.iog.og[1].gid";
@@ -1544,6 +1638,21 @@ connectAttr "place2dTexture4.vt3" "file4.vt3";
 connectAttr "place2dTexture4.vc1" "file4.vc1";
 connectAttr "place2dTexture4.o" "file4.uv";
 connectAttr "place2dTexture4.ofs" "file4.fs";
+connectAttr "com_tile_Shape2Orig.w" "transferAttributes1.ip[0].ig";
+connectAttr "com_tile_Shape2Orig.o" "transferAttributes1.orggeom[0]";
+connectAttr "com_tile_1Shape.w" "transferAttributes1.src[0]";
+connectAttr "com_tile_Shape3Orig.w" "transferAttributes2.ip[0].ig";
+connectAttr "com_tile_Shape3Orig.o" "transferAttributes2.orggeom[0]";
+connectAttr "com_tile_1Shape.w" "transferAttributes2.src[0]";
+connectAttr "com_tile_Shape4Orig.w" "transferAttributes3.ip[0].ig";
+connectAttr "com_tile_Shape4Orig.o" "transferAttributes3.orggeom[0]";
+connectAttr "com_tile_1Shape.w" "transferAttributes3.src[0]";
+connectAttr "com_tile_Shape5Orig.w" "transferAttributes4.ip[0].ig";
+connectAttr "com_tile_Shape5Orig.o" "transferAttributes4.orggeom[0]";
+connectAttr "com_tile_Shape4.w" "transferAttributes4.src[0]";
+connectAttr "com_tile_Shape6Orig.w" "transferAttributes5.ip[0].ig";
+connectAttr "com_tile_Shape6Orig.o" "transferAttributes5.orggeom[0]";
+connectAttr "com_tile_Shape5.w" "transferAttributes5.src[0]";
 connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
 		;
 connectAttr ":lambert1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"

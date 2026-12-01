@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: prototype guess who bot player model.ma
-//Last modified: Mon, Nov 30, 2026 09:37:17 PM
+//Last modified: Mon, Nov 30, 2026 09:49:24 PM
 //Codeset: 1252
 requires maya "2026";
 requires "stereoCamera" "10.0";
@@ -12,17 +12,17 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26200)";
-fileInfo "UUID" "E995F8B8-476B-9E22-6930-28B0A55D5A96";
+fileInfo "UUID" "27913570-4233-C89E-2337-808AE3C07438";
 createNode transform -s -n "persp";
 	rename -uid "A7A2C0B0-48C7-7B28-868B-46A0C39C54AE";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -0.83611690843335773 32.696685932002417 88.104273949649269 ;
-	setAttr ".r" -type "double3" -6.9383527295990897 361.39999999997929 -2.9826603684712682e-16 ;
+	setAttr ".t" -type "double3" -0.89752949907214141 31.589040955517881 41.369949008301809 ;
+	setAttr ".r" -type "double3" -8.7383527295994199 358.59999999996563 -1.2427751535297249e-17 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "DCE50779-41C0-6AA5-BAAE-DD86E9F2FF08";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 88.320627335909933;
+	setAttr ".coi" 41.338626128193006;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -1483,7 +1483,7 @@ createNode aiAOVDriver -s -n "defaultArnoldDisplayDriver";
 createNode aiImagerDenoiserOidn -s -n "defaultArnoldDenoiser";
 	rename -uid "89D2614E-40A1-8237-2184-12AF5597429E";
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "B10C1B81-4514-5CAD-C578-1484FB37F6FD";
+	rename -uid "33B2F7E7-4565-637A-3A8B-54A137CFA90E";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
 	setAttr ".tgi[0].vl" -type "double2" -341.69290526762944 -1676.6218757233401 ;
 	setAttr ".tgi[0].vh" -type "double2" 112.31214536944046 -954.64781430685309 ;

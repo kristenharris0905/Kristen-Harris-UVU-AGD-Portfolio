@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: Cozy Cottage Living Room.ma
-//Last modified: Wed, Dec 02, 2026 07:55:37 PM
+//Last modified: Thu, Dec 03, 2026 11:13:04 AM
 //Codeset: 1252
 requires maya "2026";
 requires -nodeType "sweepMeshCreator" -dataType "sweepMeshData" -dataType "sweepProfileData"
@@ -14,18 +14,18 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26200)";
-fileInfo "UUID" "4F013D64-441D-2F85-52FF-68A89530A345";
+fileInfo "UUID" "9F6FBC98-4DFC-259A-8031-088D0297C743";
 createNode transform -s -n "persp";
 	rename -uid "B8C666BC-4E92-55A4-E7B5-52AB5579FB38";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 20.108632010865296 4.9968888808815155 26.440389191709031 ;
+	setAttr ".t" -type "double3" 19.647635553707069 3.3317028395978756 34.685914908483724 ;
 	setAttr ".r" -type "double3" 11.399999999999965 -3.2000000000003621 0 ;
 	setAttr ".rpt" -type "double3" 8.6601250494655095e-15 8.6164352505903805e-15 9.0146076156390282e-15 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "0B7D4970-4956-2962-2DC6-D291B5BD8E9D";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 14.012485427137154;
+	setAttr ".coi" 22.437095603969723;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -69256,7 +69256,7 @@ createNode polySplit -n "polySplit47";
 	setAttr ".sma" 180;
 	setAttr ".m2015" yes;
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "AEDD8982-4BCC-9C3F-F77C-BD88B885B622";
+	rename -uid "569938D1-4E96-9019-73F6-E89877F8DECA";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
 	setAttr ".tgi[0].vl" -type "double2" -3596.5607036463648 -952.38091453673508 ;
 	setAttr ".tgi[0].vh" -type "double2" -2889.1533243488007 -497.61902784544407 ;

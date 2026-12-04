@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: Cozy Cottage Living Room.ma
-//Last modified: Fri, Dec 04, 2026 03:26:12 PM
+//Last modified: Fri, Dec 04, 2026 03:31:21 PM
 //Codeset: 1252
 requires maya "2026";
 requires -nodeType "sweepMeshCreator" -dataType "sweepMeshData" -dataType "sweepProfileData"
@@ -14,18 +14,18 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26200)";
-fileInfo "UUID" "623579D3-4A5E-4B5A-CD1D-28A9635EC29B";
+fileInfo "UUID" "349BC3F7-4DAD-ED9F-0CBF-A38CA2549AD5";
 createNode transform -s -n "persp";
 	rename -uid "B8C666BC-4E92-55A4-E7B5-52AB5579FB38";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 7.8825464033405108 26.388889732167758 46.311052987793865 ;
-	setAttr ".r" -type "double3" 342.59999999866227 -367.59999999977805 -2.0054635900978845e-16 ;
+	setAttr ".t" -type "double3" 18.863299304956662 38.542677160353222 114.97493546749425 ;
+	setAttr ".r" -type "double3" 344.99999999862968 -354.39999999974555 1.9973793687270406e-16 ;
 	setAttr ".rpt" -type "double3" 1.8346951837858124e-14 1.6833946428463848e-14 -3.3611867676996314e-16 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "0B7D4970-4956-2962-2DC6-D291B5BD8E9D";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 36.144678623925174;
+	setAttr ".coi" 104.00899058234388;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -174576,8 +174576,8 @@ createNode mesh -n "polySurfaceShape65" -p "|books_bottom|books38|book_normal_th
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
 	rename -uid "737E05A4-48B3-E830-5A79-FAACC727A54A";
-	setAttr -s 28 ".lnk";
-	setAttr -s 28 ".slnk";
+	setAttr -s 29 ".lnk";
+	setAttr -s 29 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
 	rename -uid "05585A7D-4203-6991-4B67-9492911C8506";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
@@ -193021,7 +193021,7 @@ createNode lambert -n "book3_mat";
 createNode shadingEngine -n "lambert12SG";
 	rename -uid "40277393-4B88-5C89-FE5D-8CBB8087A35B";
 	setAttr ".ihi" 0;
-	setAttr -s 40 ".dsm";
+	setAttr -s 39 ".dsm";
 	setAttr ".ro" yes;
 createNode materialInfo -n "materialInfo19";
 	rename -uid "C498E6A7-45D3-545E-C8E3-2486192AA307";
@@ -193144,24 +193144,63 @@ createNode file -n "Book_2_book2_mat_BaseColor_2";
 	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
 createNode place2dTexture -n "place2dTexture33";
 	rename -uid "24AB23F1-4054-55BC-B3B1-219BF2456913";
+createNode lambert -n "Ceiling_Wood_Mat";
+	rename -uid "544EB430-4016-75F7-9E24-65B0BF8603DA";
+createNode shadingEngine -n "lambert19SG";
+	rename -uid "010B2574-4CF3-8FF8-4032-1689FF7AC73E";
+	setAttr ".ihi" 0;
+	setAttr -s 2 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo26";
+	rename -uid "049B8DE2-4414-F28F-F2ED-B993F26CEB86";
+createNode file -n "Ceiling_openPBR_shader1_BaseColor_1";
+	rename -uid "147B84FB-45E7-431F-FCE4-399BEBA3A5FE";
+	setAttr ".ftn" -type "string" "C:/GitHub/Kristen-Harris-UVU-AGD-Portfolio/MayaProjects/scenes/Cozy Cottage Room Project/Textures/Ceiling_openPBR_shader1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
+createNode place2dTexture -n "place2dTexture34";
+	rename -uid "77B31456-4952-720E-BE55-98B70FA5BD2C";
+createNode file -n "Ceiling_openPBR_shader1_Normal_1";
+	rename -uid "88EE5828-41F9-BF47-F032-C4A339E9E8BA";
+	setAttr ".ftn" -type "string" "C:/GitHub/Kristen-Harris-UVU-AGD-Portfolio/MayaProjects/scenes/Cozy Cottage Room Project/Textures/Ceiling_openPBR_shader1_Normal.png";
+	setAttr ".cs" -type "string" "Raw";
+createNode place2dTexture -n "place2dTexture35";
+	rename -uid "50AC483F-4FA6-96D7-E3AF-E9A1630EEA1C";
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "9B6E6983-4F86-33C4-C717-F88FDEBF4232";
+	rename -uid "A9B82269-4A80-1185-A57B-3DA3FE4B2122";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" -32477.530018618658 -2335.3536630003387 ;
-	setAttr ".tgi[0].vh" -type "double2" -31086.136998328795 -1440.8867213854257 ;
-	setAttr -s 4 ".tgi[0].ni";
-	setAttr ".tgi[0].ni[0].x" -31702.857421875;
-	setAttr ".tgi[0].ni[0].y" -1755.7142333984375;
+	setAttr ".tgi[0].vl" -type "double2" -32762.434303725626 -2757.1886897866307 ;
+	setAttr ".tgi[0].vh" -type "double2" -31371.041283435763 -1862.721748171718 ;
+	setAttr -s 10 ".tgi[0].ni";
+	setAttr ".tgi[0].ni[0].x" -32590.166015625;
+	setAttr ".tgi[0].ni[0].y" -2021.738037109375;
 	setAttr ".tgi[0].ni[0].nvs" 1923;
-	setAttr ".tgi[0].ni[1].x" -32055.71484375;
-	setAttr ".tgi[0].ni[1].y" -1755.7142333984375;
+	setAttr ".tgi[0].ni[1].x" -32368.73828125;
+	setAttr ".tgi[0].ni[1].y" -2021.738037109375;
 	setAttr ".tgi[0].ni[1].nvs" 1923;
-	setAttr ".tgi[0].ni[2].x" -31395.71484375;
-	setAttr ".tgi[0].ni[2].y" -1778.5714111328125;
+	setAttr ".tgi[0].ni[2].x" -31702.857421875;
+	setAttr ".tgi[0].ni[2].y" -1755.7142333984375;
 	setAttr ".tgi[0].ni[2].nvs" 1923;
-	setAttr ".tgi[0].ni[3].x" -32362.857421875;
-	setAttr ".tgi[0].ni[3].y" -1778.5714111328125;
+	setAttr ".tgi[0].ni[3].x" -32055.71484375;
+	setAttr ".tgi[0].ni[3].y" -1755.7142333984375;
 	setAttr ".tgi[0].ni[3].nvs" 1923;
+	setAttr ".tgi[0].ni[4].x" -31395.71484375;
+	setAttr ".tgi[0].ni[4].y" -1778.5714111328125;
+	setAttr ".tgi[0].ni[4].nvs" 1923;
+	setAttr ".tgi[0].ni[5].x" -32362.857421875;
+	setAttr ".tgi[0].ni[5].y" -1778.5714111328125;
+	setAttr ".tgi[0].ni[5].nvs" 1923;
+	setAttr ".tgi[0].ni[6].x" -32417.326171875;
+	setAttr ".tgi[0].ni[6].y" -2200.631591796875;
+	setAttr ".tgi[0].ni[6].nvs" 1923;
+	setAttr ".tgi[0].ni[7].x" -32638.755859375;
+	setAttr ".tgi[0].ni[7].y" -2200.631591796875;
+	setAttr ".tgi[0].ni[7].nvs" 1923;
+	setAttr ".tgi[0].ni[8].x" -32128.578125;
+	setAttr ".tgi[0].ni[8].y" -2015.1124267578125;
+	setAttr ".tgi[0].ni[8].nvs" 1923;
+	setAttr ".tgi[0].ni[9].x" -31907.1484375;
+	setAttr ".tgi[0].ni[9].y" -2015.1124267578125;
+	setAttr ".tgi[0].ni[9].nvs" 1923;
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -193181,7 +193220,7 @@ select -ne :renderPartition;
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 28 ".st";
+	setAttr -s 29 ".st";
 	setAttr -cb on ".an";
 	setAttr -cb on ".pt";
 select -ne :renderGlobalsList1;
@@ -193194,7 +193233,7 @@ select -ne :defaultShaderList1;
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 26 ".s";
+	setAttr -s 27 ".s";
 select -ne :postProcessList1;
 	setAttr -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -193202,11 +193241,11 @@ select -ne :postProcessList1;
 	setAttr -cb on ".bnm";
 	setAttr -s 2 ".p";
 select -ne :defaultRenderUtilityList1;
-	setAttr -s 29 ".u";
+	setAttr -s 31 ".u";
 select -ne :defaultRenderingList1;
 select -ne :lightList1;
 select -ne :defaultTextureList1;
-	setAttr -s 29 ".tx";
+	setAttr -s 31 ".tx";
 select -ne :standardSurface1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
@@ -193218,7 +193257,7 @@ select -ne :initialShadingGroup;
 	setAttr -cb on ".ihi";
 	setAttr -av -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 23 ".dsm";
+	setAttr -s 22 ".dsm";
 	setAttr -k on ".mwc";
 	setAttr -cb on ".an";
 	setAttr -cb on ".il";
@@ -193629,6 +193668,7 @@ relationship "link" ":lightLinker1" "lambert15SG.message" ":defaultLightSet.mess
 relationship "link" ":lightLinker1" "lambert16SG.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "lambert17SG.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "lambert18SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert19SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "lambert1SG.message" ":defaultLightSet.message";
@@ -193657,6 +193697,7 @@ relationship "shadowLink" ":lightLinker1" "lambert15SG.message" ":defaultLightSe
 relationship "shadowLink" ":lightLinker1" "lambert16SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "lambert17SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "lambert18SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert19SG.message" ":defaultLightSet.message";
 connectAttr "layerManager.dli[0]" "defaultLayer.id";
 connectAttr "renderLayerManager.rlmi[0]" "defaultRenderLayer.rlid";
 connectAttr "polyCube2.out" "polyExtrudeFace1.ip";
@@ -195839,13 +195880,84 @@ connectAttr "place2dTexture33.vt3" "Book_2_book2_mat_BaseColor_2.vt3";
 connectAttr "place2dTexture33.vc1" "Book_2_book2_mat_BaseColor_2.vc1";
 connectAttr "place2dTexture33.o" "Book_2_book2_mat_BaseColor_2.uv";
 connectAttr "place2dTexture33.ofs" "Book_2_book2_mat_BaseColor_2.fs";
-connectAttr "book2_mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+connectAttr "Ceiling_openPBR_shader1_BaseColor_1.oc" "Ceiling_Wood_Mat.c";
+connectAttr "Ceiling_openPBR_shader1_Normal_1.oc" "Ceiling_Wood_Mat.n";
+connectAttr "Ceiling_Wood_Mat.oc" "lambert19SG.ss";
+connectAttr "roof_lShape.iog" "lambert19SG.dsm" -na;
+connectAttr "roof_rShape.iog" "lambert19SG.dsm" -na;
+connectAttr "lambert19SG.msg" "materialInfo26.sg";
+connectAttr "Ceiling_Wood_Mat.msg" "materialInfo26.m";
+connectAttr "Ceiling_openPBR_shader1_BaseColor_1.msg" "materialInfo26.t" -na;
+connectAttr ":defaultColorMgtGlobals.cme" "Ceiling_openPBR_shader1_BaseColor_1.cme"
 		;
-connectAttr "Book_2_book2_mat_BaseColor_2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+connectAttr ":defaultColorMgtGlobals.cfe" "Ceiling_openPBR_shader1_BaseColor_1.cmcf"
 		;
-connectAttr "lambert11SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+connectAttr ":defaultColorMgtGlobals.cfp" "Ceiling_openPBR_shader1_BaseColor_1.cmcp"
 		;
-connectAttr "place2dTexture33.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+connectAttr ":defaultColorMgtGlobals.wsn" "Ceiling_openPBR_shader1_BaseColor_1.ws"
+		;
+connectAttr "place2dTexture34.c" "Ceiling_openPBR_shader1_BaseColor_1.c";
+connectAttr "place2dTexture34.tf" "Ceiling_openPBR_shader1_BaseColor_1.tf";
+connectAttr "place2dTexture34.rf" "Ceiling_openPBR_shader1_BaseColor_1.rf";
+connectAttr "place2dTexture34.mu" "Ceiling_openPBR_shader1_BaseColor_1.mu";
+connectAttr "place2dTexture34.mv" "Ceiling_openPBR_shader1_BaseColor_1.mv";
+connectAttr "place2dTexture34.s" "Ceiling_openPBR_shader1_BaseColor_1.s";
+connectAttr "place2dTexture34.wu" "Ceiling_openPBR_shader1_BaseColor_1.wu";
+connectAttr "place2dTexture34.wv" "Ceiling_openPBR_shader1_BaseColor_1.wv";
+connectAttr "place2dTexture34.re" "Ceiling_openPBR_shader1_BaseColor_1.re";
+connectAttr "place2dTexture34.of" "Ceiling_openPBR_shader1_BaseColor_1.of";
+connectAttr "place2dTexture34.r" "Ceiling_openPBR_shader1_BaseColor_1.ro";
+connectAttr "place2dTexture34.n" "Ceiling_openPBR_shader1_BaseColor_1.n";
+connectAttr "place2dTexture34.vt1" "Ceiling_openPBR_shader1_BaseColor_1.vt1";
+connectAttr "place2dTexture34.vt2" "Ceiling_openPBR_shader1_BaseColor_1.vt2";
+connectAttr "place2dTexture34.vt3" "Ceiling_openPBR_shader1_BaseColor_1.vt3";
+connectAttr "place2dTexture34.vc1" "Ceiling_openPBR_shader1_BaseColor_1.vc1";
+connectAttr "place2dTexture34.o" "Ceiling_openPBR_shader1_BaseColor_1.uv";
+connectAttr "place2dTexture34.ofs" "Ceiling_openPBR_shader1_BaseColor_1.fs";
+connectAttr ":defaultColorMgtGlobals.cme" "Ceiling_openPBR_shader1_Normal_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Ceiling_openPBR_shader1_Normal_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Ceiling_openPBR_shader1_Normal_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Ceiling_openPBR_shader1_Normal_1.ws";
+connectAttr "place2dTexture35.c" "Ceiling_openPBR_shader1_Normal_1.c";
+connectAttr "place2dTexture35.tf" "Ceiling_openPBR_shader1_Normal_1.tf";
+connectAttr "place2dTexture35.rf" "Ceiling_openPBR_shader1_Normal_1.rf";
+connectAttr "place2dTexture35.mu" "Ceiling_openPBR_shader1_Normal_1.mu";
+connectAttr "place2dTexture35.mv" "Ceiling_openPBR_shader1_Normal_1.mv";
+connectAttr "place2dTexture35.s" "Ceiling_openPBR_shader1_Normal_1.s";
+connectAttr "place2dTexture35.wu" "Ceiling_openPBR_shader1_Normal_1.wu";
+connectAttr "place2dTexture35.wv" "Ceiling_openPBR_shader1_Normal_1.wv";
+connectAttr "place2dTexture35.re" "Ceiling_openPBR_shader1_Normal_1.re";
+connectAttr "place2dTexture35.of" "Ceiling_openPBR_shader1_Normal_1.of";
+connectAttr "place2dTexture35.r" "Ceiling_openPBR_shader1_Normal_1.ro";
+connectAttr "place2dTexture35.n" "Ceiling_openPBR_shader1_Normal_1.n";
+connectAttr "place2dTexture35.vt1" "Ceiling_openPBR_shader1_Normal_1.vt1";
+connectAttr "place2dTexture35.vt2" "Ceiling_openPBR_shader1_Normal_1.vt2";
+connectAttr "place2dTexture35.vt3" "Ceiling_openPBR_shader1_Normal_1.vt3";
+connectAttr "place2dTexture35.vc1" "Ceiling_openPBR_shader1_Normal_1.vc1";
+connectAttr "place2dTexture35.o" "Ceiling_openPBR_shader1_Normal_1.uv";
+connectAttr "place2dTexture35.ofs" "Ceiling_openPBR_shader1_Normal_1.fs";
+connectAttr "place2dTexture34.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+		;
+connectAttr "Ceiling_openPBR_shader1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+		;
+connectAttr "book2_mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+		;
+connectAttr "Book_2_book2_mat_BaseColor_2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+		;
+connectAttr "lambert11SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
+		;
+connectAttr "place2dTexture33.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
+		;
+connectAttr "Ceiling_openPBR_shader1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
+		;
+connectAttr "place2dTexture35.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
+		;
+connectAttr "Ceiling_Wood_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
+		;
+connectAttr "lambert19SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
 		;
 connectAttr "lambert1SG.pa" ":renderPartition.st" -na;
 connectAttr "lambert2SG.pa" ":renderPartition.st" -na;
@@ -195873,6 +195985,7 @@ connectAttr "lambert15SG.pa" ":renderPartition.st" -na;
 connectAttr "lambert16SG.pa" ":renderPartition.st" -na;
 connectAttr "lambert17SG.pa" ":renderPartition.st" -na;
 connectAttr "lambert18SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert19SG.pa" ":renderPartition.st" -na;
 connectAttr "curtain_mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "curtainrod_doorhandle_mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "bookshelf_doorframe_mat.msg" ":defaultShaderList1.s" -na;
@@ -195893,6 +196006,7 @@ connectAttr "flower_pink_mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "flower_blue_mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "vase_mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "chair_mat.msg" ":defaultShaderList1.s" -na;
+connectAttr "Ceiling_Wood_Mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "place2dTexture1.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture2.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture3.msg" ":defaultRenderUtilityList1.u" -na;
@@ -195922,6 +196036,8 @@ connectAttr "place2dTexture28.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture30.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture32.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture33.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture34.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture35.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
 connectAttr "aiAreaLightShape1.ltd" ":lightList1.l" -na;
 connectAttr "curtain_openPBR_shader1_BaseColor_1.msg" ":defaultTextureList1.tx" 
@@ -195974,8 +196090,10 @@ connectAttr "Book_1_book1_mat_BaseColor_1.msg" ":defaultTextureList1.tx" -na;
 connectAttr "Book_3_book3_mat_BaseColor_1.msg" ":defaultTextureList1.tx" -na;
 connectAttr "Book_4_book4_mat_BaseColor_2.msg" ":defaultTextureList1.tx" -na;
 connectAttr "Book_2_book2_mat_BaseColor_2.msg" ":defaultTextureList1.tx" -na;
-connectAttr "roof_lShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "roof_rShape.iog" ":initialShadingGroup.dsm" -na;
+connectAttr "Ceiling_openPBR_shader1_BaseColor_1.msg" ":defaultTextureList1.tx" 
+		-na;
+connectAttr "Ceiling_openPBR_shader1_Normal_1.msg" ":defaultTextureList1.tx" -na
+		;
 connectAttr "chair_blockoutShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "wall_b1_brokenShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "triangle_duplicate_jicShape.iog" ":initialShadingGroup.dsm" -na;

@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: Cozy Cottage Living Room.ma
-//Last modified: Fri, Dec 04, 2026 03:13:44 PM
+//Last modified: Fri, Dec 04, 2026 03:26:12 PM
 //Codeset: 1252
 requires maya "2026";
 requires -nodeType "sweepMeshCreator" -dataType "sweepMeshData" -dataType "sweepProfileData"
@@ -14,22 +14,22 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26200)";
-fileInfo "UUID" "D30B00DE-4A09-55E4-5EE4-CE9D3B5D962C";
+fileInfo "UUID" "623579D3-4A5E-4B5A-CD1D-28A9635EC29B";
 createNode transform -s -n "persp";
 	rename -uid "B8C666BC-4E92-55A4-E7B5-52AB5579FB38";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -13.540402364942064 37.605688483967313 80.520865084290079 ;
-	setAttr ".r" -type "double3" 335.99999999867714 -385.99999999979207 1.7693456551887461e-15 ;
+	setAttr ".t" -type "double3" 7.8825464033405108 26.388889732167758 46.311052987793865 ;
+	setAttr ".r" -type "double3" 342.59999999866227 -367.59999999977805 -2.0054635900978845e-16 ;
 	setAttr ".rpt" -type "double3" 1.8346951837858124e-14 1.6833946428463848e-14 -3.3611867676996314e-16 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "0B7D4970-4956-2962-2DC6-D291B5BD8E9D";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 91.065610194799177;
+	setAttr ".coi" 36.144678623925174;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
-	setAttr ".tp" -type "double3" -4.3132227795531701 7.8451564753121952 6.6620155125186979 ;
+	setAttr ".tp" -type "double3" 9.9269729100198525 10.437337568401095 17.447910829636552 ;
 	setAttr ".hc" -type "string" "viewSet -p %camera";
 createNode transform -s -n "top";
 	rename -uid "12AB6EEC-46A7-96F7-7A63-D68954992018";
@@ -193021,7 +193021,7 @@ createNode lambert -n "book3_mat";
 createNode shadingEngine -n "lambert12SG";
 	rename -uid "40277393-4B88-5C89-FE5D-8CBB8087A35B";
 	setAttr ".ihi" 0;
-	setAttr -s 39 ".dsm";
+	setAttr -s 40 ".dsm";
 	setAttr ".ro" yes;
 createNode materialInfo -n "materialInfo19";
 	rename -uid "C498E6A7-45D3-545E-C8E3-2486192AA307";
@@ -193145,22 +193145,22 @@ createNode file -n "Book_2_book2_mat_BaseColor_2";
 createNode place2dTexture -n "place2dTexture33";
 	rename -uid "24AB23F1-4054-55BC-B3B1-219BF2456913";
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "5F3E431F-46AB-5E0D-53D6-F6A8427EF655";
+	rename -uid "9B6E6983-4F86-33C4-C717-F88FDEBF4232";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" -16711.725622472957 -2219.523522448053 ;
-	setAttr ".tgi[0].vh" -type "double2" -15728.786920439117 -1587.6343568548709 ;
+	setAttr ".tgi[0].vl" -type "double2" -32477.530018618658 -2335.3536630003387 ;
+	setAttr ".tgi[0].vh" -type "double2" -31086.136998328795 -1440.8867213854257 ;
 	setAttr -s 4 ".tgi[0].ni";
-	setAttr ".tgi[0].ni[0].x" -16098.5712890625;
-	setAttr ".tgi[0].ni[0].y" -1778.5714111328125;
+	setAttr ".tgi[0].ni[0].x" -31702.857421875;
+	setAttr ".tgi[0].ni[0].y" -1755.7142333984375;
 	setAttr ".tgi[0].ni[0].nvs" 1923;
-	setAttr ".tgi[0].ni[1].x" -16712.234375;
-	setAttr ".tgi[0].ni[1].y" -1779.36376953125;
+	setAttr ".tgi[0].ni[1].x" -32055.71484375;
+	setAttr ".tgi[0].ni[1].y" -1755.7142333984375;
 	setAttr ".tgi[0].ni[1].nvs" 1923;
-	setAttr ".tgi[0].ni[2].x" -16451.427734375;
+	setAttr ".tgi[0].ni[2].x" -31395.71484375;
 	setAttr ".tgi[0].ni[2].y" -1778.5714111328125;
 	setAttr ".tgi[0].ni[2].nvs" 1923;
-	setAttr ".tgi[0].ni[3].x" -15791.4287109375;
-	setAttr ".tgi[0].ni[3].y" -1801.4285888671875;
+	setAttr ".tgi[0].ni[3].x" -32362.857421875;
+	setAttr ".tgi[0].ni[3].y" -1778.5714111328125;
 	setAttr ".tgi[0].ni[3].nvs" 1923;
 select -ne :time1;
 	setAttr -av -k on ".cch";
@@ -193218,7 +193218,7 @@ select -ne :initialShadingGroup;
 	setAttr -cb on ".ihi";
 	setAttr -av -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 24 ".dsm";
+	setAttr -s 23 ".dsm";
 	setAttr -k on ".mwc";
 	setAttr -cb on ".an";
 	setAttr -cb on ".il";
@@ -195841,11 +195841,11 @@ connectAttr "place2dTexture33.o" "Book_2_book2_mat_BaseColor_2.uv";
 connectAttr "place2dTexture33.ofs" "Book_2_book2_mat_BaseColor_2.fs";
 connectAttr "book2_mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
 		;
-connectAttr "place2dTexture33.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+connectAttr "Book_2_book2_mat_BaseColor_2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
 		;
-connectAttr "Book_2_book2_mat_BaseColor_2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+connectAttr "lambert11SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
 		;
-connectAttr "lambert11SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+connectAttr "place2dTexture33.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
 		;
 connectAttr "lambert1SG.pa" ":renderPartition.st" -na;
 connectAttr "lambert2SG.pa" ":renderPartition.st" -na;

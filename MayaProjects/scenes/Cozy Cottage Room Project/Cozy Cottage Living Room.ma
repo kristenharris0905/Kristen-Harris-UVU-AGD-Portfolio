@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: Cozy Cottage Living Room.ma
-//Last modified: Fri, Dec 04, 2026 01:30:47 PM
+//Last modified: Fri, Dec 04, 2026 02:17:34 PM
 //Codeset: 1252
 requires maya "2026";
 requires -nodeType "sweepMeshCreator" -dataType "sweepMeshData" -dataType "sweepProfileData"
@@ -14,22 +14,22 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26200)";
-fileInfo "UUID" "6488097B-4F63-B249-0E54-DD9820939EAD";
+fileInfo "UUID" "030970CB-40A1-973A-4066-B69CBFD4F628";
 createNode transform -s -n "persp";
 	rename -uid "B8C666BC-4E92-55A4-E7B5-52AB5579FB38";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 11.214080311306301 16.1359916104098 94.88991337708751 ;
-	setAttr ".r" -type "double3" 360.59999999884008 -347.59999999990021 0 ;
+	setAttr ".t" -type "double3" 1.4013910698403427 13.840044130706104 14.748800270434218 ;
+	setAttr ".r" -type "double3" 338.3999999987679 -483.59999999987662 0 ;
 	setAttr ".rpt" -type "double3" 1.8346951837858124e-14 1.6833946428463848e-14 -3.3611867676996314e-16 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "0B7D4970-4956-2962-2DC6-D291B5BD8E9D";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 87.86899425504221;
+	setAttr ".coi" 11.892173607357119;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
-	setAttr ".tp" -type "double3" 9.9269729100198525 10.437337568401095 17.447910829636552 ;
+	setAttr ".tp" -type "double3" 9.7148955924101266 11.169507388778673 17.163860372936803 ;
 	setAttr ".hc" -type "string" "viewSet -p %camera";
 createNode transform -s -n "top";
 	rename -uid "12AB6EEC-46A7-96F7-7A63-D68954992018";
@@ -67636,28 +67636,6 @@ createNode transform -n "flower1";
 	setAttr ".rp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
 	setAttr ".rpt" -type "double3" -4.6185277824406512e-14 0 -1.3322676295501878e-13 ;
 	setAttr ".sp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
-createNode transform -n "curve4" -p "flower1";
-	rename -uid "5E29563F-45BF-64F0-95D6-1AB2DD22BEE9";
-	setAttr ".rp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
-	setAttr ".sp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
-createNode nurbsCurve -n "curveShape4" -p "|flower1|curve4";
-	rename -uid "D1EF6569-4DA6-6B4F-F6B9-82BA3C53E531";
-	setAttr -k off ".v";
-	setAttr ".cc" -type "nurbsCurve" 
-		3 7 0 no 3
-		12 0 0 0 1 2 3 4 5 6 7 7 7
-		10
-		10.136346603451095 9.1739727422504043 17.564103632010436
-		10.134164361240101 9.6285298035731355 17.564103632010436
-		10.143123835615009 10.076503522318752 17.564103632010436
-		10.134164361240101 10.551355664189106 17.564103632010436
-		10.134164361240101 11.035167280434374 17.564103632010436
-		10.143123835615009 11.501059947929818 17.564103632010436
-		10.187921207489575 11.949033666675435 17.564103632010436
-		10.241678053739047 12.414926334170875 17.564103632010436
-		10.399428597217177 12.906637410897996 17.564103632010436
-		10.570454576355072 13.362706688599097 17.56410363201044
-		;
 createNode transform -n "flower_stem" -p "flower1";
 	rename -uid "3740D805-442A-B91E-FC6B-DD83E1F92308";
 	setAttr ".t" -type "double3" 9.8988333953109464e-05 0 0 ;
@@ -67766,7 +67744,7 @@ createNode transform -n "petals_group_1" -p "flower1";
 createNode mesh -n "petals_group_1Shape" -p "|flower1|petals_group_1";
 	rename -uid "34F929BB-40B8-9299-06C7-D2826CAB7982";
 	setAttr -k off ".v";
-	setAttr -s 6 ".iog[0].og";
+	setAttr -s 4 ".iog[0].og";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
 	setAttr -s 2 ".ciog[0].cog";
@@ -72790,7 +72768,7 @@ createNode transform -n "petals_group_2" -p "flower1";
 createNode mesh -n "petals_group_2Shape" -p "|flower1|petals_group_2";
 	rename -uid "EF7889DE-45B4-C1C6-7198-C5A8E978502E";
 	setAttr -k off ".v";
-	setAttr -s 6 ".iog[0].og";
+	setAttr -s 4 ".iog[0].og";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
 	setAttr -s 3 ".ciog[0].cog";
@@ -78884,28 +78862,6 @@ createNode transform -n "flower2";
 	setAttr ".rp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
 	setAttr ".rpt" -type "double3" -1.2434497875801753e-13 0 -8.5265128291212022e-14 ;
 	setAttr ".sp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
-createNode transform -n "curve4" -p "flower2";
-	rename -uid "6E69B265-4069-BAE9-1A4A-B58E08E20317";
-	setAttr ".rp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
-	setAttr ".sp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
-createNode nurbsCurve -n "curveShape4" -p "|flower2|curve4";
-	rename -uid "DD10663D-45A5-C0AD-887C-FCA2922F8DD3";
-	setAttr -k off ".v";
-	setAttr ".cc" -type "nurbsCurve" 
-		3 7 0 no 3
-		12 0 0 0 1 2 3 4 5 6 7 7 7
-		10
-		10.136346603451095 9.1739727422504043 17.564103632010436
-		10.134164361240101 9.6285298035731355 17.564103632010436
-		10.143123835615009 10.076503522318752 17.564103632010436
-		10.134164361240101 10.551355664189106 17.564103632010436
-		10.134164361240101 11.035167280434374 17.564103632010436
-		10.143123835615009 11.501059947929818 17.564103632010436
-		10.187921207489575 11.949033666675435 17.564103632010436
-		10.241678053739047 12.414926334170875 17.564103632010436
-		10.399428597217177 12.906637410897996 17.564103632010436
-		10.570454576355072 13.362706688599097 17.56410363201044
-		;
 createNode transform -n "flower_stem" -p "flower2";
 	rename -uid "14EEC099-4040-F7B4-DB74-9EB423F75FB4";
 createNode mesh -n "flower_stemShape" -p "|flower2|flower_stem";
@@ -79029,7 +78985,7 @@ createNode transform -n "petals_group_1" -p "flower2";
 createNode mesh -n "petals_group_1Shape" -p "|flower2|petals_group_1";
 	rename -uid "36309741-44BB-9628-8774-AFB8F6CBAA11";
 	setAttr -k off ".v";
-	setAttr -s 6 ".iog[0].og";
+	setAttr -s 4 ".iog[0].og";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
 	setAttr -s 2 ".ciog[0].cog";
@@ -84064,7 +84020,7 @@ createNode transform -n "petals_group_2" -p "flower2";
 createNode mesh -n "petals_group_2Shape" -p "|flower2|petals_group_2";
 	rename -uid "EEDB2071-43D3-7D83-C696-D1B76B416ACF";
 	setAttr -k off ".v";
-	setAttr -s 6 ".iog[0].og";
+	setAttr -s 4 ".iog[0].og";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
 	setAttr -s 3 ".ciog[0].cog";
@@ -90175,28 +90131,6 @@ createNode transform -n "flower3";
 	setAttr ".rp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
 	setAttr ".rpt" -type "double3" -1.8118839761882555e-13 0 -1.7719159473017498e-13 ;
 	setAttr ".sp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
-createNode transform -n "curve4" -p "flower3";
-	rename -uid "6ACCFC0F-4B0B-77DA-C9AB-94B7B34FA7B2";
-	setAttr ".rp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
-	setAttr ".sp" -type "double3" 10.125393092652107 9.1766624450683594 17.564103632010436 ;
-createNode nurbsCurve -n "curveShape4" -p "|flower3|curve4";
-	rename -uid "E310A63D-4F6C-8E61-DA1C-E99E9B31A608";
-	setAttr -k off ".v";
-	setAttr ".cc" -type "nurbsCurve" 
-		3 7 0 no 3
-		12 0 0 0 1 2 3 4 5 6 7 7 7
-		10
-		10.136346603451095 9.1739727422504043 17.564103632010436
-		10.134164361240101 9.6285298035731355 17.564103632010436
-		10.143123835615009 10.076503522318752 17.564103632010436
-		10.134164361240101 10.551355664189106 17.564103632010436
-		10.134164361240101 11.035167280434374 17.564103632010436
-		10.143123835615009 11.501059947929818 17.564103632010436
-		10.187921207489575 11.949033666675435 17.564103632010436
-		10.241678053739047 12.414926334170875 17.564103632010436
-		10.399428597217177 12.906637410897996 17.564103632010436
-		10.570454576355072 13.362706688599097 17.56410363201044
-		;
 createNode transform -n "flower_stem" -p "flower3";
 	rename -uid "AF8943E5-49B6-2183-2534-2182ED43471D";
 createNode mesh -n "flower_stemShape" -p "|flower3|flower_stem";
@@ -90409,10 +90343,9 @@ createNode transform -n "petals_group_1" -p "flower3";
 createNode mesh -n "petals_group_1Shape" -p "|flower3|petals_group_1";
 	rename -uid "7D970CB5-475D-20A7-674B-C2B2086FE8B9";
 	setAttr -k off ".v";
-	setAttr -s 3 ".iog[0].og";
+	setAttr -s 4 ".iog[0].og";
 	setAttr ".iog[0].og[0].gcl" -type "componentList" 52 "e[0:5]" "e[190]" "e[193]" "e[195:196]" "e[198]" "e[235]" "e[237]" "e[242]" "e[250]" "e[257]" "e[310:316]" "e[318:368]" "e[370:390]" "e[879:884]" "e[1069]" "e[1072]" "e[1074:1075]" "e[1077]" "e[1114]" "e[1116]" "e[1121]" "e[1129]" "e[1136]" "e[1189:1195]" "e[1197:1247]" "e[1249:1269]" "e[1758:1763]" "e[1948]" "e[1951]" "e[1953:1954]" "e[1956]" "e[1993]" "e[1995]" "e[2000]" "e[2008]" "e[2015]" "e[2068:2074]" "e[2076:2126]" "e[2128:2148]" "e[2637:2642]" "e[2827]" "e[2830]" "e[2832:2833]" "e[2835]" "e[2872]" "e[2874]" "e[2879]" "e[2887]" "e[2894]" "e[2947:2953]" "e[2955:3005]" "e[3007:3027]";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 8 "e[317]" "e[369]" "e[1196]" "e[1248]" "e[2075]" "e[2127]" "e[2954]" "e[3006]";
-	setAttr ".iog[0].og[2].gcl" -type "componentList" 1 "f[0:1667]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
 	setAttr -s 2 ".ciog[0].cog";
@@ -100443,10 +100376,9 @@ createNode transform -n "petals_group_2" -p "flower3";
 createNode mesh -n "petals_group_2Shape" -p "|flower3|petals_group_2";
 	rename -uid "6C876853-48F5-B91B-26EA-7E9842DE13F5";
 	setAttr -k off ".v";
-	setAttr -s 3 ".iog[0].og";
+	setAttr -s 4 ".iog[0].og";
 	setAttr ".iog[0].og[0].gcl" -type "componentList" 52 "e[0:5]" "e[190]" "e[193]" "e[195:196]" "e[198]" "e[235]" "e[237]" "e[242]" "e[250]" "e[257]" "e[310:316]" "e[318:368]" "e[370:390]" "e[879:884]" "e[1069]" "e[1072]" "e[1074:1075]" "e[1077]" "e[1114]" "e[1116]" "e[1121]" "e[1129]" "e[1136]" "e[1189:1195]" "e[1197:1247]" "e[1249:1269]" "e[1758:1763]" "e[1948]" "e[1951]" "e[1953:1954]" "e[1956]" "e[1993]" "e[1995]" "e[2000]" "e[2008]" "e[2015]" "e[2068:2074]" "e[2076:2126]" "e[2128:2148]" "e[2637:2642]" "e[2827]" "e[2830]" "e[2832:2833]" "e[2835]" "e[2872]" "e[2874]" "e[2879]" "e[2887]" "e[2894]" "e[2947:2953]" "e[2955:3005]" "e[3007:3027]";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 8 "e[317]" "e[369]" "e[1196]" "e[1248]" "e[2075]" "e[2127]" "e[2954]" "e[3006]";
-	setAttr ".iog[0].og[2].gcl" -type "componentList" 1 "f[0:1667]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
 	setAttr -s 3 ".ciog[0].cog";
@@ -174646,8 +174578,8 @@ createNode mesh -n "polySurfaceShape65" -p "|books_bottom|books38|book_normal_th
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
 	rename -uid "737E05A4-48B3-E830-5A79-FAACC727A54A";
-	setAttr -s 23 ".lnk";
-	setAttr -s 23 ".slnk";
+	setAttr -s 27 ".lnk";
+	setAttr -s 27 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
 	rename -uid "05585A7D-4203-6991-4B67-9492911C8506";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
@@ -190199,13 +190131,6 @@ createNode groupParts -n "groupParts50";
 	rename -uid "8A45532D-4F56-A1FC-C6EA-6595C560114B";
 	setAttr ".ihi" 0;
 	setAttr ".ic" -type "componentList" 8 "e[317]" "e[369]" "e[1196]" "e[1248]" "e[2075]" "e[2127]" "e[2954]" "e[3006]";
-createNode groupId -n "groupId225";
-	rename -uid "BBA40E8E-4428-416F-0B3F-E6858939C024";
-	setAttr ".ihi" 0;
-createNode groupParts -n "groupParts51";
-	rename -uid "1EE3C003-4F58-54DF-D999-3D9F836CDB18";
-	setAttr ".ihi" 0;
-	setAttr ".ic" -type "componentList" 1 "f[0:1667]";
 createNode polyLayoutUV -n "polyLayoutUV16";
 	rename -uid "819CE2CC-449D-66EA-3639-6E99D947DFCF";
 	setAttr ".uopa" yes;
@@ -190231,13 +190156,6 @@ createNode groupParts -n "groupParts54";
 	rename -uid "74531526-4F5D-0029-37B3-AF8E68810B38";
 	setAttr ".ihi" 0;
 	setAttr ".ic" -type "componentList" 8 "e[317]" "e[369]" "e[1196]" "e[1248]" "e[2075]" "e[2127]" "e[2954]" "e[3006]";
-createNode groupId -n "groupId229";
-	rename -uid "6CE7E2DA-4378-D5C0-A142-818B032A3DB4";
-	setAttr ".ihi" 0;
-createNode groupParts -n "groupParts55";
-	rename -uid "9E244E91-4867-D5B3-B381-159A178DEDB5";
-	setAttr ".ihi" 0;
-	setAttr ".ic" -type "componentList" 1 "f[0:1667]";
 createNode polyLayoutUV -n "polyLayoutUV17";
 	rename -uid "3626CECF-4C42-6ADE-48A9-3387490A3E87";
 	setAttr ".uopa" yes;
@@ -192586,17 +192504,11 @@ createNode groupId -n "groupId230";
 createNode groupId -n "groupId231";
 	rename -uid "C5A86CDA-4530-DE94-3C7A-A8BF763C7ACC";
 	setAttr ".ihi" 0;
-createNode groupId -n "groupId232";
-	rename -uid "B3C12D7F-4E18-A766-80BC-3C85F2CA5C75";
-	setAttr ".ihi" 0;
 createNode groupId -n "groupId233";
 	rename -uid "4DCE0166-4E0D-7CF3-DD48-F7AFA56E9CE0";
 	setAttr ".ihi" 0;
 createNode groupId -n "groupId234";
 	rename -uid "13531A52-4B53-6C04-CD3C-94822119B765";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId235";
-	rename -uid "720307BA-437D-631B-AAF6-99A955A2BAB1";
 	setAttr ".ihi" 0;
 createNode transferAttributes -n "transferAttributes9";
 	rename -uid "FAC90A0E-4145-117C-438C-19B9258A91AD";
@@ -192626,13 +192538,6 @@ createNode groupParts -n "groupParts57";
 	rename -uid "04B02A1D-4E73-A880-4422-21950781DB89";
 	setAttr ".ihi" 0;
 	setAttr ".ic" -type "componentList" 8 "e[317]" "e[369]" "e[1196]" "e[1248]" "e[2075]" "e[2127]" "e[2954]" "e[3006]";
-createNode groupId -n "groupId238";
-	rename -uid "92C595EA-4E3B-9DC6-9F50-75A6091213AC";
-	setAttr ".ihi" 0;
-createNode groupParts -n "groupParts58";
-	rename -uid "876E0F24-4E64-A7CE-A246-5B9DB2C912D0";
-	setAttr ".ihi" 0;
-	setAttr ".ic" -type "componentList" 1 "f[0:1667]";
 createNode transferAttributes -n "transferAttributes11";
 	rename -uid "4A460194-4371-EA57-2998-A6AD4CC9C744";
 	setAttr ".uvs" 2;
@@ -192654,13 +192559,6 @@ createNode groupParts -n "groupParts60";
 	rename -uid "D1D4BD32-40B2-629F-9138-49B311907B0C";
 	setAttr ".ihi" 0;
 	setAttr ".ic" -type "componentList" 8 "e[317]" "e[369]" "e[1196]" "e[1248]" "e[2075]" "e[2127]" "e[2954]" "e[3006]";
-createNode groupId -n "groupId241";
-	rename -uid "C1BD030A-41D7-5CA2-F667-CA874145E0EA";
-	setAttr ".ihi" 0;
-createNode groupParts -n "groupParts61";
-	rename -uid "6290E7B2-41C2-9D99-8CA6-6D88AF9D5511";
-	setAttr ".ihi" 0;
-	setAttr ".ic" -type "componentList" 1 "f[0:1667]";
 createNode polyMapDel -n "polyMapDel19";
 	rename -uid "9CF0E5BC-4C1A-7182-C348-03A32F0AE168";
 	setAttr ".uopa" yes;
@@ -193152,48 +193050,96 @@ createNode shadingEngine -n "lambert13SG";
 	setAttr ".ro" yes;
 createNode materialInfo -n "materialInfo20";
 	rename -uid "8819E2C4-4206-B676-4E32-DAAD8E51C542";
+createNode lambert -n "flower_white_mat";
+	rename -uid "F30301C4-4C6C-7DEB-2A33-5498EEE14EC1";
+createNode shadingEngine -n "lambert14SG";
+	rename -uid "FD54048C-4CEB-4C2B-5AD2-E2B56C8310EA";
+	setAttr ".ihi" 0;
+	setAttr -s 4 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo21";
+	rename -uid "3A6A5381-4A1A-E7CB-6EAB-A7A1ED7A83F3";
+createNode lambert -n "flower_pink_mat";
+	rename -uid "41F24B51-4EAA-9746-5626-8BAD1837B0CA";
+createNode shadingEngine -n "lambert15SG";
+	rename -uid "376072E3-4171-9506-C925-97A0ED808443";
+	setAttr ".ihi" 0;
+	setAttr -s 4 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo22";
+	rename -uid "C8860B0A-4F0D-E55F-4696-499A1AB557F0";
+createNode lambert -n "flower_blue_mat";
+	rename -uid "EAC3E5BF-488F-F263-39A6-12ABECCFB2DB";
+createNode shadingEngine -n "lambert16SG";
+	rename -uid "B14B4C8F-42AE-8073-9D76-C9920B28F7F2";
+	setAttr ".ihi" 0;
+	setAttr -s 4 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo23";
+	rename -uid "EEA738DA-4C1A-3862-5C31-E882749DB436";
+createNode file -n "Simple_Flower_openPBR_shader1_BaseColor_1";
+	rename -uid "A6D061F7-4FE9-F2FE-952D-EF97F4069BEE";
+	setAttr ".ftn" -type "string" "C:/GitHub/Kristen-Harris-UVU-AGD-Portfolio/MayaProjects/scenes/Cozy Cottage Room Project/Textures/Simple Flower_openPBR_shader1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
+createNode place2dTexture -n "place2dTexture21";
+	rename -uid "7D85E68A-4178-7753-7E8F-2CA9FEB54A20";
+createNode file -n "Simple_Flower_openPBR_shader1_BaseColor_2";
+	rename -uid "200F666A-4AA1-19BB-4722-259096F5B400";
+	setAttr ".ftn" -type "string" "C:/GitHub/Kristen-Harris-UVU-AGD-Portfolio/MayaProjects/scenes/Cozy Cottage Room Project/Textures/Simple Flower_openPBR_shader1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
+createNode place2dTexture -n "place2dTexture22";
+	rename -uid "0C62E799-44DF-B869-D189-17B252808310";
+createNode file -n "Simple_Flower_openPBR_shader1_BaseColor_3";
+	rename -uid "01A127E5-4102-2D9F-CA54-BEAD11BA1715";
+	setAttr ".ftn" -type "string" "C:/GitHub/Kristen-Harris-UVU-AGD-Portfolio/MayaProjects/scenes/Cozy Cottage Room Project/Textures/Simple Flower_openPBR_shader1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
+createNode place2dTexture -n "place2dTexture23";
+	rename -uid "2176B5DA-4EB0-5630-C520-AAA16175B69F";
+createNode lambert -n "vase_mat";
+	rename -uid "3685C2F3-44A8-3B28-05BA-7999CD3B95F1";
+createNode shadingEngine -n "lambert17SG";
+	rename -uid "35640B97-46E8-9B0C-E0F7-8A8283577385";
+	setAttr ".ihi" 0;
+	setAttr -s 2 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo24";
+	rename -uid "D3C91099-4A27-E8B2-E0E2-9D9245AA0AEB";
+createNode file -n "Flower_Vase_openPBR_shader1_BaseColor_1";
+	rename -uid "0199A237-42A6-4B11-CA7E-438E3FA7227F";
+	setAttr ".ftn" -type "string" "C:/GitHub/Kristen-Harris-UVU-AGD-Portfolio/MayaProjects/scenes/Cozy Cottage Room Project/Textures/Flower Vase_openPBR_shader1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB Encoded Rec.709 (sRGB)";
+createNode place2dTexture -n "place2dTexture24";
+	rename -uid "541ABAE5-4230-8083-4E46-DB8ED5B1E448";
+createNode file -n "Flower_Vase_openPBR_shader1_Normal_1";
+	rename -uid "B03FB931-420E-A0DF-F7A9-30A768CBE508";
+	setAttr ".ftn" -type "string" "C:/GitHub/Kristen-Harris-UVU-AGD-Portfolio/MayaProjects/scenes/Cozy Cottage Room Project/Textures/Flower Vase_openPBR_shader1_Normal.png";
+	setAttr ".cs" -type "string" "Raw";
+createNode place2dTexture -n "place2dTexture25";
+	rename -uid "2294FAFF-4DF1-51A6-D895-F0B0A449C34C";
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "9ECCC62C-479E-880D-2B3A-BF9E7CEE4EE2";
+	rename -uid "E9455FC3-45E2-F13D-E3ED-7D9784D2DEB1";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" -17212.915378634971 -1122.2696872664726 ;
-	setAttr ".tgi[0].vh" -type "double2" -15731.837455836341 -170.14816546735526 ;
-	setAttr -s 12 ".tgi[0].ni";
-	setAttr ".tgi[0].ni[0].x" -3460;
-	setAttr ".tgi[0].ni[0].y" -610;
+	setAttr ".tgi[0].vl" -type "double2" -15798.871673524702 -1532.614841201575 ;
+	setAttr ".tgi[0].vh" -type "double2" -15201.919752804846 -1148.8600350245258 ;
+	setAttr -s 6 ".tgi[0].ni";
+	setAttr ".tgi[0].ni[0].x" -15487.142578125;
+	setAttr ".tgi[0].ni[0].y" -1157.142822265625;
 	setAttr ".tgi[0].ni[0].nvs" 1923;
-	setAttr ".tgi[0].ni[1].x" -3767.142822265625;
-	setAttr ".tgi[0].ni[1].y" -632.85711669921875;
+	setAttr ".tgi[0].ni[1].x" -15180;
+	setAttr ".tgi[0].ni[1].y" -1157.142822265625;
 	setAttr ".tgi[0].ni[1].nvs" 1923;
-	setAttr ".tgi[0].ni[2].x" -2694.28564453125;
-	setAttr ".tgi[0].ni[2].y" -632.85711669921875;
+	setAttr ".tgi[0].ni[2].x" -15779.642578125;
+	setAttr ".tgi[0].ni[2].y" -1337.182861328125;
 	setAttr ".tgi[0].ni[2].nvs" 1923;
-	setAttr ".tgi[0].ni[3].x" -3001.428466796875;
-	setAttr ".tgi[0].ni[3].y" -610;
+	setAttr ".tgi[0].ni[3].x" -16001.0712890625;
+	setAttr ".tgi[0].ni[3].y" -1337.182861328125;
 	setAttr ".tgi[0].ni[3].nvs" 1923;
-	setAttr ".tgi[0].ni[4].x" -16248.5966796875;
-	setAttr ".tgi[0].ni[4].y" -407.5908203125;
+	setAttr ".tgi[0].ni[4].x" -15982.3056640625;
+	setAttr ".tgi[0].ni[4].y" -1167.969970703125;
 	setAttr ".tgi[0].ni[4].nvs" 1923;
-	setAttr ".tgi[0].ni[5].x" -16470.025390625;
-	setAttr ".tgi[0].ni[5].y" -407.5908203125;
+	setAttr ".tgi[0].ni[5].x" -15760.876953125;
+	setAttr ".tgi[0].ni[5].y" -1167.969970703125;
 	setAttr ".tgi[0].ni[5].nvs" 1923;
-	setAttr ".tgi[0].ni[6].x" -16864.98046875;
-	setAttr ".tgi[0].ni[6].y" -374.677978515625;
-	setAttr ".tgi[0].ni[6].nvs" 1923;
-	setAttr ".tgi[0].ni[7].x" -16643.55078125;
-	setAttr ".tgi[0].ni[7].y" -374.677978515625;
-	setAttr ".tgi[0].ni[7].nvs" 1923;
-	setAttr ".tgi[0].ni[8].x" -16578.16796875;
-	setAttr ".tgi[0].ni[8].y" -593.31329345703125;
-	setAttr ".tgi[0].ni[8].nvs" 1923;
-	setAttr ".tgi[0].ni[9].x" -16356.7392578125;
-	setAttr ".tgi[0].ni[9].y" -593.31329345703125;
-	setAttr ".tgi[0].ni[9].nvs" 1923;
-	setAttr ".tgi[0].ni[10].x" -16831.291015625;
-	setAttr ".tgi[0].ni[10].y" -684.46917724609375;
-	setAttr ".tgi[0].ni[10].nvs" 1923;
-	setAttr ".tgi[0].ni[11].x" -17052.71875;
-	setAttr ".tgi[0].ni[11].y" -684.46917724609375;
-	setAttr ".tgi[0].ni[11].nvs" 1923;
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -193213,7 +193159,7 @@ select -ne :renderPartition;
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 23 ".st";
+	setAttr -s 27 ".st";
 	setAttr -cb on ".an";
 	setAttr -cb on ".pt";
 select -ne :renderGlobalsList1;
@@ -193226,7 +193172,7 @@ select -ne :defaultShaderList1;
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 21 ".s";
+	setAttr -s 25 ".s";
 select -ne :postProcessList1;
 	setAttr -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -193234,11 +193180,11 @@ select -ne :postProcessList1;
 	setAttr -cb on ".bnm";
 	setAttr -s 2 ".p";
 select -ne :defaultRenderUtilityList1;
-	setAttr -s 18 ".u";
+	setAttr -s 23 ".u";
 select -ne :defaultRenderingList1;
 select -ne :lightList1;
 select -ne :defaultTextureList1;
-	setAttr -s 18 ".tx";
+	setAttr -s 23 ".tx";
 select -ne :standardSurface1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
@@ -193250,7 +193196,7 @@ select -ne :initialShadingGroup;
 	setAttr -cb on ".ihi";
 	setAttr -av -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 53 ".dsm";
+	setAttr -s 39 ".dsm";
 	setAttr -k on ".mwc";
 	setAttr -cb on ".an";
 	setAttr -cb on ".il";
@@ -193259,7 +193205,7 @@ select -ne :initialShadingGroup;
 	setAttr -cb on ".fo";
 	setAttr -cb on ".epo";
 	setAttr ".ro" yes;
-	setAttr -s 16 ".gn";
+	setAttr -s 10 ".gn";
 select -ne :initialParticleSE;
 	setAttr -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -193565,10 +193511,6 @@ connectAttr "groupId237.id" "|flower1|petals_group_1|petals_group_1Shape.iog.og[
 		;
 connectAttr "set9.mwc" "|flower1|petals_group_1|petals_group_1Shape.iog.og[1].gco"
 		;
-connectAttr "groupId238.id" "|flower1|petals_group_1|petals_group_1Shape.iog.og[2].gid"
-		;
-connectAttr ":initialShadingGroup.mwc" "|flower1|petals_group_1|petals_group_1Shape.iog.og[2].gco"
-		;
 connectAttr "transferAttributes11.og[0]" "|flower1|petals_group_2|petals_group_2Shape.i"
 		;
 connectAttr "groupId239.id" "|flower1|petals_group_2|petals_group_2Shape.iog.og[0].gid"
@@ -193578,10 +193520,6 @@ connectAttr "set6.mwc" "|flower1|petals_group_2|petals_group_2Shape.iog.og[0].gc
 connectAttr "groupId240.id" "|flower1|petals_group_2|petals_group_2Shape.iog.og[1].gid"
 		;
 connectAttr "set9.mwc" "|flower1|petals_group_2|petals_group_2Shape.iog.og[1].gco"
-		;
-connectAttr "groupId241.id" "|flower1|petals_group_2|petals_group_2Shape.iog.og[2].gid"
-		;
-connectAttr ":initialShadingGroup.mwc" "|flower1|petals_group_2|petals_group_2Shape.iog.og[2].gco"
 		;
 connectAttr "transferAttributes9.og[0]" "|flower1|flower_center|flower_centerShape.i"
 		;
@@ -193597,10 +193535,6 @@ connectAttr "groupId224.id" "|flower2|petals_group_1|petals_group_1Shape.iog.og[
 		;
 connectAttr "set9.mwc" "|flower2|petals_group_1|petals_group_1Shape.iog.og[1].gco"
 		;
-connectAttr "groupId225.id" "|flower2|petals_group_1|petals_group_1Shape.iog.og[2].gid"
-		;
-connectAttr ":initialShadingGroup.mwc" "|flower2|petals_group_1|petals_group_1Shape.iog.og[2].gco"
-		;
 connectAttr "polyTweakUV94.uvtk[0]" "|flower2|petals_group_1|petals_group_1Shape.uvst[0].uvtw"
 		;
 connectAttr "polyTweakUV95.out" "|flower2|petals_group_2|petals_group_2Shape.i";
@@ -193611,10 +193545,6 @@ connectAttr "set6.mwc" "|flower2|petals_group_2|petals_group_2Shape.iog.og[0].gc
 connectAttr "groupId228.id" "|flower2|petals_group_2|petals_group_2Shape.iog.og[1].gid"
 		;
 connectAttr "set9.mwc" "|flower2|petals_group_2|petals_group_2Shape.iog.og[1].gco"
-		;
-connectAttr "groupId229.id" "|flower2|petals_group_2|petals_group_2Shape.iog.og[2].gid"
-		;
-connectAttr ":initialShadingGroup.mwc" "|flower2|petals_group_2|petals_group_2Shape.iog.og[2].gco"
 		;
 connectAttr "polyTweakUV95.uvtk[0]" "|flower2|petals_group_2|petals_group_2Shape.uvst[0].uvtw"
 		;
@@ -193629,10 +193559,6 @@ connectAttr "groupId231.id" "|flower3|petals_group_1|petals_group_1Shape.iog.og[
 		;
 connectAttr "set9.mwc" "|flower3|petals_group_1|petals_group_1Shape.iog.og[1].gco"
 		;
-connectAttr "groupId232.id" "|flower3|petals_group_1|petals_group_1Shape.iog.og[2].gid"
-		;
-connectAttr ":initialShadingGroup.mwc" "|flower3|petals_group_1|petals_group_1Shape.iog.og[2].gco"
-		;
 connectAttr "groupId233.id" "|flower3|petals_group_2|petals_group_2Shape.iog.og[0].gid"
 		;
 connectAttr "set6.mwc" "|flower3|petals_group_2|petals_group_2Shape.iog.og[0].gco"
@@ -193640,10 +193566,6 @@ connectAttr "set6.mwc" "|flower3|petals_group_2|petals_group_2Shape.iog.og[0].gc
 connectAttr "groupId234.id" "|flower3|petals_group_2|petals_group_2Shape.iog.og[1].gid"
 		;
 connectAttr "set9.mwc" "|flower3|petals_group_2|petals_group_2Shape.iog.og[1].gco"
-		;
-connectAttr "groupId235.id" "|flower3|petals_group_2|petals_group_2Shape.iog.og[2].gid"
-		;
-connectAttr ":initialShadingGroup.mwc" "|flower3|petals_group_2|petals_group_2Shape.iog.og[2].gco"
 		;
 connectAttr "polyTweakUV82.out" "|books_top|books|book_small_wide|book_small_wideShape.i"
 		;
@@ -193684,6 +193606,10 @@ relationship "link" ":lightLinker1" "lambert10SG.message" ":defaultLightSet.mess
 relationship "link" ":lightLinker1" "lambert11SG.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "lambert12SG.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "lambert13SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert14SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert15SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert16SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert17SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "lambert1SG.message" ":defaultLightSet.message";
@@ -193707,6 +193633,10 @@ relationship "shadowLink" ":lightLinker1" "lambert10SG.message" ":defaultLightSe
 relationship "shadowLink" ":lightLinker1" "lambert11SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "lambert12SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "lambert13SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert14SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert15SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert16SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert17SG.message" ":defaultLightSet.message";
 connectAttr "layerManager.dli[0]" "defaultLayer.id";
 connectAttr "renderLayerManager.rlmi[0]" "defaultRenderLayer.rlid";
 connectAttr "polyCube2.out" "polyExtrudeFace1.ip";
@@ -195100,20 +195030,16 @@ connectAttr "polyMapCut34.out" "polyTweakUV88.ip";
 connectAttr "polyTweakUV88.out" "polyLayoutUV13.ip";
 connectAttr "polyLayoutUV13.out" "polyTweakUV89.ip";
 connectAttr "|flower2|flower_stem|polySurfaceShape72.o" "polyLayoutUV14.ip";
-connectAttr "groupParts51.og" "polyLayoutUV15.ip";
+connectAttr "groupParts50.og" "polyLayoutUV15.ip";
 connectAttr "|flower2|petals_group_1|polySurfaceShape73.o" "groupParts49.ig";
 connectAttr "groupId223.id" "groupParts49.gi";
 connectAttr "groupParts49.og" "groupParts50.ig";
 connectAttr "groupId224.id" "groupParts50.gi";
-connectAttr "groupParts50.og" "groupParts51.ig";
-connectAttr "groupId225.id" "groupParts51.gi";
-connectAttr "groupParts55.og" "polyLayoutUV16.ip";
+connectAttr "groupParts54.og" "polyLayoutUV16.ip";
 connectAttr "|flower2|petals_group_2|polySurfaceShape74.o" "groupParts53.ig";
 connectAttr "groupId227.id" "groupParts53.gi";
 connectAttr "groupParts53.og" "groupParts54.ig";
 connectAttr "groupId228.id" "groupParts54.gi";
-connectAttr "groupParts54.og" "groupParts55.ig";
-connectAttr "groupId229.id" "groupParts55.gi";
 connectAttr "|flower2|flower_center|polySurfaceShape75.o" "polyLayoutUV17.ip";
 connectAttr "polyLayoutUV16.out" "polyTweakUV90.ip";
 connectAttr "polyTweakUV90.out" "polyLayoutUV18.ip";
@@ -195134,7 +195060,7 @@ connectAttr "flower_centerShapeOrig.w" "transferAttributes9.ip[0].ig";
 connectAttr "flower_centerShapeOrig.o" "transferAttributes9.orggeom[0]";
 connectAttr "|flower3|flower_center|flower_centerShape.w" "transferAttributes9.src[0]"
 		;
-connectAttr "groupParts58.og" "transferAttributes10.ip[0].ig";
+connectAttr "groupParts57.og" "transferAttributes10.ip[0].ig";
 connectAttr "petals_group_1ShapeOrig.o" "transferAttributes10.orggeom[0]";
 connectAttr "|flower3|petals_group_1|petals_group_1Shape.w" "transferAttributes10.src[0]"
 		;
@@ -195142,9 +195068,7 @@ connectAttr "petals_group_1ShapeOrig.w" "groupParts56.ig";
 connectAttr "groupId236.id" "groupParts56.gi";
 connectAttr "groupParts56.og" "groupParts57.ig";
 connectAttr "groupId237.id" "groupParts57.gi";
-connectAttr "groupParts57.og" "groupParts58.ig";
-connectAttr "groupId238.id" "groupParts58.gi";
-connectAttr "groupParts61.og" "transferAttributes11.ip[0].ig";
+connectAttr "groupParts60.og" "transferAttributes11.ip[0].ig";
 connectAttr "petals_group_2ShapeOrig.o" "transferAttributes11.orggeom[0]";
 connectAttr "|flower3|petals_group_2|petals_group_2Shape.w" "transferAttributes11.src[0]"
 		;
@@ -195152,8 +195076,6 @@ connectAttr "petals_group_2ShapeOrig.w" "groupParts59.ig";
 connectAttr "groupId239.id" "groupParts59.gi";
 connectAttr "groupParts59.og" "groupParts60.ig";
 connectAttr "groupId240.id" "groupParts60.gi";
-connectAttr "groupParts60.og" "groupParts61.ig";
-connectAttr "groupId241.id" "groupParts61.gi";
 connectAttr "polySurfaceShape76.o" "polyMapDel19.ip";
 connectAttr "polyMapDel19.out" "polyAutoProj15.ip";
 connectAttr "pCubeShape12.wm" "polyAutoProj15.mp";
@@ -195506,29 +195428,237 @@ connectAttr "|books_bottom|books38|book_small_wide|book_small_wideShape.iog" "la
 		 -na;
 connectAttr "lambert13SG.msg" "materialInfo20.sg";
 connectAttr "book4_mat.msg" "materialInfo20.m";
-connectAttr "large_bookshelf_openPBR_shader1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+connectAttr "Simple_Flower_openPBR_shader1_BaseColor_3.oc" "flower_white_mat.c";
+connectAttr "flower_white_mat.oc" "lambert14SG.ss";
+connectAttr "|flower3|flower_center|flower_centerShape.iog" "lambert14SG.dsm" -na
 		;
-connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+connectAttr "|flower3|petals_group_2|petals_group_2Shape.iog" "lambert14SG.dsm" 
+		-na;
+connectAttr "|flower3|petals_group_1|petals_group_1Shape.iog" "lambert14SG.dsm" 
+		-na;
+connectAttr "|flower3|flower_stem|flower_stemShape.iog" "lambert14SG.dsm" -na;
+connectAttr "lambert14SG.msg" "materialInfo21.sg";
+connectAttr "flower_white_mat.msg" "materialInfo21.m";
+connectAttr "Simple_Flower_openPBR_shader1_BaseColor_3.msg" "materialInfo21.t" -na
 		;
-connectAttr "lambert3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+connectAttr "Simple_Flower_openPBR_shader1_BaseColor_2.oc" "flower_pink_mat.c";
+connectAttr "flower_pink_mat.oc" "lambert15SG.ss";
+connectAttr "|flower1|flower_center|flower_centerShape.iog" "lambert15SG.dsm" -na
 		;
-connectAttr "bookshelf_doorframe_mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+connectAttr "|flower1|petals_group_2|petals_group_2Shape.iog" "lambert15SG.dsm" 
+		-na;
+connectAttr "|flower1|petals_group_1|petals_group_1Shape.iog" "lambert15SG.dsm" 
+		-na;
+connectAttr "|flower1|flower_stem|flower_stemShape.iog" "lambert15SG.dsm" -na;
+connectAttr "lambert15SG.msg" "materialInfo22.sg";
+connectAttr "flower_pink_mat.msg" "materialInfo22.m";
+connectAttr "Simple_Flower_openPBR_shader1_BaseColor_2.msg" "materialInfo22.t" -na
 		;
-connectAttr "lambert12SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
+connectAttr "Simple_Flower_openPBR_shader1_BaseColor_1.oc" "flower_blue_mat.c";
+connectAttr "flower_blue_mat.oc" "lambert16SG.ss";
+connectAttr "|flower2|flower_center|flower_centerShape.iog" "lambert16SG.dsm" -na
 		;
-connectAttr "book3_mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
+connectAttr "|flower2|petals_group_2|petals_group_2Shape.iog" "lambert16SG.dsm" 
+		-na;
+connectAttr "|flower2|petals_group_1|petals_group_1Shape.iog" "lambert16SG.dsm" 
+		-na;
+connectAttr "|flower2|flower_stem|flower_stemShape.iog" "lambert16SG.dsm" -na;
+connectAttr "lambert16SG.msg" "materialInfo23.sg";
+connectAttr "flower_blue_mat.msg" "materialInfo23.m";
+connectAttr "Simple_Flower_openPBR_shader1_BaseColor_1.msg" "materialInfo23.t" -na
 		;
-connectAttr "book4_mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
+connectAttr ":defaultColorMgtGlobals.cme" "Simple_Flower_openPBR_shader1_BaseColor_1.cme"
 		;
-connectAttr "lambert13SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
+connectAttr ":defaultColorMgtGlobals.cfe" "Simple_Flower_openPBR_shader1_BaseColor_1.cmcf"
 		;
-connectAttr "book2_mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
+connectAttr ":defaultColorMgtGlobals.cfp" "Simple_Flower_openPBR_shader1_BaseColor_1.cmcp"
 		;
-connectAttr "lambert11SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
+connectAttr ":defaultColorMgtGlobals.wsn" "Simple_Flower_openPBR_shader1_BaseColor_1.ws"
 		;
-connectAttr "lambert10SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
+connectAttr "place2dTexture21.c" "Simple_Flower_openPBR_shader1_BaseColor_1.c";
+connectAttr "place2dTexture21.tf" "Simple_Flower_openPBR_shader1_BaseColor_1.tf"
 		;
-connectAttr "book1_mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
+connectAttr "place2dTexture21.rf" "Simple_Flower_openPBR_shader1_BaseColor_1.rf"
+		;
+connectAttr "place2dTexture21.mu" "Simple_Flower_openPBR_shader1_BaseColor_1.mu"
+		;
+connectAttr "place2dTexture21.mv" "Simple_Flower_openPBR_shader1_BaseColor_1.mv"
+		;
+connectAttr "place2dTexture21.s" "Simple_Flower_openPBR_shader1_BaseColor_1.s";
+connectAttr "place2dTexture21.wu" "Simple_Flower_openPBR_shader1_BaseColor_1.wu"
+		;
+connectAttr "place2dTexture21.wv" "Simple_Flower_openPBR_shader1_BaseColor_1.wv"
+		;
+connectAttr "place2dTexture21.re" "Simple_Flower_openPBR_shader1_BaseColor_1.re"
+		;
+connectAttr "place2dTexture21.of" "Simple_Flower_openPBR_shader1_BaseColor_1.of"
+		;
+connectAttr "place2dTexture21.r" "Simple_Flower_openPBR_shader1_BaseColor_1.ro";
+connectAttr "place2dTexture21.n" "Simple_Flower_openPBR_shader1_BaseColor_1.n";
+connectAttr "place2dTexture21.vt1" "Simple_Flower_openPBR_shader1_BaseColor_1.vt1"
+		;
+connectAttr "place2dTexture21.vt2" "Simple_Flower_openPBR_shader1_BaseColor_1.vt2"
+		;
+connectAttr "place2dTexture21.vt3" "Simple_Flower_openPBR_shader1_BaseColor_1.vt3"
+		;
+connectAttr "place2dTexture21.vc1" "Simple_Flower_openPBR_shader1_BaseColor_1.vc1"
+		;
+connectAttr "place2dTexture21.o" "Simple_Flower_openPBR_shader1_BaseColor_1.uv";
+connectAttr "place2dTexture21.ofs" "Simple_Flower_openPBR_shader1_BaseColor_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Simple_Flower_openPBR_shader1_BaseColor_2.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Simple_Flower_openPBR_shader1_BaseColor_2.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Simple_Flower_openPBR_shader1_BaseColor_2.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Simple_Flower_openPBR_shader1_BaseColor_2.ws"
+		;
+connectAttr "place2dTexture22.c" "Simple_Flower_openPBR_shader1_BaseColor_2.c";
+connectAttr "place2dTexture22.tf" "Simple_Flower_openPBR_shader1_BaseColor_2.tf"
+		;
+connectAttr "place2dTexture22.rf" "Simple_Flower_openPBR_shader1_BaseColor_2.rf"
+		;
+connectAttr "place2dTexture22.mu" "Simple_Flower_openPBR_shader1_BaseColor_2.mu"
+		;
+connectAttr "place2dTexture22.mv" "Simple_Flower_openPBR_shader1_BaseColor_2.mv"
+		;
+connectAttr "place2dTexture22.s" "Simple_Flower_openPBR_shader1_BaseColor_2.s";
+connectAttr "place2dTexture22.wu" "Simple_Flower_openPBR_shader1_BaseColor_2.wu"
+		;
+connectAttr "place2dTexture22.wv" "Simple_Flower_openPBR_shader1_BaseColor_2.wv"
+		;
+connectAttr "place2dTexture22.re" "Simple_Flower_openPBR_shader1_BaseColor_2.re"
+		;
+connectAttr "place2dTexture22.of" "Simple_Flower_openPBR_shader1_BaseColor_2.of"
+		;
+connectAttr "place2dTexture22.r" "Simple_Flower_openPBR_shader1_BaseColor_2.ro";
+connectAttr "place2dTexture22.n" "Simple_Flower_openPBR_shader1_BaseColor_2.n";
+connectAttr "place2dTexture22.vt1" "Simple_Flower_openPBR_shader1_BaseColor_2.vt1"
+		;
+connectAttr "place2dTexture22.vt2" "Simple_Flower_openPBR_shader1_BaseColor_2.vt2"
+		;
+connectAttr "place2dTexture22.vt3" "Simple_Flower_openPBR_shader1_BaseColor_2.vt3"
+		;
+connectAttr "place2dTexture22.vc1" "Simple_Flower_openPBR_shader1_BaseColor_2.vc1"
+		;
+connectAttr "place2dTexture22.o" "Simple_Flower_openPBR_shader1_BaseColor_2.uv";
+connectAttr "place2dTexture22.ofs" "Simple_Flower_openPBR_shader1_BaseColor_2.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Simple_Flower_openPBR_shader1_BaseColor_3.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Simple_Flower_openPBR_shader1_BaseColor_3.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Simple_Flower_openPBR_shader1_BaseColor_3.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Simple_Flower_openPBR_shader1_BaseColor_3.ws"
+		;
+connectAttr "place2dTexture23.c" "Simple_Flower_openPBR_shader1_BaseColor_3.c";
+connectAttr "place2dTexture23.tf" "Simple_Flower_openPBR_shader1_BaseColor_3.tf"
+		;
+connectAttr "place2dTexture23.rf" "Simple_Flower_openPBR_shader1_BaseColor_3.rf"
+		;
+connectAttr "place2dTexture23.mu" "Simple_Flower_openPBR_shader1_BaseColor_3.mu"
+		;
+connectAttr "place2dTexture23.mv" "Simple_Flower_openPBR_shader1_BaseColor_3.mv"
+		;
+connectAttr "place2dTexture23.s" "Simple_Flower_openPBR_shader1_BaseColor_3.s";
+connectAttr "place2dTexture23.wu" "Simple_Flower_openPBR_shader1_BaseColor_3.wu"
+		;
+connectAttr "place2dTexture23.wv" "Simple_Flower_openPBR_shader1_BaseColor_3.wv"
+		;
+connectAttr "place2dTexture23.re" "Simple_Flower_openPBR_shader1_BaseColor_3.re"
+		;
+connectAttr "place2dTexture23.of" "Simple_Flower_openPBR_shader1_BaseColor_3.of"
+		;
+connectAttr "place2dTexture23.r" "Simple_Flower_openPBR_shader1_BaseColor_3.ro";
+connectAttr "place2dTexture23.n" "Simple_Flower_openPBR_shader1_BaseColor_3.n";
+connectAttr "place2dTexture23.vt1" "Simple_Flower_openPBR_shader1_BaseColor_3.vt1"
+		;
+connectAttr "place2dTexture23.vt2" "Simple_Flower_openPBR_shader1_BaseColor_3.vt2"
+		;
+connectAttr "place2dTexture23.vt3" "Simple_Flower_openPBR_shader1_BaseColor_3.vt3"
+		;
+connectAttr "place2dTexture23.vc1" "Simple_Flower_openPBR_shader1_BaseColor_3.vc1"
+		;
+connectAttr "place2dTexture23.o" "Simple_Flower_openPBR_shader1_BaseColor_3.uv";
+connectAttr "place2dTexture23.ofs" "Simple_Flower_openPBR_shader1_BaseColor_3.fs"
+		;
+connectAttr "Flower_Vase_openPBR_shader1_BaseColor_1.oc" "vase_mat.c";
+connectAttr "Flower_Vase_openPBR_shader1_Normal_1.oc" "vase_mat.n";
+connectAttr "vase_mat.oc" "lambert17SG.ss";
+connectAttr "flower_vaseShape.iog" "lambert17SG.dsm" -na;
+connectAttr "lambert17SG.msg" "materialInfo24.sg";
+connectAttr "vase_mat.msg" "materialInfo24.m";
+connectAttr "Flower_Vase_openPBR_shader1_BaseColor_1.msg" "materialInfo24.t" -na
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Flower_Vase_openPBR_shader1_BaseColor_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Flower_Vase_openPBR_shader1_BaseColor_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Flower_Vase_openPBR_shader1_BaseColor_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Flower_Vase_openPBR_shader1_BaseColor_1.ws"
+		;
+connectAttr "place2dTexture24.c" "Flower_Vase_openPBR_shader1_BaseColor_1.c";
+connectAttr "place2dTexture24.tf" "Flower_Vase_openPBR_shader1_BaseColor_1.tf";
+connectAttr "place2dTexture24.rf" "Flower_Vase_openPBR_shader1_BaseColor_1.rf";
+connectAttr "place2dTexture24.mu" "Flower_Vase_openPBR_shader1_BaseColor_1.mu";
+connectAttr "place2dTexture24.mv" "Flower_Vase_openPBR_shader1_BaseColor_1.mv";
+connectAttr "place2dTexture24.s" "Flower_Vase_openPBR_shader1_BaseColor_1.s";
+connectAttr "place2dTexture24.wu" "Flower_Vase_openPBR_shader1_BaseColor_1.wu";
+connectAttr "place2dTexture24.wv" "Flower_Vase_openPBR_shader1_BaseColor_1.wv";
+connectAttr "place2dTexture24.re" "Flower_Vase_openPBR_shader1_BaseColor_1.re";
+connectAttr "place2dTexture24.of" "Flower_Vase_openPBR_shader1_BaseColor_1.of";
+connectAttr "place2dTexture24.r" "Flower_Vase_openPBR_shader1_BaseColor_1.ro";
+connectAttr "place2dTexture24.n" "Flower_Vase_openPBR_shader1_BaseColor_1.n";
+connectAttr "place2dTexture24.vt1" "Flower_Vase_openPBR_shader1_BaseColor_1.vt1"
+		;
+connectAttr "place2dTexture24.vt2" "Flower_Vase_openPBR_shader1_BaseColor_1.vt2"
+		;
+connectAttr "place2dTexture24.vt3" "Flower_Vase_openPBR_shader1_BaseColor_1.vt3"
+		;
+connectAttr "place2dTexture24.vc1" "Flower_Vase_openPBR_shader1_BaseColor_1.vc1"
+		;
+connectAttr "place2dTexture24.o" "Flower_Vase_openPBR_shader1_BaseColor_1.uv";
+connectAttr "place2dTexture24.ofs" "Flower_Vase_openPBR_shader1_BaseColor_1.fs";
+connectAttr ":defaultColorMgtGlobals.cme" "Flower_Vase_openPBR_shader1_Normal_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Flower_Vase_openPBR_shader1_Normal_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Flower_Vase_openPBR_shader1_Normal_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Flower_Vase_openPBR_shader1_Normal_1.ws"
+		;
+connectAttr "place2dTexture25.c" "Flower_Vase_openPBR_shader1_Normal_1.c";
+connectAttr "place2dTexture25.tf" "Flower_Vase_openPBR_shader1_Normal_1.tf";
+connectAttr "place2dTexture25.rf" "Flower_Vase_openPBR_shader1_Normal_1.rf";
+connectAttr "place2dTexture25.mu" "Flower_Vase_openPBR_shader1_Normal_1.mu";
+connectAttr "place2dTexture25.mv" "Flower_Vase_openPBR_shader1_Normal_1.mv";
+connectAttr "place2dTexture25.s" "Flower_Vase_openPBR_shader1_Normal_1.s";
+connectAttr "place2dTexture25.wu" "Flower_Vase_openPBR_shader1_Normal_1.wu";
+connectAttr "place2dTexture25.wv" "Flower_Vase_openPBR_shader1_Normal_1.wv";
+connectAttr "place2dTexture25.re" "Flower_Vase_openPBR_shader1_Normal_1.re";
+connectAttr "place2dTexture25.of" "Flower_Vase_openPBR_shader1_Normal_1.of";
+connectAttr "place2dTexture25.r" "Flower_Vase_openPBR_shader1_Normal_1.ro";
+connectAttr "place2dTexture25.n" "Flower_Vase_openPBR_shader1_Normal_1.n";
+connectAttr "place2dTexture25.vt1" "Flower_Vase_openPBR_shader1_Normal_1.vt1";
+connectAttr "place2dTexture25.vt2" "Flower_Vase_openPBR_shader1_Normal_1.vt2";
+connectAttr "place2dTexture25.vt3" "Flower_Vase_openPBR_shader1_Normal_1.vt3";
+connectAttr "place2dTexture25.vc1" "Flower_Vase_openPBR_shader1_Normal_1.vc1";
+connectAttr "place2dTexture25.o" "Flower_Vase_openPBR_shader1_Normal_1.uv";
+connectAttr "place2dTexture25.ofs" "Flower_Vase_openPBR_shader1_Normal_1.fs";
+connectAttr "vase_mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+		;
+connectAttr "lambert17SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+		;
+connectAttr "Flower_Vase_openPBR_shader1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+		;
+connectAttr "place2dTexture25.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+		;
+connectAttr "place2dTexture24.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
+		;
+connectAttr "Flower_Vase_openPBR_shader1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
 		;
 connectAttr "lambert1SG.pa" ":renderPartition.st" -na;
 connectAttr "lambert2SG.pa" ":renderPartition.st" -na;
@@ -195551,6 +195681,10 @@ connectAttr "lambert10SG.pa" ":renderPartition.st" -na;
 connectAttr "lambert11SG.pa" ":renderPartition.st" -na;
 connectAttr "lambert12SG.pa" ":renderPartition.st" -na;
 connectAttr "lambert13SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert14SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert15SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert16SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert17SG.pa" ":renderPartition.st" -na;
 connectAttr "curtain_mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "curtainrod_doorhandle_mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "bookshelf_doorframe_mat.msg" ":defaultShaderList1.s" -na;
@@ -195566,6 +195700,10 @@ connectAttr "book1_mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "book2_mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "book3_mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "book4_mat.msg" ":defaultShaderList1.s" -na;
+connectAttr "flower_white_mat.msg" ":defaultShaderList1.s" -na;
+connectAttr "flower_pink_mat.msg" ":defaultShaderList1.s" -na;
+connectAttr "flower_blue_mat.msg" ":defaultShaderList1.s" -na;
+connectAttr "vase_mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "place2dTexture1.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture2.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture3.msg" ":defaultRenderUtilityList1.u" -na;
@@ -195584,6 +195722,11 @@ connectAttr "place2dTexture17.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture18.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture19.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture20.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture21.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture22.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture23.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture24.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture25.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
 connectAttr "aiAreaLightShape1.ltd" ":lightList1.l" -na;
 connectAttr "curtain_openPBR_shader1_BaseColor_1.msg" ":defaultTextureList1.tx" 
@@ -195618,6 +195761,16 @@ connectAttr "carpet_height_1.msg" ":defaultTextureList1.tx" -na;
 connectAttr "carpet_normal_1.msg" ":defaultTextureList1.tx" -na;
 connectAttr "back_wall__hidden_by_bookshelf__1.msg" ":defaultTextureList1.tx" -na
 		;
+connectAttr "Simple_Flower_openPBR_shader1_BaseColor_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Simple_Flower_openPBR_shader1_BaseColor_2.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Simple_Flower_openPBR_shader1_BaseColor_3.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Flower_Vase_openPBR_shader1_BaseColor_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Flower_Vase_openPBR_shader1_Normal_1.msg" ":defaultTextureList1.tx"
+		 -na;
 connectAttr "roof_lShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "roof_rShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "chair_blockoutShape.iog" ":initialShadingGroup.dsm" -na;
@@ -195655,33 +195808,8 @@ connectAttr "chair_back_connectionShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "pCubeShape12.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "soft_chair_arm_l1Shape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "soft_chair_arm_r1Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "flower_vaseShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "pCubeShape19.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "pCubeShape20.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "|flower1|flower_stem|flower_stemShape.iog" ":initialShadingGroup.dsm"
-		 -na;
-connectAttr "|flower1|flower_center|flower_centerShape.iog" ":initialShadingGroup.dsm"
-		 -na;
-connectAttr "|flower2|flower_stem|flower_stemShape.iog" ":initialShadingGroup.dsm"
-		 -na;
-connectAttr "|flower2|flower_center|flower_centerShape.iog" ":initialShadingGroup.dsm"
-		 -na;
-connectAttr "|flower2|petals_group_1|petals_group_1Shape.iog.og[2]" ":initialShadingGroup.dsm"
-		 -na;
-connectAttr "|flower2|petals_group_2|petals_group_2Shape.iog.og[2]" ":initialShadingGroup.dsm"
-		 -na;
-connectAttr "|flower3|flower_stem|flower_stemShape.iog" ":initialShadingGroup.dsm"
-		 -na;
-connectAttr "|flower3|petals_group_1|petals_group_1Shape.iog.og[2]" ":initialShadingGroup.dsm"
-		 -na;
-connectAttr "|flower3|petals_group_2|petals_group_2Shape.iog.og[2]" ":initialShadingGroup.dsm"
-		 -na;
-connectAttr "|flower3|flower_center|flower_centerShape.iog" ":initialShadingGroup.dsm"
-		 -na;
-connectAttr "|flower1|petals_group_1|petals_group_1Shape.iog.og[2]" ":initialShadingGroup.dsm"
-		 -na;
-connectAttr "|flower1|petals_group_2|petals_group_2Shape.iog.og[2]" ":initialShadingGroup.dsm"
-		 -na;
 connectAttr "polySurfaceShape70.iog.og[0]" ":initialShadingGroup.dsm" -na;
 connectAttr "polySurfaceShape69.iog.og[0]" ":initialShadingGroup.dsm" -na;
 connectAttr "groupId15.msg" ":initialShadingGroup.gn" -na;
@@ -195692,12 +195820,6 @@ connectAttr "groupId134.msg" ":initialShadingGroup.gn" -na;
 connectAttr "groupId135.msg" ":initialShadingGroup.gn" -na;
 connectAttr "groupId146.msg" ":initialShadingGroup.gn" -na;
 connectAttr "groupId157.msg" ":initialShadingGroup.gn" -na;
-connectAttr "groupId225.msg" ":initialShadingGroup.gn" -na;
-connectAttr "groupId229.msg" ":initialShadingGroup.gn" -na;
-connectAttr "groupId232.msg" ":initialShadingGroup.gn" -na;
-connectAttr "groupId235.msg" ":initialShadingGroup.gn" -na;
-connectAttr "groupId238.msg" ":initialShadingGroup.gn" -na;
-connectAttr "groupId241.msg" ":initialShadingGroup.gn" -na;
 connectAttr "groupId242.msg" ":initialShadingGroup.gn" -na;
 connectAttr "groupId243.msg" ":initialShadingGroup.gn" -na;
 connectAttr "aiAreaLight1.iog" ":defaultLightSet.dsm" -na;

@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: Cozy Cottage Living Room.ma
-//Last modified: Thu, Dec 03, 2026 09:08:15 PM
+//Last modified: Thu, Dec 03, 2026 09:19:35 PM
 //Codeset: 1252
 requires maya "2026";
 requires -nodeType "sweepMeshCreator" -dataType "sweepMeshData" -dataType "sweepProfileData"
@@ -14,22 +14,22 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26200)";
-fileInfo "UUID" "A4BAD2C0-4452-56C4-36D5-2BB68B3F933D";
+fileInfo "UUID" "72707B93-4197-950A-3D92-4D9B625BCA40";
 createNode transform -s -n "persp";
 	rename -uid "B8C666BC-4E92-55A4-E7B5-52AB5579FB38";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -1.6129682805385848 -12.373914121595796 -13.478195874879887 ;
-	setAttr ".r" -type "double3" 67.80000000000409 208.79999999999933 0 ;
+	setAttr ".t" -type "double3" -2.8301529242883099 19.543155213743255 -2.4188465398511361 ;
+	setAttr ".r" -type "double3" 356.39999999978431 49.19999999995737 3.0422160914030278e-16 ;
 	setAttr ".rpt" -type "double3" 1.66089144467477e-14 1.2063959769382809e-14 9.471301489764385e-15 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "0B7D4970-4956-2962-2DC6-D291B5BD8E9D";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 13.20272883229015;
+	setAttr ".coi" 15.380757274857874;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
-	setAttr ".tp" -type "double3" 1.0230079889297485 1.029542845578852 -9.1760317229090482 ;
+	setAttr ".tp" -type "double3" -14.796099697172327 19.232963764349165 -10.047504309759912 ;
 	setAttr ".hc" -type "string" "viewSet -p %camera";
 createNode transform -s -n "top";
 	rename -uid "12AB6EEC-46A7-96F7-7A63-D68954992018";
@@ -59846,25 +59846,25 @@ createNode mesh -n "soft_chair_arm_r1Shape" -p "soft_chair_arm_r1";
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dr" 1;
-createNode transform -n "pCube16";
+createNode transform -n "book_normal";
 	rename -uid "F99F7F35-43C5-882D-09EA-F2BE89CD177B";
-	setAttr ".t" -type "double3" 0 17.829801030275242 -10.951058045337058 ;
+	setAttr ".t" -type "double3" -14.796099697172327 17.829801030275242 -10.951058045337058 ;
 	setAttr ".s" -type "double3" 0.49865570501122897 2.8063174392092471 1.7966743218681618 ;
 	setAttr ".rp" -type "double3" 0 -1.4031576586932086 0 ;
 	setAttr ".sp" -type "double3" 0 -0.49999962195602016 0 ;
 	setAttr ".spt" -type "double3" 0 -0.90315803673718742 0 ;
-createNode mesh -n "pCubeShape16" -p "pCube16";
+createNode mesh -n "book_normalShape" -p "book_normal";
 	rename -uid "627020B4-4F7F-6B96-27EC-8882D52D764C";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr ".pv" -type "double2" 0.5 0.625 ;
+	setAttr ".pv" -type "double2" 0 17.829803466796875 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
-createNode mesh -n "polySurfaceShape63" -p "pCube16";
+createNode mesh -n "polySurfaceShape63" -p "book_normal";
 	rename -uid "97C3F7D1-44D9-4960-000F-F0A659C92805";
 	setAttr -k off ".v";
 	setAttr ".io" yes;
@@ -65461,67 +65461,6 @@ createNode mesh -n "flower_vaseShape" -p "flower_vase";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "curve4";
-	rename -uid "304CB771-47EA-AF10-8D87-A2A52C7A192F";
-createNode nurbsCurve -n "curveShape4" -p "curve4";
-	rename -uid "D9FF48CC-490D-B2CD-5A31-33831A9C9E2A";
-	setAttr -k off ".v";
-	setAttr ".cc" -type "nurbsCurve" 
-		3 7 0 no 3
-		12 0 0 0 1 2 3 4 5 6 7 7 7
-		10
-		0.023562518459099291 0 0.0057859232040393116
-		0.018868213288602664 0 -0.97202925812762297
-		0.038141283285679117 0 -1.9356827579817681
-		0.018868213288602886 0 -2.9571554678271608
-		0.018868213288602664 0 -3.9979012476696392
-		0.038141283285679117 0 -5.0001008875179558
-		0.13450663327109869 0 -5.9637543873721004
-		0.25014505325359382 0 -6.965954027220409
-		0.58948831596163975 0 -8.0236926403960851
-		0.95738887902078729 0 -9.0047608085539252
-		;
-createNode transform -n "flower_stem";
-	rename -uid "680F2A46-4968-BBC8-5C19-D99D3C2BA11E";
-createNode mesh -n "flower_stemShape" -p "flower_stem";
-	rename -uid "84B61F16-4513-F1A3-5293-2DAB5F3E12E3";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "flower_center";
-	rename -uid "D6880B58-49B6-49FB-A69D-E4B204DC191A";
-	setAttr ".t" -type "double3" 0.835659651365524 0 -8.6957444563894679 ;
-	setAttr ".r" -type "double3" -91.330649131925469 -20.556137641236049 -1.6984179717855741e-15 ;
-	setAttr ".s" -type "double3" 0.5072776182482126 0.5072776182482126 0.5072776182482126 ;
-	setAttr ".rp" -type "double3" -5.631912916561761e-17 0.33212809196673043 0 ;
-	setAttr ".rpt" -type "double3" 0.1217292265031283 -0.33212809196673065 -0.30901628579803209 ;
-	setAttr ".sp" -type "double3" -1.1102230246251565e-16 0.65472648510232323 0 ;
-	setAttr ".spt" -type "double3" 5.4703173296898192e-17 -0.32259839313559185 0 ;
-createNode mesh -n "flower_centerShape" -p "flower_center";
-	rename -uid "60C781D3-4BBE-483B-BE04-A19F7256D28D";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".pv" -type "double2" 0.52499985694885254 0.67945307493209839 ;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 20 ".pt[102:121]" -type "float3"  0.076689124 0 0.024917813 
-		0.065235697 0 0.047396474 0.047396459 0 0.065235697 0.024917807 0 0.076689124 6.8176997e-09 
-		0 0.080635734 -0.024917796 0 0.076689124 -0.047396455 0 0.065235697 -0.065235645 
-		0 0.047396477 -0.076689117 0 0.024917837 -0.080635734 0 1.6890167e-08 -0.076689117 
-		0 -0.024917794 -0.065235645 0 -0.047396448 -0.047396459 0 -0.065235697 -0.0249178 
-		0 -0.076689124 9.220833e-09 0 -0.080635734 0.024917837 0 -0.076689124 0.047396481 
-		0 -0.065235697 0.065235719 0 -0.047396459 0.076689139 0 -0.024917796 0.080635734 
-		0 1.6890167e-08;
-	setAttr ".dr" 1;
 createNode transform -n "pCube17";
 	rename -uid "0688F321-48AB-EF41-7196-EFB07CCEB652";
 	setAttr ".t" -type "double3" 7.2905068517837481 0 -4.3327403809850242 ;
@@ -69417,7 +69356,43 @@ createNode mesh -n "flower_petal_shape3Shape" -p "transform5";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "petals_group_1";
+createNode transform -n "flower";
+	rename -uid "B7ABF50C-4B1D-6463-6E83-66979992337C";
+	setAttr ".t" -type "double3" -29.498935425410181 0 26.307860555765615 ;
+createNode transform -n "curve4" -p "flower";
+	rename -uid "304CB771-47EA-AF10-8D87-A2A52C7A192F";
+createNode nurbsCurve -n "curveShape4" -p "curve4";
+	rename -uid "D9FF48CC-490D-B2CD-5A31-33831A9C9E2A";
+	setAttr -k off ".v";
+	setAttr ".cc" -type "nurbsCurve" 
+		3 7 0 no 3
+		12 0 0 0 1 2 3 4 5 6 7 7 7
+		10
+		0.023562518459099291 0 0.0057859232040393116
+		0.018868213288602664 0 -0.97202925812762297
+		0.038141283285679117 0 -1.9356827579817681
+		0.018868213288602886 0 -2.9571554678271608
+		0.018868213288602664 0 -3.9979012476696392
+		0.038141283285679117 0 -5.0001008875179558
+		0.13450663327109869 0 -5.9637543873721004
+		0.25014505325359382 0 -6.965954027220409
+		0.58948831596163975 0 -8.0236926403960851
+		0.95738887902078729 0 -9.0047608085539252
+		;
+createNode transform -n "flower_stem" -p "flower";
+	rename -uid "680F2A46-4968-BBC8-5C19-D99D3C2BA11E";
+	setAttr ".it" no;
+createNode mesh -n "flower_stemShape" -p "flower_stem";
+	rename -uid "84B61F16-4513-F1A3-5293-2DAB5F3E12E3";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "petals_group_1" -p "flower";
 	rename -uid "305FB1E7-4008-124E-67DB-E5A68BC2EDF1";
 	setAttr ".rp" -type "double3" 1.0338229631373808 -0.0045090790056671048 -9.2027262798990748 ;
 	setAttr ".sp" -type "double3" 1.0338229631373808 -0.0045090790056671048 -9.2027262798990748 ;
@@ -69432,7 +69407,7 @@ createNode mesh -n "petals_group_1Shape" -p "petals_group_1";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "petals_group_2";
+createNode transform -n "petals_group_2" -p "flower";
 	rename -uid "6FEE122F-4AF6-095A-730B-6EABA313385B";
 	setAttr ".t" -type "double3" -0.017002287449120912 0.028348965009201033 0.038966071888784981 ;
 	setAttr ".r" -type "double3" 16.335904271880366 4.9015248660788009 -44.100170269296058 ;
@@ -74450,6 +74425,827 @@ createNode mesh -n "petals_group_2Shape" -p "petals_group_2";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "flower_center" -p "flower";
+	rename -uid "D6880B58-49B6-49FB-A69D-E4B204DC191A";
+	setAttr ".t" -type "double3" 0.835659651365524 0 -8.6957444563894679 ;
+	setAttr ".r" -type "double3" -91.330649131925469 -20.556137641236049 -1.6984179717855741e-15 ;
+	setAttr ".s" -type "double3" 0.5072776182482126 0.5072776182482126 0.5072776182482126 ;
+	setAttr ".rp" -type "double3" -5.631912916561761e-17 0.33212809196673043 0 ;
+	setAttr ".rpt" -type "double3" 0.1217292265031283 -0.33212809196673065 -0.30901628579803209 ;
+	setAttr ".sp" -type "double3" -1.1102230246251565e-16 0.65472648510232323 0 ;
+	setAttr ".spt" -type "double3" 5.4703173296898192e-17 -0.32259839313559185 0 ;
+createNode mesh -n "flower_centerShape" -p "flower_center";
+	rename -uid "60C781D3-4BBE-483B-BE04-A19F7256D28D";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.52499985694885254 0.67945307493209839 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 20 ".pt[102:121]" -type "float3"  0.076689124 0 0.024917813 
+		0.065235697 0 0.047396474 0.047396459 0 0.065235697 0.024917807 0 0.076689124 6.8176997e-09 
+		0 0.080635734 -0.024917796 0 0.076689124 -0.047396455 0 0.065235697 -0.065235645 
+		0 0.047396477 -0.076689117 0 0.024917837 -0.080635734 0 1.6890167e-08 -0.076689117 
+		0 -0.024917794 -0.065235645 0 -0.047396448 -0.047396459 0 -0.065235697 -0.0249178 
+		0 -0.076689124 9.220833e-09 0 -0.080635734 0.024917837 0 -0.076689124 0.047396481 
+		0 -0.065235697 0.065235719 0 -0.047396459 0.076689139 0 -0.024917796 0.080635734 
+		0 1.6890167e-08;
+	setAttr ".dr" 1;
+createNode transform -n "book_tall_thin_variant";
+	rename -uid "814A1B58-4958-D68A-1307-C99F1B1EC49E";
+	setAttr ".t" -type "double3" -13.981720884062971 17.829801030275242 -10.951058045337058 ;
+	setAttr ".s" -type "double3" 0.42572320666147762 3.3509653475787391 1.7966743218681618 ;
+	setAttr ".rp" -type "double3" 0 -1.4031576586932086 0 ;
+	setAttr ".sp" -type "double3" 0 -0.49999962195602016 0 ;
+	setAttr ".spt" -type "double3" 0 -0.90315803673718742 0 ;
+createNode mesh -n "book_tall_thin_variantShape" -p "book_tall_thin_variant";
+	rename -uid "2A2757DE-4617-021C-AAF4-069672E70E98";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0 17.829803466796875 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode mesh -n "polySurfaceShape63" -p "book_tall_thin_variant";
+	rename -uid "EE3B029B-42B7-1E2E-D145-A69ED1C2AC40";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 6 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 2 "f[2]" "f[9:11]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 2 "f[0]" "f[6:8]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
+	setAttr ".gtag[5].gtagnm" -type "string" "top";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
+	setAttr ".pv" -type "double2" 0.5 0.625 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 29 ".uvst[0].uvsp[0:28]" -type "float2" 0.375 0 0.625 0 0.375
+		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
+		 0.875 0.25 0.125 0 0.125 0.25 0.4375 0.25 0.5 0.25 0.5625 0.25 0.4375 0 0.4375 1
+		 0.5 0 0.5 1 0.5625 0 0.5625 1 0.4375 0.75 0.5 0.75 0.5625 0.75 0.4375 0.5 0.5 0.5
+		 0.5625 0.5;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 6 ".pt[14:19]" -type "float3"  0 0 0.02858033 0 0 0.02858033 
+		0 0 0.02858033 0 0 0.02858033 0 0 0.02858033 0 0 0.02858033;
+	setAttr -s 20 ".vt[0:19]"  -0.5 -0.5 0.46575481 0.5 -0.5 0.46575481
+		 -0.5 0.5 0.46575481 0.5 0.5 0.46575481 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5
+		 0.5 -0.5 -0.5 -0.25 0.5 0.5 0 0.5 0.5 0.25 0.5 0.5 -0.25 -0.5 0.5 0 -0.5 0.5 0.25 -0.5 0.5
+		 -0.25 -0.5 -0.5 0 -0.5 -0.5 0.25 -0.5 -0.5 -0.25 0.5 -0.5 0 0.5 -0.5 0.25 0.5 -0.5;
+	setAttr -s 30 ".ed[0:29]"  0 11 0 2 8 0 4 17 0 6 14 0 0 2 0 1 3 0 2 4 0
+		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0 8 9 0 9 10 0 10 3 0 11 12 0 12 13 0 13 1 0 13 10 1
+		 12 9 1 11 8 1 14 15 0 15 16 0 16 7 0 17 18 0 18 19 0 19 5 0 19 16 1 18 15 1 17 14 1;
+	setAttr -s 12 -ch 60 ".fc[0:11]" -type "polyFaces" 
+		f 4 0 20 -2 -5
+		mu 0 4 0 17 14 2
+		f 10 1 12 13 14 7 -27 -26 -25 -3 -7
+		mu 0 10 2 14 15 16 3 5 28 27 26 4
+		f 4 2 29 -4 -9
+		mu 0 4 4 26 23 6
+		f 10 3 21 22 23 11 -18 -17 -16 -1 -11
+		mu 0 10 6 23 24 25 7 9 22 20 18 8
+		f 4 -12 -10 -8 -6
+		mu 0 4 1 10 11 3
+		f 4 10 4 6 8
+		mu 0 4 12 0 2 13
+		f 4 -19 17 5 -15
+		mu 0 4 16 21 1 3
+		f 4 -20 16 18 -14
+		mu 0 4 15 19 21 16
+		f 4 -21 15 19 -13
+		mu 0 4 14 17 19 15
+		f 4 -28 26 9 -24
+		mu 0 4 25 28 5 7
+		f 4 -29 25 27 -23
+		mu 0 4 24 27 28 25
+		f 4 -30 24 28 -22
+		mu 0 4 23 26 27 24;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode mesh -n "polySurfaceShape64" -p "book_tall_thin_variant";
+	rename -uid "1466CAEB-4563-7511-8641-788389881447";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 6 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 5 "f[1]" "f[7:9]" "f[24]" "f[28]" "f[32:41]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 2 "f[43]" "f[49:51]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 4 "f[0]" "f[4:6]" "f[10:11]" "f[18:23]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 4 "f[3]" "f[15:17]" "f[29:31]" "f[44]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 4 "f[2]" "f[12:14]" "f[25:27]" "f[45]";
+	setAttr ".gtag[5].gtagnm" -type "string" "top";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 2 "f[42]" "f[46:48]";
+	setAttr ".pv" -type "double2" 0.5 0.625 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 104 ".uvst[0].uvsp[0:103]" -type "float2" 0.375 0 0.625 0 0.375
+		 0.25 0.625 0.25 -0.1246639 16.42664337 0 0 0.375 0.75 0.625 0.75 0.375 1 0.625 1
+		 0.875 0 0.875 0.25 0.125 0 0.125 0.25 0.4375 0.25 0.5 0.25 0.5625 0.25 0.4375 0 0.4375
+		 1 0.5 0 0.5 1 0.5625 0 0.5625 1 0.4375 0.75 0.5 0.75 0.5625 0.75 0 16.42664337 0
+		 0 0 0 0.375 0 0.4375 0 0.4375 0.25 0.375 0.25 0.625 0 0.875 0 0.875 0.25 0.625 0.25
+		 0.125 0 0.125 0.25 0.5625 0 0.5625 0.25 0.5 0 0.5 0.25 0.875 0 0.875 0.25 0.875 0.25
+		 0.875 0 0.125 0.25 0.125 0 0.125 0 0.125 0.25 0.375 0.25 0.4375 0.25 0.5 0.25 0.5625
+		 0.25 0.625 0.25 0.625 0.5 0.5625 0.5 0.5 0.5 0.4375 0.5 0.375 0.5 -0.24932782 19.23296356
+		 -0.12466391 19.23296356 -0.12466391 19.23296356 -0.24932782 19.23296356 0 19.23296356
+		 0 19.23296356 0.12466391 19.23296356 0.12466391 19.23296356 0.24932782 19.23296356
+		 0.24932782 19.23296356 0.24932782 19.23296356 0.24932782 19.23296356 -0.1246639 16.42664337
+		 0 0 0 0 0 0 0 0 0 0 -0.24932782 19.23296356 -0.24932782 19.23296356 -0.24932781 16.42664337
+		 -0.24932781 16.42664337 0 0 0 0 0 16.42664337 0.125 0.24566326 0.875 0.24566342 -0.24932781
+		 16.42664337 0 0 0 0 -0.24932781 16.42664337 0 0 0 0 0 0 0 0 0.24932781 16.42664337
+		 0.24932781 16.42664337 0.24932781 16.42664337 0.24932781 16.42664337 0.1246639 16.42664337
+		 0.1246639 16.42664337 0.125 0.0039867163 0.875 0.0039867265;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 56 ".vt[0:55]"  -0.49999988 -0.49999952 0.46575499 0.49999988 -0.49999952 0.46575499
+		 -0.49999988 0.50000143 0.46575499 0.49999988 0.50000143 0.46575499 -0.49999988 0.50000143 -0.50000143
+		 0.49999988 0.50000143 -0.50000143 -0.49999988 -0.49999952 -0.50000143 -0.24999994 0.48265505 -0.47141981
+		 -0.24999994 0.50000143 0.5 0 0.50000143 0.5 0.24999994 0.50000143 0.5 -0.24999994 -0.49999952 0.5
+		 0 -0.49999952 0.5 0.24999994 -0.49999952 0.5 0.24999994 0.48265505 -0.47141981 0 0.48265505 -0.47141981
+		 -0.24999994 -0.48405266 0.5 0.49999988 -0.49999952 -0.50000143 0 -0.48405266 0.5
+		 -0.49999988 -0.48405266 0.46575499 -0.6040886 -0.49999952 0.48371172 -0.2819342 -0.49999952 0.53798389
+		 -0.2819342 0.50000143 0.53798389 -0.6040886 0.50000143 0.48371172 0.64430898 -0.49999952 -0.50000143
+		 0.6040886 -0.49999952 0.48371172 0.64430898 0.50000143 -0.50000143 0.6040886 0.50000143 0.48371172
+		 -0.64430898 -0.49999952 -0.50000143 -0.64430898 0.50000143 -0.50000143 0.2819342 -0.49999952 0.53798389
+		 0.2819342 0.50000143 0.53798389 1.1132156e-16 -0.49999952 0.54005194 1.1132156e-16 0.50000143 0.54005194
+		 0.49999988 0.50000143 -0.51136398 0.49999988 -0.49999952 -0.51136398 0.64430898 0.50000143 -0.52570057
+		 0.64430898 -0.49999952 -0.52570057 -0.49999988 0.50000143 -0.51136398 -0.49999988 -0.49999952 -0.51136398
+		 -0.64430898 -0.49999952 -0.52570057 -0.64430898 0.50000143 -0.52570057 -0.49999988 0.48265505 0.46575499
+		 -0.24999994 0.48265505 0.5 0 0.48265505 0.5 0.24999994 0.48265505 0.5 0.49999988 0.48265505 0.46575499
+		 0.49999988 0.48265505 -0.50000143 -0.49999988 0.48265505 -0.50000143 -0.49999988 -0.48405266 -0.50000143
+		 -0.24999994 -0.48405266 -0.47141981 0 -0.48405266 -0.47141981 0.24999994 -0.48405266 -0.47141981
+		 0.49999988 -0.48405266 -0.50000143 0.49999988 -0.48405266 0.46575499 0.24999994 -0.48405266 0.5;
+	setAttr -s 106 ".ed[0:105]"  20 21 0 21 22 1 22 23 0 23 20 0 13 12 0 12 18 0
+		 18 55 0 55 13 0 25 24 0 24 26 1 26 27 0 27 25 0 28 20 0 23 29 0 29 28 1 31 30 1 30 25 0
+		 27 31 0 33 32 1 32 30 0 31 33 0 21 32 0 33 22 0 12 11 0 11 16 0 16 18 0 11 0 0 0 19 0
+		 19 16 0 4 2 0 2 42 0 42 48 0 48 4 0 11 21 1 20 0 1 8 2 0 2 23 1 22 8 1 1 17 0 17 24 1
+		 25 1 1 35 34 0 34 36 0 36 37 0 37 35 0 5 3 0 3 27 1 26 5 1 6 0 0 28 6 1 4 29 1 38 39 0
+		 39 40 0 40 41 0 41 38 0 13 1 0 30 13 1 3 10 0 10 31 1 32 12 1 10 9 0 9 33 1 9 8 0
+		 5 47 0 47 46 0 46 3 0 26 36 0 34 5 0 24 37 0 17 35 0 6 49 0 49 19 0 28 40 0 39 6 0
+		 29 41 0 4 38 0 8 43 0 43 42 0 9 44 0 44 43 0 10 45 0 45 44 0 46 45 0 53 52 0 52 14 1
+		 14 47 0 47 53 0 52 51 0 51 15 1 15 14 0 51 50 0 50 7 1 7 15 0 50 49 0 49 48 0 48 7 0
+		 1 54 0 54 53 0 53 17 0 55 54 0 14 45 1 15 44 1 7 43 1 52 55 1 51 18 1 50 16 1;
+	setAttr -s 52 -ch 212 ".fc[0:51]" -type "polyFaces" 
+		f 4 0 1 2 3
+		mu 0 4 29 30 31 32
+		f 4 4 5 6 7
+		mu 0 4 100 85 26 101
+		f 4 8 9 10 11
+		mu 0 4 33 34 35 36
+		f 4 12 -4 13 14
+		mu 0 4 37 29 32 38
+		f 4 15 16 -12 17
+		mu 0 4 40 39 33 36
+		f 4 18 19 -16 20
+		mu 0 4 42 41 39 40
+		f 4 -2 21 -19 22
+		mu 0 4 31 30 41 42
+		f 4 23 24 25 -6
+		mu 0 4 85 4 73 26
+		f 4 26 27 28 -25
+		mu 0 4 4 81 82 73
+		f 4 29 30 31 32
+		mu 0 4 79 61 64 80
+		f 4 -27 33 -1 34
+		mu 0 4 0 17 30 29
+		f 4 35 36 -3 37
+		mu 0 4 14 2 32 31
+		f 4 38 39 -9 40
+		mu 0 4 1 10 34 33
+		f 4 41 42 43 44
+		mu 0 4 43 44 45 46
+		f 4 45 46 -11 47
+		mu 0 4 11 3 36 35
+		f 4 48 -35 -13 49
+		mu 0 4 12 0 29 37
+		f 4 -30 50 -14 -37
+		mu 0 4 2 13 38 32
+		f 4 51 52 53 54
+		mu 0 4 47 48 49 50
+		f 4 55 -41 -17 56
+		mu 0 4 21 1 33 39
+		f 4 57 58 -18 -47
+		mu 0 4 3 16 40 36
+		f 4 -5 -57 -20 59
+		mu 0 4 19 21 39 41
+		f 4 60 61 -21 -59
+		mu 0 4 16 15 42 40
+		f 4 -24 -60 -22 -34
+		mu 0 4 17 19 41 30
+		f 4 62 -38 -23 -62
+		mu 0 4 15 14 31 42
+		f 4 -46 63 64 65
+		mu 0 4 69 71 72 70
+		f 4 -48 66 -43 67
+		mu 0 4 11 35 45 44
+		f 4 -10 68 -44 -67
+		mu 0 4 35 34 46 45
+		f 4 -40 69 -45 -69
+		mu 0 4 34 10 43 46
+		f 4 -49 70 71 -28
+		mu 0 4 81 88 91 82
+		f 4 -50 72 -53 73
+		mu 0 4 12 37 49 48
+		f 4 -15 74 -54 -73
+		mu 0 4 37 38 50 49
+		f 4 -51 75 -55 -75
+		mu 0 4 38 13 47 50
+		f 4 -36 76 77 -31
+		mu 0 4 61 62 63 64
+		f 4 -63 78 79 -77
+		mu 0 4 62 65 66 63
+		f 4 -61 80 81 -79
+		mu 0 4 65 67 68 66
+		f 4 -58 -66 82 -81
+		mu 0 4 67 69 70 68
+		f 4 83 84 85 86
+		mu 0 4 5 90 89 74
+		f 4 87 88 89 -85
+		mu 0 4 95 94 93 92
+		f 4 90 91 92 -89
+		mu 0 4 75 27 78 28
+		f 4 93 94 95 -92
+		mu 0 4 83 84 77 76
+		f 4 -39 96 97 98
+		mu 0 4 96 98 99 97
+		f 4 -56 -8 99 -97
+		mu 0 4 98 100 101 99
+		f 4 100 -83 -65 -86
+		mu 0 4 57 54 55 56
+		f 4 -94 105 -29 -72
+		mu 0 4 6 23 18 8
+		f 6 -33 -95 -71 -74 -52 -76
+		mu 0 6 13 86 102 12 48 47
+		f 6 -99 -87 -64 -68 -42 -70
+		mu 0 6 10 103 87 11 44 43
+		f 4 101 -82 -101 -90
+		mu 0 4 58 53 54 57
+		f 4 102 -80 -102 -93
+		mu 0 4 59 52 53 58
+		f 4 -78 -103 -96 -32
+		mu 0 4 51 52 59 60
+		f 4 -104 -84 -98 -100
+		mu 0 4 22 25 7 9
+		f 4 -105 -88 103 -7
+		mu 0 4 20 24 25 22
+		f 4 -106 -91 104 -26
+		mu 0 4 18 23 24 20;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "book_normal_thin";
+	rename -uid "F0AE96DD-43D7-98DA-5E8C-6D8CB7A0A77E";
+	setAttr ".t" -type "double3" -13.244770171296118 17.829801030275242 -10.951058045337058 ;
+	setAttr ".s" -type "double3" 0.37521010187742787 2.8063174392092471 1.7966743218681618 ;
+	setAttr ".rp" -type "double3" 0 -1.4031576586932086 0 ;
+	setAttr ".sp" -type "double3" 0 -0.49999962195602016 0 ;
+	setAttr ".spt" -type "double3" 0 -0.90315803673718742 0 ;
+createNode mesh -n "book_normal_thinShape" -p "book_normal_thin";
+	rename -uid "EE7095CA-4926-B13B-13D3-77A8592AAF2C";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0 17.829803466796875 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode mesh -n "polySurfaceShape63" -p "book_normal_thin";
+	rename -uid "E19FD1AE-4735-6F6F-07FD-F6A4C67B7CA0";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 6 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 2 "f[2]" "f[9:11]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 2 "f[0]" "f[6:8]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
+	setAttr ".gtag[5].gtagnm" -type "string" "top";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
+	setAttr ".pv" -type "double2" 0.5 0.625 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 29 ".uvst[0].uvsp[0:28]" -type "float2" 0.375 0 0.625 0 0.375
+		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
+		 0.875 0.25 0.125 0 0.125 0.25 0.4375 0.25 0.5 0.25 0.5625 0.25 0.4375 0 0.4375 1
+		 0.5 0 0.5 1 0.5625 0 0.5625 1 0.4375 0.75 0.5 0.75 0.5625 0.75 0.4375 0.5 0.5 0.5
+		 0.5625 0.5;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 6 ".pt[14:19]" -type "float3"  0 0 0.02858033 0 0 0.02858033 
+		0 0 0.02858033 0 0 0.02858033 0 0 0.02858033 0 0 0.02858033;
+	setAttr -s 20 ".vt[0:19]"  -0.5 -0.5 0.46575481 0.5 -0.5 0.46575481
+		 -0.5 0.5 0.46575481 0.5 0.5 0.46575481 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5
+		 0.5 -0.5 -0.5 -0.25 0.5 0.5 0 0.5 0.5 0.25 0.5 0.5 -0.25 -0.5 0.5 0 -0.5 0.5 0.25 -0.5 0.5
+		 -0.25 -0.5 -0.5 0 -0.5 -0.5 0.25 -0.5 -0.5 -0.25 0.5 -0.5 0 0.5 -0.5 0.25 0.5 -0.5;
+	setAttr -s 30 ".ed[0:29]"  0 11 0 2 8 0 4 17 0 6 14 0 0 2 0 1 3 0 2 4 0
+		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0 8 9 0 9 10 0 10 3 0 11 12 0 12 13 0 13 1 0 13 10 1
+		 12 9 1 11 8 1 14 15 0 15 16 0 16 7 0 17 18 0 18 19 0 19 5 0 19 16 1 18 15 1 17 14 1;
+	setAttr -s 12 -ch 60 ".fc[0:11]" -type "polyFaces" 
+		f 4 0 20 -2 -5
+		mu 0 4 0 17 14 2
+		f 10 1 12 13 14 7 -27 -26 -25 -3 -7
+		mu 0 10 2 14 15 16 3 5 28 27 26 4
+		f 4 2 29 -4 -9
+		mu 0 4 4 26 23 6
+		f 10 3 21 22 23 11 -18 -17 -16 -1 -11
+		mu 0 10 6 23 24 25 7 9 22 20 18 8
+		f 4 -12 -10 -8 -6
+		mu 0 4 1 10 11 3
+		f 4 10 4 6 8
+		mu 0 4 12 0 2 13
+		f 4 -19 17 5 -15
+		mu 0 4 16 21 1 3
+		f 4 -20 16 18 -14
+		mu 0 4 15 19 21 16
+		f 4 -21 15 19 -13
+		mu 0 4 14 17 19 15
+		f 4 -28 26 9 -24
+		mu 0 4 25 28 5 7
+		f 4 -29 25 27 -23
+		mu 0 4 24 27 28 25
+		f 4 -30 24 28 -22
+		mu 0 4 23 26 27 24;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode mesh -n "polySurfaceShape65" -p "book_normal_thin";
+	rename -uid "9B8F7471-479F-DC42-876B-49A8944B38F3";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 6 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 5 "f[1]" "f[7:9]" "f[24]" "f[28]" "f[32:41]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 2 "f[43]" "f[49:51]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 4 "f[0]" "f[4:6]" "f[10:11]" "f[18:23]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 4 "f[3]" "f[15:17]" "f[29:31]" "f[44]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 4 "f[2]" "f[12:14]" "f[25:27]" "f[45]";
+	setAttr ".gtag[5].gtagnm" -type "string" "top";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 2 "f[42]" "f[46:48]";
+	setAttr ".pv" -type "double2" 0.5 0.625 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 104 ".uvst[0].uvsp[0:103]" -type "float2" 0.375 0 0.625 0 0.375
+		 0.25 0.625 0.25 -0.1246639 16.42664337 0 0 0.375 0.75 0.625 0.75 0.375 1 0.625 1
+		 0.875 0 0.875 0.25 0.125 0 0.125 0.25 0.4375 0.25 0.5 0.25 0.5625 0.25 0.4375 0 0.4375
+		 1 0.5 0 0.5 1 0.5625 0 0.5625 1 0.4375 0.75 0.5 0.75 0.5625 0.75 0 16.42664337 0
+		 0 0 0 0.375 0 0.4375 0 0.4375 0.25 0.375 0.25 0.625 0 0.875 0 0.875 0.25 0.625 0.25
+		 0.125 0 0.125 0.25 0.5625 0 0.5625 0.25 0.5 0 0.5 0.25 0.875 0 0.875 0.25 0.875 0.25
+		 0.875 0 0.125 0.25 0.125 0 0.125 0 0.125 0.25 0.375 0.25 0.4375 0.25 0.5 0.25 0.5625
+		 0.25 0.625 0.25 0.625 0.5 0.5625 0.5 0.5 0.5 0.4375 0.5 0.375 0.5 -0.24932782 19.23296356
+		 -0.12466391 19.23296356 -0.12466391 19.23296356 -0.24932782 19.23296356 0 19.23296356
+		 0 19.23296356 0.12466391 19.23296356 0.12466391 19.23296356 0.24932782 19.23296356
+		 0.24932782 19.23296356 0.24932782 19.23296356 0.24932782 19.23296356 -0.1246639 16.42664337
+		 0 0 0 0 0 0 0 0 0 0 -0.24932782 19.23296356 -0.24932782 19.23296356 -0.24932781 16.42664337
+		 -0.24932781 16.42664337 0 0 0 0 0 16.42664337 0.125 0.24566326 0.875 0.24566342 -0.24932781
+		 16.42664337 0 0 0 0 -0.24932781 16.42664337 0 0 0 0 0 0 0 0 0.24932781 16.42664337
+		 0.24932781 16.42664337 0.24932781 16.42664337 0.24932781 16.42664337 0.1246639 16.42664337
+		 0.1246639 16.42664337 0.125 0.0039867163 0.875 0.0039867265;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 56 ".vt[0:55]"  -0.49999988 -0.49999952 0.46575499 0.49999988 -0.49999952 0.46575499
+		 -0.49999988 0.50000143 0.46575499 0.49999988 0.50000143 0.46575499 -0.49999988 0.50000143 -0.50000143
+		 0.49999988 0.50000143 -0.50000143 -0.49999988 -0.49999952 -0.50000143 -0.24999994 0.48265505 -0.47141981
+		 -0.24999994 0.50000143 0.5 0 0.50000143 0.5 0.24999994 0.50000143 0.5 -0.24999994 -0.49999952 0.5
+		 0 -0.49999952 0.5 0.24999994 -0.49999952 0.5 0.24999994 0.48265505 -0.47141981 0 0.48265505 -0.47141981
+		 -0.24999994 -0.48405266 0.5 0.49999988 -0.49999952 -0.50000143 0 -0.48405266 0.5
+		 -0.49999988 -0.48405266 0.46575499 -0.6040886 -0.49999952 0.48371172 -0.2819342 -0.49999952 0.53798389
+		 -0.2819342 0.50000143 0.53798389 -0.6040886 0.50000143 0.48371172 0.64430898 -0.49999952 -0.50000143
+		 0.6040886 -0.49999952 0.48371172 0.64430898 0.50000143 -0.50000143 0.6040886 0.50000143 0.48371172
+		 -0.64430898 -0.49999952 -0.50000143 -0.64430898 0.50000143 -0.50000143 0.2819342 -0.49999952 0.53798389
+		 0.2819342 0.50000143 0.53798389 1.1132156e-16 -0.49999952 0.54005194 1.1132156e-16 0.50000143 0.54005194
+		 0.49999988 0.50000143 -0.51136398 0.49999988 -0.49999952 -0.51136398 0.64430898 0.50000143 -0.52570057
+		 0.64430898 -0.49999952 -0.52570057 -0.49999988 0.50000143 -0.51136398 -0.49999988 -0.49999952 -0.51136398
+		 -0.64430898 -0.49999952 -0.52570057 -0.64430898 0.50000143 -0.52570057 -0.49999988 0.48265505 0.46575499
+		 -0.24999994 0.48265505 0.5 0 0.48265505 0.5 0.24999994 0.48265505 0.5 0.49999988 0.48265505 0.46575499
+		 0.49999988 0.48265505 -0.50000143 -0.49999988 0.48265505 -0.50000143 -0.49999988 -0.48405266 -0.50000143
+		 -0.24999994 -0.48405266 -0.47141981 0 -0.48405266 -0.47141981 0.24999994 -0.48405266 -0.47141981
+		 0.49999988 -0.48405266 -0.50000143 0.49999988 -0.48405266 0.46575499 0.24999994 -0.48405266 0.5;
+	setAttr -s 106 ".ed[0:105]"  20 21 0 21 22 1 22 23 0 23 20 0 13 12 0 12 18 0
+		 18 55 0 55 13 0 25 24 0 24 26 1 26 27 0 27 25 0 28 20 0 23 29 0 29 28 1 31 30 1 30 25 0
+		 27 31 0 33 32 1 32 30 0 31 33 0 21 32 0 33 22 0 12 11 0 11 16 0 16 18 0 11 0 0 0 19 0
+		 19 16 0 4 2 0 2 42 0 42 48 0 48 4 0 11 21 1 20 0 1 8 2 0 2 23 1 22 8 1 1 17 0 17 24 1
+		 25 1 1 35 34 0 34 36 0 36 37 0 37 35 0 5 3 0 3 27 1 26 5 1 6 0 0 28 6 1 4 29 1 38 39 0
+		 39 40 0 40 41 0 41 38 0 13 1 0 30 13 1 3 10 0 10 31 1 32 12 1 10 9 0 9 33 1 9 8 0
+		 5 47 0 47 46 0 46 3 0 26 36 0 34 5 0 24 37 0 17 35 0 6 49 0 49 19 0 28 40 0 39 6 0
+		 29 41 0 4 38 0 8 43 0 43 42 0 9 44 0 44 43 0 10 45 0 45 44 0 46 45 0 53 52 0 52 14 1
+		 14 47 0 47 53 0 52 51 0 51 15 1 15 14 0 51 50 0 50 7 1 7 15 0 50 49 0 49 48 0 48 7 0
+		 1 54 0 54 53 0 53 17 0 55 54 0 14 45 1 15 44 1 7 43 1 52 55 1 51 18 1 50 16 1;
+	setAttr -s 52 -ch 212 ".fc[0:51]" -type "polyFaces" 
+		f 4 0 1 2 3
+		mu 0 4 29 30 31 32
+		f 4 4 5 6 7
+		mu 0 4 100 85 26 101
+		f 4 8 9 10 11
+		mu 0 4 33 34 35 36
+		f 4 12 -4 13 14
+		mu 0 4 37 29 32 38
+		f 4 15 16 -12 17
+		mu 0 4 40 39 33 36
+		f 4 18 19 -16 20
+		mu 0 4 42 41 39 40
+		f 4 -2 21 -19 22
+		mu 0 4 31 30 41 42
+		f 4 23 24 25 -6
+		mu 0 4 85 4 73 26
+		f 4 26 27 28 -25
+		mu 0 4 4 81 82 73
+		f 4 29 30 31 32
+		mu 0 4 79 61 64 80
+		f 4 -27 33 -1 34
+		mu 0 4 0 17 30 29
+		f 4 35 36 -3 37
+		mu 0 4 14 2 32 31
+		f 4 38 39 -9 40
+		mu 0 4 1 10 34 33
+		f 4 41 42 43 44
+		mu 0 4 43 44 45 46
+		f 4 45 46 -11 47
+		mu 0 4 11 3 36 35
+		f 4 48 -35 -13 49
+		mu 0 4 12 0 29 37
+		f 4 -30 50 -14 -37
+		mu 0 4 2 13 38 32
+		f 4 51 52 53 54
+		mu 0 4 47 48 49 50
+		f 4 55 -41 -17 56
+		mu 0 4 21 1 33 39
+		f 4 57 58 -18 -47
+		mu 0 4 3 16 40 36
+		f 4 -5 -57 -20 59
+		mu 0 4 19 21 39 41
+		f 4 60 61 -21 -59
+		mu 0 4 16 15 42 40
+		f 4 -24 -60 -22 -34
+		mu 0 4 17 19 41 30
+		f 4 62 -38 -23 -62
+		mu 0 4 15 14 31 42
+		f 4 -46 63 64 65
+		mu 0 4 69 71 72 70
+		f 4 -48 66 -43 67
+		mu 0 4 11 35 45 44
+		f 4 -10 68 -44 -67
+		mu 0 4 35 34 46 45
+		f 4 -40 69 -45 -69
+		mu 0 4 34 10 43 46
+		f 4 -49 70 71 -28
+		mu 0 4 81 88 91 82
+		f 4 -50 72 -53 73
+		mu 0 4 12 37 49 48
+		f 4 -15 74 -54 -73
+		mu 0 4 37 38 50 49
+		f 4 -51 75 -55 -75
+		mu 0 4 38 13 47 50
+		f 4 -36 76 77 -31
+		mu 0 4 61 62 63 64
+		f 4 -63 78 79 -77
+		mu 0 4 62 65 66 63
+		f 4 -61 80 81 -79
+		mu 0 4 65 67 68 66
+		f 4 -58 -66 82 -81
+		mu 0 4 67 69 70 68
+		f 4 83 84 85 86
+		mu 0 4 5 90 89 74
+		f 4 87 88 89 -85
+		mu 0 4 95 94 93 92
+		f 4 90 91 92 -89
+		mu 0 4 75 27 78 28
+		f 4 93 94 95 -92
+		mu 0 4 83 84 77 76
+		f 4 -39 96 97 98
+		mu 0 4 96 98 99 97
+		f 4 -56 -8 99 -97
+		mu 0 4 98 100 101 99
+		f 4 100 -83 -65 -86
+		mu 0 4 57 54 55 56
+		f 4 -94 105 -29 -72
+		mu 0 4 6 23 18 8
+		f 6 -33 -95 -71 -74 -52 -76
+		mu 0 6 13 86 102 12 48 47
+		f 6 -99 -87 -64 -68 -42 -70
+		mu 0 6 10 103 87 11 44 43
+		f 4 101 -82 -101 -90
+		mu 0 4 58 53 54 57
+		f 4 102 -80 -102 -93
+		mu 0 4 59 52 53 58
+		f 4 -78 -103 -96 -32
+		mu 0 4 51 52 59 60
+		f 4 -104 -84 -98 -100
+		mu 0 4 22 25 7 9
+		f 4 -105 -88 103 -7
+		mu 0 4 20 24 25 22
+		f 4 -106 -91 104 -26
+		mu 0 4 18 23 24 20;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "book_small_wide";
+	rename -uid "BE4E9ED8-474E-29E6-9D4A-0DA0394396D3";
+	setAttr ".t" -type "double3" -12.429801417568582 17.829801030275242 -10.951058045337058 ;
+	setAttr ".s" -type "double3" 0.56237067722561163 2.4088716614670567 1.7966743218681618 ;
+	setAttr ".rp" -type "double3" 0 -1.4031576586932086 0 ;
+	setAttr ".sp" -type "double3" 0 -0.49999962195602016 0 ;
+	setAttr ".spt" -type "double3" 0 -0.90315803673718742 0 ;
+createNode mesh -n "book_small_wideShape" -p "book_small_wide";
+	rename -uid "5927A450-4426-FEBC-41CB-16AA41143538";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0 17.829803466796875 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode mesh -n "polySurfaceShape63" -p "book_small_wide";
+	rename -uid "A07C88E8-44AE-6831-BA11-0B8DF168F8A8";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 6 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 2 "f[2]" "f[9:11]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 2 "f[0]" "f[6:8]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
+	setAttr ".gtag[5].gtagnm" -type "string" "top";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
+	setAttr ".pv" -type "double2" 0.5 0.625 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 29 ".uvst[0].uvsp[0:28]" -type "float2" 0.375 0 0.625 0 0.375
+		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
+		 0.875 0.25 0.125 0 0.125 0.25 0.4375 0.25 0.5 0.25 0.5625 0.25 0.4375 0 0.4375 1
+		 0.5 0 0.5 1 0.5625 0 0.5625 1 0.4375 0.75 0.5 0.75 0.5625 0.75 0.4375 0.5 0.5 0.5
+		 0.5625 0.5;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 6 ".pt[14:19]" -type "float3"  0 0 0.02858033 0 0 0.02858033 
+		0 0 0.02858033 0 0 0.02858033 0 0 0.02858033 0 0 0.02858033;
+	setAttr -s 20 ".vt[0:19]"  -0.5 -0.5 0.46575481 0.5 -0.5 0.46575481
+		 -0.5 0.5 0.46575481 0.5 0.5 0.46575481 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5
+		 0.5 -0.5 -0.5 -0.25 0.5 0.5 0 0.5 0.5 0.25 0.5 0.5 -0.25 -0.5 0.5 0 -0.5 0.5 0.25 -0.5 0.5
+		 -0.25 -0.5 -0.5 0 -0.5 -0.5 0.25 -0.5 -0.5 -0.25 0.5 -0.5 0 0.5 -0.5 0.25 0.5 -0.5;
+	setAttr -s 30 ".ed[0:29]"  0 11 0 2 8 0 4 17 0 6 14 0 0 2 0 1 3 0 2 4 0
+		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0 8 9 0 9 10 0 10 3 0 11 12 0 12 13 0 13 1 0 13 10 1
+		 12 9 1 11 8 1 14 15 0 15 16 0 16 7 0 17 18 0 18 19 0 19 5 0 19 16 1 18 15 1 17 14 1;
+	setAttr -s 12 -ch 60 ".fc[0:11]" -type "polyFaces" 
+		f 4 0 20 -2 -5
+		mu 0 4 0 17 14 2
+		f 10 1 12 13 14 7 -27 -26 -25 -3 -7
+		mu 0 10 2 14 15 16 3 5 28 27 26 4
+		f 4 2 29 -4 -9
+		mu 0 4 4 26 23 6
+		f 10 3 21 22 23 11 -18 -17 -16 -1 -11
+		mu 0 10 6 23 24 25 7 9 22 20 18 8
+		f 4 -12 -10 -8 -6
+		mu 0 4 1 10 11 3
+		f 4 10 4 6 8
+		mu 0 4 12 0 2 13
+		f 4 -19 17 5 -15
+		mu 0 4 16 21 1 3
+		f 4 -20 16 18 -14
+		mu 0 4 15 19 21 16
+		f 4 -21 15 19 -13
+		mu 0 4 14 17 19 15
+		f 4 -28 26 9 -24
+		mu 0 4 25 28 5 7
+		f 4 -29 25 27 -23
+		mu 0 4 24 27 28 25
+		f 4 -30 24 28 -22
+		mu 0 4 23 26 27 24;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode mesh -n "polySurfaceShape66" -p "book_small_wide";
+	rename -uid "C93F5322-4F3C-B271-ECA4-4F94023BD9D9";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 6 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 5 "f[1]" "f[7:9]" "f[24]" "f[28]" "f[32:41]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 2 "f[43]" "f[49:51]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 4 "f[0]" "f[4:6]" "f[10:11]" "f[18:23]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 4 "f[3]" "f[15:17]" "f[29:31]" "f[44]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 4 "f[2]" "f[12:14]" "f[25:27]" "f[45]";
+	setAttr ".gtag[5].gtagnm" -type "string" "top";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 2 "f[42]" "f[46:48]";
+	setAttr ".pv" -type "double2" 0.5 0.625 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 104 ".uvst[0].uvsp[0:103]" -type "float2" 0.375 0 0.625 0 0.375
+		 0.25 0.625 0.25 -0.1246639 16.42664337 0 0 0.375 0.75 0.625 0.75 0.375 1 0.625 1
+		 0.875 0 0.875 0.25 0.125 0 0.125 0.25 0.4375 0.25 0.5 0.25 0.5625 0.25 0.4375 0 0.4375
+		 1 0.5 0 0.5 1 0.5625 0 0.5625 1 0.4375 0.75 0.5 0.75 0.5625 0.75 0 16.42664337 0
+		 0 0 0 0.375 0 0.4375 0 0.4375 0.25 0.375 0.25 0.625 0 0.875 0 0.875 0.25 0.625 0.25
+		 0.125 0 0.125 0.25 0.5625 0 0.5625 0.25 0.5 0 0.5 0.25 0.875 0 0.875 0.25 0.875 0.25
+		 0.875 0 0.125 0.25 0.125 0 0.125 0 0.125 0.25 0.375 0.25 0.4375 0.25 0.5 0.25 0.5625
+		 0.25 0.625 0.25 0.625 0.5 0.5625 0.5 0.5 0.5 0.4375 0.5 0.375 0.5 -0.24932782 19.23296356
+		 -0.12466391 19.23296356 -0.12466391 19.23296356 -0.24932782 19.23296356 0 19.23296356
+		 0 19.23296356 0.12466391 19.23296356 0.12466391 19.23296356 0.24932782 19.23296356
+		 0.24932782 19.23296356 0.24932782 19.23296356 0.24932782 19.23296356 -0.1246639 16.42664337
+		 0 0 0 0 0 0 0 0 0 0 -0.24932782 19.23296356 -0.24932782 19.23296356 -0.24932781 16.42664337
+		 -0.24932781 16.42664337 0 0 0 0 0 16.42664337 0.125 0.24566326 0.875 0.24566342 -0.24932781
+		 16.42664337 0 0 0 0 -0.24932781 16.42664337 0 0 0 0 0 0 0 0 0.24932781 16.42664337
+		 0.24932781 16.42664337 0.24932781 16.42664337 0.24932781 16.42664337 0.1246639 16.42664337
+		 0.1246639 16.42664337 0.125 0.0039867163 0.875 0.0039867265;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 56 ".vt[0:55]"  -0.49999988 -0.49999952 0.46575499 0.49999988 -0.49999952 0.46575499
+		 -0.49999988 0.50000143 0.46575499 0.49999988 0.50000143 0.46575499 -0.49999988 0.50000143 -0.50000143
+		 0.49999988 0.50000143 -0.50000143 -0.49999988 -0.49999952 -0.50000143 -0.24999994 0.48265505 -0.47141981
+		 -0.24999994 0.50000143 0.5 0 0.50000143 0.5 0.24999994 0.50000143 0.5 -0.24999994 -0.49999952 0.5
+		 0 -0.49999952 0.5 0.24999994 -0.49999952 0.5 0.24999994 0.48265505 -0.47141981 0 0.48265505 -0.47141981
+		 -0.24999994 -0.48405266 0.5 0.49999988 -0.49999952 -0.50000143 0 -0.48405266 0.5
+		 -0.49999988 -0.48405266 0.46575499 -0.6040886 -0.49999952 0.48371172 -0.2819342 -0.49999952 0.53798389
+		 -0.2819342 0.50000143 0.53798389 -0.6040886 0.50000143 0.48371172 0.64430898 -0.49999952 -0.50000143
+		 0.6040886 -0.49999952 0.48371172 0.64430898 0.50000143 -0.50000143 0.6040886 0.50000143 0.48371172
+		 -0.64430898 -0.49999952 -0.50000143 -0.64430898 0.50000143 -0.50000143 0.2819342 -0.49999952 0.53798389
+		 0.2819342 0.50000143 0.53798389 1.1132156e-16 -0.49999952 0.54005194 1.1132156e-16 0.50000143 0.54005194
+		 0.49999988 0.50000143 -0.51136398 0.49999988 -0.49999952 -0.51136398 0.64430898 0.50000143 -0.52570057
+		 0.64430898 -0.49999952 -0.52570057 -0.49999988 0.50000143 -0.51136398 -0.49999988 -0.49999952 -0.51136398
+		 -0.64430898 -0.49999952 -0.52570057 -0.64430898 0.50000143 -0.52570057 -0.49999988 0.48265505 0.46575499
+		 -0.24999994 0.48265505 0.5 0 0.48265505 0.5 0.24999994 0.48265505 0.5 0.49999988 0.48265505 0.46575499
+		 0.49999988 0.48265505 -0.50000143 -0.49999988 0.48265505 -0.50000143 -0.49999988 -0.48405266 -0.50000143
+		 -0.24999994 -0.48405266 -0.47141981 0 -0.48405266 -0.47141981 0.24999994 -0.48405266 -0.47141981
+		 0.49999988 -0.48405266 -0.50000143 0.49999988 -0.48405266 0.46575499 0.24999994 -0.48405266 0.5;
+	setAttr -s 106 ".ed[0:105]"  20 21 0 21 22 1 22 23 0 23 20 0 13 12 0 12 18 0
+		 18 55 0 55 13 0 25 24 0 24 26 1 26 27 0 27 25 0 28 20 0 23 29 0 29 28 1 31 30 1 30 25 0
+		 27 31 0 33 32 1 32 30 0 31 33 0 21 32 0 33 22 0 12 11 0 11 16 0 16 18 0 11 0 0 0 19 0
+		 19 16 0 4 2 0 2 42 0 42 48 0 48 4 0 11 21 1 20 0 1 8 2 0 2 23 1 22 8 1 1 17 0 17 24 1
+		 25 1 1 35 34 0 34 36 0 36 37 0 37 35 0 5 3 0 3 27 1 26 5 1 6 0 0 28 6 1 4 29 1 38 39 0
+		 39 40 0 40 41 0 41 38 0 13 1 0 30 13 1 3 10 0 10 31 1 32 12 1 10 9 0 9 33 1 9 8 0
+		 5 47 0 47 46 0 46 3 0 26 36 0 34 5 0 24 37 0 17 35 0 6 49 0 49 19 0 28 40 0 39 6 0
+		 29 41 0 4 38 0 8 43 0 43 42 0 9 44 0 44 43 0 10 45 0 45 44 0 46 45 0 53 52 0 52 14 1
+		 14 47 0 47 53 0 52 51 0 51 15 1 15 14 0 51 50 0 50 7 1 7 15 0 50 49 0 49 48 0 48 7 0
+		 1 54 0 54 53 0 53 17 0 55 54 0 14 45 1 15 44 1 7 43 1 52 55 1 51 18 1 50 16 1;
+	setAttr -s 52 -ch 212 ".fc[0:51]" -type "polyFaces" 
+		f 4 0 1 2 3
+		mu 0 4 29 30 31 32
+		f 4 4 5 6 7
+		mu 0 4 100 85 26 101
+		f 4 8 9 10 11
+		mu 0 4 33 34 35 36
+		f 4 12 -4 13 14
+		mu 0 4 37 29 32 38
+		f 4 15 16 -12 17
+		mu 0 4 40 39 33 36
+		f 4 18 19 -16 20
+		mu 0 4 42 41 39 40
+		f 4 -2 21 -19 22
+		mu 0 4 31 30 41 42
+		f 4 23 24 25 -6
+		mu 0 4 85 4 73 26
+		f 4 26 27 28 -25
+		mu 0 4 4 81 82 73
+		f 4 29 30 31 32
+		mu 0 4 79 61 64 80
+		f 4 -27 33 -1 34
+		mu 0 4 0 17 30 29
+		f 4 35 36 -3 37
+		mu 0 4 14 2 32 31
+		f 4 38 39 -9 40
+		mu 0 4 1 10 34 33
+		f 4 41 42 43 44
+		mu 0 4 43 44 45 46
+		f 4 45 46 -11 47
+		mu 0 4 11 3 36 35
+		f 4 48 -35 -13 49
+		mu 0 4 12 0 29 37
+		f 4 -30 50 -14 -37
+		mu 0 4 2 13 38 32
+		f 4 51 52 53 54
+		mu 0 4 47 48 49 50
+		f 4 55 -41 -17 56
+		mu 0 4 21 1 33 39
+		f 4 57 58 -18 -47
+		mu 0 4 3 16 40 36
+		f 4 -5 -57 -20 59
+		mu 0 4 19 21 39 41
+		f 4 60 61 -21 -59
+		mu 0 4 16 15 42 40
+		f 4 -24 -60 -22 -34
+		mu 0 4 17 19 41 30
+		f 4 62 -38 -23 -62
+		mu 0 4 15 14 31 42
+		f 4 -46 63 64 65
+		mu 0 4 69 71 72 70
+		f 4 -48 66 -43 67
+		mu 0 4 11 35 45 44
+		f 4 -10 68 -44 -67
+		mu 0 4 35 34 46 45
+		f 4 -40 69 -45 -69
+		mu 0 4 34 10 43 46
+		f 4 -49 70 71 -28
+		mu 0 4 81 88 91 82
+		f 4 -50 72 -53 73
+		mu 0 4 12 37 49 48
+		f 4 -15 74 -54 -73
+		mu 0 4 37 38 50 49
+		f 4 -51 75 -55 -75
+		mu 0 4 38 13 47 50
+		f 4 -36 76 77 -31
+		mu 0 4 61 62 63 64
+		f 4 -63 78 79 -77
+		mu 0 4 62 65 66 63
+		f 4 -61 80 81 -79
+		mu 0 4 65 67 68 66
+		f 4 -58 -66 82 -81
+		mu 0 4 67 69 70 68
+		f 4 83 84 85 86
+		mu 0 4 5 90 89 74
+		f 4 87 88 89 -85
+		mu 0 4 95 94 93 92
+		f 4 90 91 92 -89
+		mu 0 4 75 27 78 28
+		f 4 93 94 95 -92
+		mu 0 4 83 84 77 76
+		f 4 -39 96 97 98
+		mu 0 4 96 98 99 97
+		f 4 -56 -8 99 -97
+		mu 0 4 98 100 101 99
+		f 4 100 -83 -65 -86
+		mu 0 4 57 54 55 56
+		f 4 -94 105 -29 -72
+		mu 0 4 6 23 18 8
+		f 6 -33 -95 -71 -74 -52 -76
+		mu 0 6 13 86 102 12 48 47
+		f 6 -99 -87 -64 -68 -42 -70
+		mu 0 6 10 103 87 11 44 43
+		f 4 101 -82 -101 -90
+		mu 0 4 58 53 54 57
+		f 4 102 -80 -102 -93
+		mu 0 4 59 52 53 58
+		f 4 -78 -103 -96 -32
+		mu 0 4 51 52 59 60
+		f 4 -104 -84 -98 -100
+		mu 0 4 22 25 7 9
+		f 4 -105 -88 103 -7
+		mu 0 4 20 24 25 22
+		f 4 -106 -91 104 -26
+		mu 0 4 18 23 24 20;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
 	rename -uid "737E05A4-48B3-E830-5A79-FAACC727A54A";
 	setAttr -s 19 ".lnk";
@@ -74482,8 +75278,8 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n"
 		+ "            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n"
 		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n"
-		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
-		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 1\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
+		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
+		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
 		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1317\n            -height 804\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
 		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n"
 		+ "            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n"
@@ -74511,8 +75307,8 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "                -maxConstantTransparency 1\n                -objectFilterShowInHUD 1\n                -isFiltered 0\n                -colorResolution 4 4 \n                -bumpResolution 4 4 \n                -textureCompression 0\n                -transparencyAlgorithm \"frontAndBackCull\" \n                -transpInShadows 0\n                -cullingOverride \"none\" \n                -lowQualityLighting 0\n                -maximumNumHardwareLights 0\n                -occlusionCulling 0\n                -shadingModel 0\n                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n"
 		+ "                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -excludeObjectPreset \"All\" \n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n"
 		+ "                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 1\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1317\\n    -height 804\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 1\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1317\\n    -height 804\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1317\\n    -height 804\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1317\\n    -height 804\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
@@ -83930,16 +84726,41 @@ createNode polySplit -n "polySplit53";
 	setAttr -s 2 ".d[0:1]"  -2147483558 -2147483623;
 	setAttr ".sma" 180;
 	setAttr ".m2015" yes;
-createNode sweepMeshCreator -n "sweepMeshCreator2";
-	rename -uid "BFA2163F-453F-1E47-5EE4-4BA2249882C8";
-	setAttr ".profileRectWidth" 2;
-	setAttr ".profileRectHeight" 2;
-	setAttr ".profileRectCornerRadius" 0.4;
-	setAttr ".profileWaveAmplitude" 0.25;
-	setAttr ".scaleProfileX" 0.054945055395364761;
-	setAttr -s 2 ".taperCurve[0:1]"  0 1 1 1 1 1;
-	setAttr ".interpolationDistance" 3;
-	setAttr ".capsEnable" yes;
+createNode objectSet -n "set6";
+	rename -uid "920E9688-4039-0868-BBDC-24AAD5C2DB93";
+	setAttr ".ihi" 0;
+	setAttr -s 8 ".dsm";
+	setAttr -s 7 ".gn";
+createNode objectSet -n "set7";
+	rename -uid "9804B22C-4F3D-1F68-39D7-7BA4C022ED62";
+	setAttr ".ihi" 0;
+	setAttr -s 4 ".dsm";
+	setAttr -s 4 ".gn";
+createNode objectSet -n "set8";
+	rename -uid "7BB548FA-42CD-70A7-E1F4-4D8BC4708BF9";
+	setAttr ".ihi" 0;
+	setAttr -s 4 ".dsm";
+	setAttr -s 4 ".gn";
+createNode objectSet -n "set9";
+	rename -uid "CF5CDCC7-4AAC-8190-C0DD-00B7F536BAA2";
+	setAttr ".ihi" 0;
+	setAttr -s 6 ".dsm";
+	setAttr -s 6 ".gn";
+createNode groupId -n "groupId188";
+	rename -uid "93D4A456-41F4-00B2-9FBA-669B70DDE22E";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId189";
+	rename -uid "16FC3CA7-4B11-7470-093A-5B8C7E86ED93";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId190";
+	rename -uid "0211244D-4436-A028-894D-E09B2953A418";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId191";
+	rename -uid "3829E125-4B2F-AC8B-ABB0-9795733A2006";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId192";
+	rename -uid "A8012AA0-4E8D-B478-7FE3-BFBE8FCC4E59";
+	setAttr ".ihi" 0;
 createNode polyCylinder -n "polyCylinder5";
 	rename -uid "946545D2-4AEC-51AE-A440-A48036C1B3BC";
 	setAttr ".sc" 1;
@@ -83967,10 +84788,6 @@ createNode polySplitRing -n "polySplitRing9";
 	setAttr ".sma" 29.999999999999996;
 	setAttr ".p[0]"  0 0 1;
 	setAttr ".fq" yes;
-createNode polyDelEdge -n "polyDelEdge4";
-	rename -uid "36E42186-4115-DE10-6091-FF8E40E55A04";
-	setAttr ".ics" -type "componentList" 19 "e[142]" "e[144]" "e[146]" "e[148]" "e[150]" "e[152]" "e[154]" "e[156]" "e[158]" "e[160]" "e[162]" "e[164]" "e[166]" "e[168]" "e[170]" "e[172]" "e[174]" "e[176]" "e[178:179]";
-	setAttr ".cv" yes;
 createNode polyTweak -n "polyTweak46";
 	rename -uid "8C38E753-4893-6180-4AE2-95AD2BB996CA";
 	setAttr ".uopa" yes;
@@ -83996,15 +84813,10 @@ createNode polyTweak -n "polyTweak46";
 	setAttr ".tk[18]" -type "float3" -0.52860451 0.8344301 -0.171754 ;
 	setAttr ".tk[19]" -type "float3" -0.55580765 0.8344301 -9.9386227e-08 ;
 	setAttr ".tk[40]" -type "float3" 0 0.83442992 0 ;
-createNode polySplit -n "polySplit54";
-	rename -uid "F988F1ED-4B52-D799-1A89-14BF6BC14123";
-	setAttr -s 21 ".e[0:20]"  0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5
-		 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5;
-	setAttr -s 21 ".d[0:20]"  -2147483572 -2147483573 -2147483574 -2147483575 -2147483576 -2147483577 
-		-2147483578 -2147483579 -2147483580 -2147483581 -2147483582 -2147483583 -2147483584 -2147483585 -2147483586 -2147483587 -2147483568 -2147483569 
-		-2147483570 -2147483571 -2147483572;
-	setAttr ".sma" 180;
-	setAttr ".m2015" yes;
+createNode polyDelEdge -n "polyDelEdge4";
+	rename -uid "36E42186-4115-DE10-6091-FF8E40E55A04";
+	setAttr ".ics" -type "componentList" 19 "e[142]" "e[144]" "e[146]" "e[148]" "e[150]" "e[152]" "e[154]" "e[156]" "e[158]" "e[160]" "e[162]" "e[164]" "e[166]" "e[168]" "e[170]" "e[172]" "e[174]" "e[176]" "e[178:179]";
+	setAttr ".cv" yes;
 createNode polyTweak -n "polyTweak47";
 	rename -uid "030818ED-4196-4152-4F23-3798A753405B";
 	setAttr ".uopa" yes;
@@ -84030,6 +84842,15 @@ createNode polyTweak -n "polyTweak47";
 	setAttr ".tk[18]" -type "float3" 0 0.70977664 0 ;
 	setAttr ".tk[19]" -type "float3" 0 0.70977664 0 ;
 	setAttr ".tk[40]" -type "float3" 0 0.70977664 0 ;
+createNode polySplit -n "polySplit54";
+	rename -uid "F988F1ED-4B52-D799-1A89-14BF6BC14123";
+	setAttr -s 21 ".e[0:20]"  0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5
+		 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5;
+	setAttr -s 21 ".d[0:20]"  -2147483572 -2147483573 -2147483574 -2147483575 -2147483576 -2147483577 
+		-2147483578 -2147483579 -2147483580 -2147483581 -2147483582 -2147483583 -2147483584 -2147483585 -2147483586 -2147483587 -2147483568 -2147483569 
+		-2147483570 -2147483571 -2147483572;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
 createNode polySplit -n "polySplit55";
 	rename -uid "9C88FE07-4F3F-EE51-28EF-5CB96ADFBAAA";
 	setAttr -s 21 ".e[0:20]"  0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5
@@ -84039,17 +84860,6 @@ createNode polySplit -n "polySplit55";
 		-2147483569 -2147483570 -2147483571;
 	setAttr ".sma" 180;
 	setAttr ".m2015" yes;
-createNode polySplitRing -n "polySplitRing10";
-	rename -uid "1D6D8239-4843-E2E7-4388-0D84DDBA15CA";
-	setAttr ".uopa" yes;
-	setAttr ".ics" -type "componentList" 2 "e[40]" "e[121:139]";
-	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
-	setAttr ".wt" 0.55668658018112183;
-	setAttr ".dr" no;
-	setAttr ".re" 139;
-	setAttr ".sma" 29.999999999999996;
-	setAttr ".p[0]"  0 0 1;
-	setAttr ".fq" yes;
 createNode polyTweak -n "polyTweak48";
 	rename -uid "88A8345A-4911-D215-B11F-F587782DB023";
 	setAttr ".uopa" yes;
@@ -84116,14 +84926,29 @@ createNode polyTweak -n "polyTweak48";
 	setAttr ".tk[99]" -type "float3" 0 0.059149753 0 ;
 	setAttr ".tk[100]" -type "float3" 0 0.059149753 0 ;
 	setAttr ".tk[101]" -type "float3" 0 0.059149753 0 ;
-createNode polyCube -n "polyCube7";
-	rename -uid "3C0E2835-440E-9B1B-D5A5-CD88CE3C49FE";
-	setAttr ".sw" 15;
-	setAttr ".sd" 15;
-	setAttr ".cuv" 4;
-createNode polySplit -n "polySplit56";
-	rename -uid "FDB5B45C-46C3-DB17-9F13-3A8DA54F015E";
-	setAttr ".pct" 0.0010000000474974513;
+createNode polySplitRing -n "polySplitRing10";
+	rename -uid "1D6D8239-4843-E2E7-4388-0D84DDBA15CA";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 2 "e[40]" "e[121:139]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
+	setAttr ".wt" 0.55668658018112183;
+	setAttr ".dr" no;
+	setAttr ".re" 139;
+	setAttr ".sma" 29.999999999999996;
+	setAttr ".p[0]"  0 0 1;
+	setAttr ".fq" yes;
+createNode groupId -n "groupId182";
+	rename -uid "4E095501-4C97-9C39-49E8-86A050103E08";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId164";
+	rename -uid "CBF2487F-41C9-03E2-5754-ECA66BC23906";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId162";
+	rename -uid "0A25151B-4C9C-5CE6-C333-4C8ECB5C7315";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId161";
+	rename -uid "799F9386-45AE-EE0F-8045-E6933B609BBF";
+	setAttr ".ihi" 0;
 createNode polyProjectCurve -n "polyProjectCurve1";
 	rename -uid "B371D511-498B-AEE3-0FCC-11BFF245D4F4";
 	setAttr -s 2 ".cps";
@@ -84747,17 +85572,17 @@ createNode polyProjectCurve -n "polyProjectCurve1";
 		0.18486081063747406 ;
 	setAttr ".d" -type "double3" -0.0017361688357684217 -0.96858316112863563 -0.24868382676771161 ;
 	setAttr ".tol" 0.001;
+createNode polyCube -n "polyCube7";
+	rename -uid "3C0E2835-440E-9B1B-D5A5-CD88CE3C49FE";
+	setAttr ".sw" 15;
+	setAttr ".sd" 15;
+	setAttr ".cuv" 4;
+createNode polySplit -n "polySplit56";
+	rename -uid "FDB5B45C-46C3-DB17-9F13-3A8DA54F015E";
+	setAttr ".pct" 0.0010000000474974513;
 createNode polySplit -n "polySplit57";
 	rename -uid "12D7330A-4CBD-A8B3-54CA-04BD15545A01";
 	setAttr ".pct" 0.0010000000474974513;
-createNode objectSet -n "set6";
-	rename -uid "920E9688-4039-0868-BBDC-24AAD5C2DB93";
-	setAttr ".ihi" 0;
-	setAttr -s 8 ".dsm";
-	setAttr -s 7 ".gn";
-createNode groupId -n "groupId161";
-	rename -uid "799F9386-45AE-EE0F-8045-E6933B609BBF";
-	setAttr ".ihi" 0;
 createNode groupParts -n "groupParts48";
 	rename -uid "E3DF7A07-4671-4E5E-B3E7-EBB4485D5391";
 	setAttr ".ihi" 0;
@@ -84784,14 +85609,6 @@ createNode polyDelEdge -n "polyDelEdge5";
 	rename -uid "AD982B7A-4F6E-6FAD-CFB4-D88ECE0B57A3";
 	setAttr ".ics" -type "componentList" 44 "e[0:35]" "e[124:352]" "e[365:366]" "e[369:373]" "e[381:382]" "e[391:392]" "e[401:402]" "e[412:413]" "e[454]" "e[465]" "e[474]" "e[481:485]" "e[492:731]" "e[753]" "e[756]" "e[758:759]" "e[761]" "e[769]" "e[771]" "e[794]" "e[801:802]" "e[804]" "e[809:810]" "e[818:819]" "e[826:827]" "e[836]" "e[848]" "e[850]" "e[883]" "e[885]" "e[887]" "e[889]" "e[891]" "e[893]" "e[895]" "e[897]" "e[899]" "e[901]" "e[903]" "e[909:910]" "e[912]" "e[914:920]" "e[922:972]" "e[974:994]";
 	setAttr ".cv" yes;
-createNode objectSet -n "set7";
-	rename -uid "9804B22C-4F3D-1F68-39D7-7BA4C022ED62";
-	setAttr ".ihi" 0;
-	setAttr -s 4 ".dsm";
-	setAttr -s 4 ".gn";
-createNode groupId -n "groupId162";
-	rename -uid "0A25151B-4C9C-5CE6-C333-4C8ECB5C7315";
-	setAttr ".ihi" 0;
 createNode groupParts -n "groupParts49";
 	rename -uid "87B214E6-4F72-5069-BDDE-84B7AFC5EF17";
 	setAttr ".ihi" 0;
@@ -84799,11 +85616,6 @@ createNode groupParts -n "groupParts49";
 createNode deleteComponent -n "deleteComponent8";
 	rename -uid "8381D131-4234-A138-E42E-E494C275E620";
 	setAttr ".dc" -type "componentList" 1 "f[94]";
-createNode objectSet -n "set8";
-	rename -uid "7BB548FA-42CD-70A7-E1F4-4D8BC4708BF9";
-	setAttr ".ihi" 0;
-	setAttr -s 4 ".dsm";
-	setAttr -s 4 ".gn";
 createNode groupId -n "groupId163";
 	rename -uid "385EEEE7-4067-E022-D58F-479021909BB6";
 	setAttr ".ihi" 0;
@@ -84814,14 +85626,6 @@ createNode groupParts -n "groupParts50";
 createNode deleteComponent -n "deleteComponent9";
 	rename -uid "3E35D8DC-40AC-16E8-7260-9883A895D944";
 	setAttr ".dc" -type "componentList" 2 "f[85:93]" "f[136:140]";
-createNode objectSet -n "set9";
-	rename -uid "CF5CDCC7-4AAC-8190-C0DD-00B7F536BAA2";
-	setAttr ".ihi" 0;
-	setAttr -s 6 ".dsm";
-	setAttr -s 6 ".gn";
-createNode groupId -n "groupId164";
-	rename -uid "CBF2487F-41C9-03E2-5754-ECA66BC23906";
-	setAttr ".ihi" 0;
 createNode groupParts -n "groupParts51";
 	rename -uid "66BD3C63-4682-C914-7ABF-A998AA06F520";
 	setAttr ".ihi" 0;
@@ -84841,58 +85645,6 @@ createNode polyExtrudeFace -n "polyExtrudeFace79";
 	setAttr ".c[0]"  0 1 1;
 	setAttr ".cbn" -type "double3" -4.2280802490630975 0.019968988834842459 -9.1904394338145963 ;
 	setAttr ".cbx" -type "double3" 1.6984662400614772 0.019968988834842459 -0.65590775838588655 ;
-createNode groupId -n "groupId165";
-	rename -uid "B9ABD9E2-402D-8133-F61D-0A9C65F3D264";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId166";
-	rename -uid "AED5BDBE-4768-572B-B221-AEADBADED9ED";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId167";
-	rename -uid "9A659EE7-4623-C8C9-3C18-9CAD40F62DE4";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId168";
-	rename -uid "983AF65A-4FBA-3E3B-71FC-39AA4E50CD25";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId169";
-	rename -uid "E8352EA3-4B2E-3ADC-308D-D88A2021F10E";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId170";
-	rename -uid "1BE9F5B0-4BD5-9E0F-B50D-ADAE8BD6A0B6";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId171";
-	rename -uid "B43D1BB0-4208-265A-CD02-849A0463940F";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId172";
-	rename -uid "992F7798-44C4-15B7-9B29-89A18B1EDEA2";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId173";
-	rename -uid "73D7B522-49EC-B9C7-766F-5992971B9C29";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId174";
-	rename -uid "C8C78358-45F4-F773-C8A8-758734C29BAB";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId175";
-	rename -uid "BB8BA93F-40CD-73DE-029F-A7A488BA3EA1";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId176";
-	rename -uid "2A60AE0D-48DE-8CF5-116A-D386F68CCEAC";
-	setAttr ".ihi" 0;
-createNode polyUnite -n "polyUnite1";
-	rename -uid "FC568A40-4CF4-31EC-41BD-F6BD2728A7C5";
-	setAttr -s 4 ".ip";
-	setAttr -s 4 ".im";
-createNode groupId -n "groupId177";
-	rename -uid "7938A8E6-4400-3DB4-ABC2-83B29265FA61";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId178";
-	rename -uid "93E8AF80-48B2-D32C-AC06-C7A250712A3B";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId179";
-	rename -uid "01928E53-499B-9958-EA4E-39882FAA9E43";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId180";
-	rename -uid "ABB3A898-4826-1906-F2DD-BAAF8A6EBE56";
-	setAttr ".ihi" 0;
 createNode groupId -n "groupId181";
 	rename -uid "12D06ADE-4C71-64A1-1F56-0A9C9B201215";
 	setAttr ".ihi" 0;
@@ -84900,29 +85652,64 @@ createNode groupParts -n "groupParts52";
 	rename -uid "BDCDDD45-4FC2-FD4D-7181-A1B638D367A8";
 	setAttr ".ihi" 0;
 	setAttr ".ic" -type "componentList" 1 "f[0:416]";
-createNode groupId -n "groupId182";
-	rename -uid "4E095501-4C97-9C39-49E8-86A050103E08";
+createNode groupId -n "groupId184";
+	rename -uid "A120043F-45B7-0CC3-76DD-0BA119F17445";
 	setAttr ".ihi" 0;
 createNode groupId -n "groupId183";
 	rename -uid "47A728EE-4E07-86A9-15F4-86B9CA9A2530";
 	setAttr ".ihi" 0;
-createNode groupId -n "groupId184";
-	rename -uid "A120043F-45B7-0CC3-76DD-0BA119F17445";
+createNode groupId -n "groupId168";
+	rename -uid "983AF65A-4FBA-3E3B-71FC-39AA4E50CD25";
 	setAttr ".ihi" 0;
-createNode groupId -n "groupId185";
-	rename -uid "624E5C00-45A1-B74E-ADAF-DFA8EA59EB4E";
+createNode groupId -n "groupId166";
+	rename -uid "AED5BDBE-4768-572B-B221-AEADBADED9ED";
 	setAttr ".ihi" 0;
-createNode groupParts -n "groupParts53";
-	rename -uid "1382AAEC-4857-3662-FBC7-F59527D77761";
+createNode groupId -n "groupId165";
+	rename -uid "B9ABD9E2-402D-8133-F61D-0A9C65F3D264";
 	setAttr ".ihi" 0;
-	setAttr ".ic" -type "componentList" 52 "e[0:5]" "e[190]" "e[193]" "e[195:196]" "e[198]" "e[235]" "e[237]" "e[242]" "e[250]" "e[257]" "e[310:316]" "e[318:368]" "e[370:390]" "e[879:884]" "e[1069]" "e[1072]" "e[1074:1075]" "e[1077]" "e[1114]" "e[1116]" "e[1121]" "e[1129]" "e[1136]" "e[1189:1195]" "e[1197:1247]" "e[1249:1269]" "e[1758:1763]" "e[1948]" "e[1951]" "e[1953:1954]" "e[1956]" "e[1993]" "e[1995]" "e[2000]" "e[2008]" "e[2015]" "e[2068:2074]" "e[2076:2126]" "e[2128:2148]" "e[2637:2642]" "e[2827]" "e[2830]" "e[2832:2833]" "e[2835]" "e[2872]" "e[2874]" "e[2879]" "e[2887]" "e[2894]" "e[2947:2953]" "e[2955:3005]" "e[3007:3027]";
-createNode groupId -n "groupId186";
-	rename -uid "B62322F2-4D84-02D8-EB04-399F96040D15";
+createNode groupId -n "groupId167";
+	rename -uid "9A659EE7-4623-C8C9-3C18-9CAD40F62DE4";
 	setAttr ".ihi" 0;
-createNode groupParts -n "groupParts54";
-	rename -uid "12502833-4DAE-E034-9D43-F2A8703A0154";
+createNode groupId -n "groupId179";
+	rename -uid "01928E53-499B-9958-EA4E-39882FAA9E43";
 	setAttr ".ihi" 0;
-	setAttr ".ic" -type "componentList" 8 "e[317]" "e[369]" "e[1196]" "e[1248]" "e[2075]" "e[2127]" "e[2954]" "e[3006]";
+createNode groupId -n "groupId180";
+	rename -uid "ABB3A898-4826-1906-F2DD-BAAF8A6EBE56";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId176";
+	rename -uid "2A60AE0D-48DE-8CF5-116A-D386F68CCEAC";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId175";
+	rename -uid "BB8BA93F-40CD-73DE-029F-A7A488BA3EA1";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId173";
+	rename -uid "73D7B522-49EC-B9C7-766F-5992971B9C29";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId174";
+	rename -uid "C8C78358-45F4-F773-C8A8-758734C29BAB";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId177";
+	rename -uid "7938A8E6-4400-3DB4-ABC2-83B29265FA61";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId178";
+	rename -uid "93E8AF80-48B2-D32C-AC06-C7A250712A3B";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId172";
+	rename -uid "992F7798-44C4-15B7-9B29-89A18B1EDEA2";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId169";
+	rename -uid "E8352EA3-4B2E-3ADC-308D-D88A2021F10E";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId171";
+	rename -uid "B43D1BB0-4208-265A-CD02-849A0463940F";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId170";
+	rename -uid "1BE9F5B0-4BD5-9E0F-B50D-ADAE8BD6A0B6";
+	setAttr ".ihi" 0;
+createNode polyUnite -n "polyUnite1";
+	rename -uid "FC568A40-4CF4-31EC-41BD-F6BD2728A7C5";
+	setAttr -s 4 ".ip";
+	setAttr -s 4 ".im";
 createNode groupId -n "groupId187";
 	rename -uid "BC7D40CB-4768-3DFD-1B64-9AB19ED9C85F";
 	setAttr ".ihi" 0;
@@ -84930,23 +85717,726 @@ createNode groupParts -n "groupParts55";
 	rename -uid "636432F4-4D94-27AE-C71F-C5A462959F92";
 	setAttr ".ihi" 0;
 	setAttr ".ic" -type "componentList" 1 "f[0:1667]";
-createNode groupId -n "groupId188";
-	rename -uid "93D4A456-41F4-00B2-9FBA-669B70DDE22E";
+createNode groupId -n "groupId186";
+	rename -uid "B62322F2-4D84-02D8-EB04-399F96040D15";
 	setAttr ".ihi" 0;
-createNode groupId -n "groupId189";
-	rename -uid "16FC3CA7-4B11-7470-093A-5B8C7E86ED93";
+createNode groupParts -n "groupParts54";
+	rename -uid "12502833-4DAE-E034-9D43-F2A8703A0154";
 	setAttr ".ihi" 0;
-createNode groupId -n "groupId190";
-	rename -uid "0211244D-4436-A028-894D-E09B2953A418";
+	setAttr ".ic" -type "componentList" 8 "e[317]" "e[369]" "e[1196]" "e[1248]" "e[2075]" "e[2127]" "e[2954]" "e[3006]";
+createNode groupId -n "groupId185";
+	rename -uid "624E5C00-45A1-B74E-ADAF-DFA8EA59EB4E";
 	setAttr ".ihi" 0;
-createNode groupId -n "groupId191";
-	rename -uid "3829E125-4B2F-AC8B-ABB0-9795733A2006";
+createNode groupParts -n "groupParts53";
+	rename -uid "1382AAEC-4857-3662-FBC7-F59527D77761";
 	setAttr ".ihi" 0;
-createNode groupId -n "groupId192";
-	rename -uid "A8012AA0-4E8D-B478-7FE3-BFBE8FCC4E59";
-	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 52 "e[0:5]" "e[190]" "e[193]" "e[195:196]" "e[198]" "e[235]" "e[237]" "e[242]" "e[250]" "e[257]" "e[310:316]" "e[318:368]" "e[370:390]" "e[879:884]" "e[1069]" "e[1072]" "e[1074:1075]" "e[1077]" "e[1114]" "e[1116]" "e[1121]" "e[1129]" "e[1136]" "e[1189:1195]" "e[1197:1247]" "e[1249:1269]" "e[1758:1763]" "e[1948]" "e[1951]" "e[1953:1954]" "e[1956]" "e[1993]" "e[1995]" "e[2000]" "e[2008]" "e[2015]" "e[2068:2074]" "e[2076:2126]" "e[2128:2148]" "e[2637:2642]" "e[2827]" "e[2830]" "e[2832:2833]" "e[2835]" "e[2872]" "e[2874]" "e[2879]" "e[2887]" "e[2894]" "e[2947:2953]" "e[2955:3005]" "e[3007:3027]";
+createNode sweepMeshCreator -n "sweepMeshCreator2";
+	rename -uid "BFA2163F-453F-1E47-5EE4-4BA2249882C8";
+	setAttr ".profileRectWidth" 2;
+	setAttr ".profileRectHeight" 2;
+	setAttr ".profileRectCornerRadius" 0.4;
+	setAttr ".profileWaveAmplitude" 0.25;
+	setAttr ".scaleProfileX" 0.054945055395364761;
+	setAttr -s 2 ".taperCurve[0:1]"  0 1 1 1 1 1;
+	setAttr ".interpolationDistance" 3;
+	setAttr ".capsEnable" yes;
+createNode polyTweakUV -n "polyTweakUV69";
+	rename -uid "A003C07A-4097-227F-95FB-E5A6CF0BEE85";
+	setAttr ".uopa" yes;
+	setAttr -s 60 ".uvtk";
+	setAttr ".uvtk[0]" -type "float2" 0.081420541 -0.068771653 ;
+	setAttr ".uvtk[1]" -type "float2" -0.081742823 -0.065764315 ;
+	setAttr ".uvtk[2]" -type "float2" 0.067950934 0.048981309 ;
+	setAttr ".uvtk[3]" -type "float2" -0.096162021 0.051913112 ;
+	setAttr ".uvtk[6]" -type "float2" 0.047784239 -0.11363834 ;
+	setAttr ".uvtk[7]" -type "float2" -0.068612933 -0.11939931 ;
+	setAttr ".uvtk[8]" -type "float2" 0.067830503 0.10125339 ;
+	setAttr ".uvtk[9]" -type "float2" -0.048566699 0.095492363 ;
+	setAttr ".uvtk[10]" -type "float2" -0.12247598 -0.044033352 ;
+	setAttr ".uvtk[11]" -type "float2" -0.11806953 0.037680626 ;
+	setAttr ".uvtk[12]" -type "float2" 0.10297032 -0.052671026 ;
+	setAttr ".uvtk[13]" -type "float2" 0.10909399 0.028582841 ;
+	setAttr ".uvtk[14]" -type "float2" 0.028606772 0.053244412 ;
+	setAttr ".uvtk[15]" -type "float2" -0.014273584 0.055460453 ;
+	setAttr ".uvtk[16]" -type "float2" -0.057198167 0.054520279 ;
+	setAttr ".uvtk[17]" -type "float2" 0.042781413 -0.07150846 ;
+	setAttr ".uvtk[18]" -type "float2" 0.039442033 0.11629784 ;
+	setAttr ".uvtk[19]" -type "float2" 2.4139881e-05 -0.072470695 ;
+	setAttr ".uvtk[20]" -type "float2" 0.010342717 0.11485767 ;
+	setAttr ".uvtk[21]" -type "float2" -0.042705655 -0.070178904 ;
+	setAttr ".uvtk[22]" -type "float2" -0.018756568 0.11341739 ;
+	setAttr ".uvtk[23]" -type "float2" 0.019278228 -0.10132009 ;
+	setAttr ".uvtk[24]" -type "float2" -0.0098210871 -0.10276031 ;
+	setAttr ".uvtk[25]" -type "float2" -0.038920403 -0.1042006 ;
+	setAttr ".uvtk[29]" -type "float2" 0.085196406 -0.062538393 ;
+	setAttr ".uvtk[30]" -type "float2" 0.045340449 -0.0635636 ;
+	setAttr ".uvtk[31]" -type "float2" 0.031467259 0.045405418 ;
+	setAttr ".uvtk[32]" -type "float2" 0.071752518 0.042797863 ;
+	setAttr ".uvtk[33]" -type "float2" -0.085608125 -0.059605721 ;
+	setAttr ".uvtk[34]" -type "float2" -0.13242453 -0.039517611 ;
+	setAttr ".uvtk[35]" -type "float2" -0.12769014 0.032422453 ;
+	setAttr ".uvtk[36]" -type "float2" -0.099857509 0.04564777 ;
+	setAttr ".uvtk[37]" -type "float2" 0.11266053 -0.04753086 ;
+	setAttr ".uvtk[38]" -type "float2" 0.11897153 0.023945212 ;
+	setAttr ".uvtk[39]" -type "float2" -0.045642376 -0.062360831 ;
+	setAttr ".uvtk[40]" -type "float2" -0.059674561 0.046556532 ;
+	setAttr ".uvtk[41]" -type "float2" -0.0001629591 -0.063898697 ;
+	setAttr ".uvtk[42]" -type "float2" -0.014089793 0.046878964 ;
+	setAttr ".uvtk[43]" -type "float2" -0.12141848 -0.040811773 ;
+	setAttr ".uvtk[44]" -type "float2" -0.11718297 0.034184784 ;
+	setAttr ".uvtk[45]" -type "float2" -0.12378097 0.031567782 ;
+	setAttr ".uvtk[46]" -type "float2" -0.12829751 -0.038472999 ;
+	setAttr ".uvtk[47]" -type "float2" 0.10797401 0.025374383 ;
+	setAttr ".uvtk[48]" -type "float2" 0.10213359 -0.049173668 ;
+	setAttr ".uvtk[49]" -type "float2" 0.10875995 -0.046634413 ;
+	setAttr ".uvtk[50]" -type "float2" 0.11483143 0.022947639 ;
+	setAttr ".uvtk[51]" -type "float2" 0.041569024 -0.092940867 ;
+	setAttr ".uvtk[52]" -type "float2" 0.011170208 -0.11189994 ;
+	setAttr ".uvtk[53]" -type "float2" -0.017992079 -0.11440538 ;
+	setAttr ".uvtk[54]" -type "float2" -0.047154367 -0.11691082 ;
+	setAttr ".uvtk[55]" -type "float2" -0.075080097 -0.10296261 ;
+	setAttr ".uvtk[56]" -type "float2" -0.040207863 0.11105257 ;
+	setAttr ".uvtk[57]" -type "float2" -0.01207763 0.099825442 ;
+	setAttr ".uvtk[58]" -type "float2" 0.017084658 0.10233092 ;
+	setAttr ".uvtk[59]" -type "float2" 0.046246916 0.10483634 ;
+	setAttr ".uvtk[60]" -type "float2" 0.076441228 0.12107432 ;
+	setAttr ".uvtk[86]" -type "float2" 0.10568218 0.023277998 ;
+	setAttr ".uvtk[87]" -type "float2" -0.11509478 0.032402083 ;
+	setAttr ".uvtk[102]" -type "float2" 0.10005878 -0.047448426 ;
+	setAttr ".uvtk[103]" -type "float2" -0.11916214 -0.038747225 ;
+createNode polyLayoutUV -n "polyLayoutUV3";
+	rename -uid "7D61D025-455F-FE9D-6114-E2884585581D";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 6 "f[0]" "f[2:6]" "f[10:23]" "f[25:27]" "f[29:31]" "f[42:51]";
+	setAttr ".fr" no;
+	setAttr ".l" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".sc" 0;
+	setAttr ".dl" yes;
+	setAttr ".rbf" 3;
+	setAttr ".lm" 1;
+createNode polyTweakUV -n "polyTweakUV70";
+	rename -uid "5F73E8F8-4A3A-7D76-178D-3E8978F8EDBC";
+	setAttr ".uopa" yes;
+	setAttr -s 104 ".uvtk[0:103]" -type "float2" -0.056740016 0.074462876
+		 0.0073643327 0.077840596 -0.071586579 0.34593493 -0.0081826448 0.34924424 0 0 0 0
+		 -0.32520425 -0.0069371462 -0.35522038 -0.0069328547 -0.32521912 -0.11138278 -0.35523519
+		 -0.11137849 0.16165602 0.09667933 0.16049403 0.34176818 -0.22570579 0.083314106 -0.22559321
+		 0.32808596 -0.054538608 0.34939232 -0.040075481 0.35129052 -0.025603026 0.35085669
+		 -0.039078027 0.072758973 -0.33272368 -0.11508524 -0.024481684 0.072311066 -0.34022766
+		 -0.11508417 -0.0099083781 0.074267216 -0.34773171 -0.11508316 -0.33270872 -0.01002717
+		 -0.34021276 -0.010026097 -0.34771678 -0.010025024 0 0 0 0 0 0 -0.054033846 0.079117522
+		 -0.037293524 0.07866174 -0.052321255 0.34363991 -0.068696082 0.341418 0.004427135
+		 0.082338363 0.15424711 0.099882536 0.15345746 0.33775598 -0.010828972 0.34456694
+		 -0.21861629 0.08724007 -0.21823514 0.32479179 -0.012181759 0.080003157 -0.027326256
+		 0.34494105 -0.02473402 0.078640535 -0.039825469 0.34495398 0.16239429 0.099073112
+		 0.16119546 0.33919767 0.15635651 0.33717671 0.15728176 0.10070913 -0.2263778 0.32570106
+		 -0.22637044 0.085886389 -0.22150949 0.087850317 -0.22128007 0.32399976 -0.43308496
+		 0.4720884 -0.44058812 0.47579366 -0.44809213 0.47579539 -0.45559615 0.47579718 -0.46310103
+		 0.47209531 -0.46312511 0.36764973 -0.45562041 0.3707391 -0.44811636 0.37073737 -0.44061235
+		 0.37073565 -0.43310905 0.36764282 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.22798508 0.32091847 0.16281945
+		 0.33470529 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.22797914 0.090078071
+		 0.16398042 0.10357311;
+createNode polyMapCut -n "polyMapCut20";
+	rename -uid "BD7D302C-421B-D4D0-CF76-BF8F482C54B0";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 9 "e[0]" "e[2:3]" "e[11]" "e[16:17]" "e[19:22]" "e[34]" "e[36]" "e[40]" "e[46]";
+createNode polyTweakUV -n "polyTweakUV71";
+	rename -uid "BB9C24E5-4092-D4A1-4168-8FBD2A84EA98";
+	setAttr ".uopa" yes;
+	setAttr -s 11 ".uvtk";
+	setAttr ".uvtk[105]" -type "float2" -0.0029525161 -0.0058051348 ;
+	setAttr ".uvtk[107]" -type "float2" 0.0071319938 0.0089272521 ;
+	setAttr ".uvtk[111]" -type "float2" -0.0078236163 -0.0091628432 ;
+	setAttr ".uvtk[113]" -type "float2" 0.0036586225 0.0057386793 ;
+	setAttr ".uvtk[116]" -type "float2" -0.0052399635 -0.012100518 ;
+	setAttr ".uvtk[117]" -type "float2" -0.0060212314 -0.011312544 ;
+	setAttr ".uvtk[118]" -type "float2" 0.0046008229 0.0098910779 ;
+	setAttr ".uvtk[119]" -type "float2" 0.0052321255 0.012245778 ;
+	setAttr ".uvtk[120]" -type "float2" -0.0044667423 -0.0097652674 ;
+	setAttr ".uvtk[121]" -type "float2" 0.0058805346 0.01134357 ;
+createNode polyLayoutUV -n "polyLayoutUV4";
+	rename -uid "82C9B0D3-4739-BC29-9DD2-7E95C6AB9AC2";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 2 "f[0]" "f[4:6]";
+	setAttr ".fr" no;
+	setAttr ".l" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".sc" 0;
+	setAttr ".dl" yes;
+	setAttr ".rbf" 3;
+	setAttr ".lm" 1;
+createNode polyTweakUV -n "polyTweakUV72";
+	rename -uid "28A127B4-4276-AE31-26EF-859D5DC6BBC5";
+	setAttr ".uopa" yes;
+	setAttr -s 21 ".uvtk";
+	setAttr ".uvtk[1]" -type "float2" -0.019349933 -0.017885635 ;
+	setAttr ".uvtk[14]" -type "float2" 0.0071733892 0.0001502037 ;
+	setAttr ".uvtk[15]" -type "float2" 0.00054761767 -0.010392427 ;
+	setAttr ".uvtk[16]" -type "float2" -0.006100148 -0.015446544 ;
+	setAttr ".uvtk[17]" -type "float2" 0.0056965053 0.010204473 ;
+	setAttr ".uvtk[19]" -type "float2" -0.00044959784 0.010522371 ;
+	setAttr ".uvtk[21]" -type "float2" -0.0065414906 0.0051822085 ;
+	setAttr ".uvtk[30]" -type "float2" -0.0017034709 0.011847468 ;
+	setAttr ".uvtk[31]" -type "float2" -0.0048727393 -0.00054234266 ;
+	setAttr ".uvtk[32]" -type "float2" 0.0030920208 0.033958137 ;
+	setAttr ".uvtk[33]" -type "float2" -0.00050240755 -0.021478033 ;
+	setAttr ".uvtk[39]" -type "float2" 0.002815187 0.0070297439 ;
+	setAttr ".uvtk[40]" -type "float2" -0.0018683672 -0.017306983 ;
+	setAttr ".uvtk[41]" -type "float2" 0.00056925416 0.011907771 ;
+	setAttr ".uvtk[42]" -type "float2" -0.0035476089 -0.011303365 ;
+	setAttr ".uvtk[104]" -type "float2" -0.016687572 -0.0041966438 ;
+	setAttr ".uvtk[106]" -type "float2" -0.00061762333 -0.0028124452 ;
+	setAttr ".uvtk[110]" -type "float2" 0.022881061 0.02789247 ;
+	setAttr ".uvtk[114]" -type "float2" 0.00077161193 -0.010339446 ;
+	setAttr ".uvtk[115]" -type "float2" 0.018694311 -0.0069909221 ;
+createNode polyLayoutUV -n "polyLayoutUV5";
+	rename -uid "259A1CCF-43A5-55D5-9D15-AEA85EF9620E";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 4 "f[11]" "f[19]" "f[21]" "f[23]";
+	setAttr ".fr" no;
+	setAttr ".l" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".sc" 0;
+	setAttr ".dl" yes;
+	setAttr ".rbf" 3;
+	setAttr ".lm" 1;
+createNode polyLayoutUV -n "polyLayoutUV6";
+	rename -uid "2D8AC03E-444C-894C-781E-3FA2A593608E";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 7 "f[0]" "f[2:6]" "f[10:23]" "f[25:27]" "f[29:31]" "f[36:39]" "f[42:51]";
+	setAttr ".fr" no;
+	setAttr ".l" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".sc" 0;
+	setAttr ".dl" yes;
+	setAttr ".rbf" 3;
+	setAttr ".lm" 1;
+createNode polyTweakUV -n "polyTweakUV73";
+	rename -uid "C59B038D-4C2B-59F4-44DD-BC80C3849341";
+	setAttr ".uopa" yes;
+	setAttr -s 122 ".uvtk[0:121]" -type "float2" 0.024547338 0.010302735 0.21431941
+		 0.6357227 0.024562001 0.025393605 -0.11141315 -0.013146222 0 0 0 4.0959076e-06 0.65336305
+		 -0.0062409639 0.65509522 -0.006241262 0.65336376 -0.00021362305 0.65509593 -0.00021374226
+		 -0.10294795 -0.027459392 -0.10223633 -0.014087379 0.015210522 0.011314519 0.015971866
+		 0.024879515 -0.37725493 -0.63099372 -0.37897313 -0.6309939 -0.38069135 -0.63099414
+		 0.21988726 0.63480663 0.65379685 1.1920929e-07 0.21803126 0.63480663 0.65422988 -5.9604645e-08
+		 0.21617532 0.63480663 0.65466291 -5.9604645e-08 0.65379608 -0.0060626864 0.6542291
+		 -0.0060626864 0.65466225 -0.006062746 0 0 0 4.0959076e-06 0 4.0959076e-06 0.024711668
+		 0.010552349 0.2201243 0.63379061 -0.37703556 -0.6300531 -0.37482128 -0.63139677 0.21354663
+		 0.6352424 -0.10334194 -0.027261246 -0.10263282 -0.014283955 -0.1115723 -0.013392985
+		 0.015615536 0.011510227 0.016369488 0.024674237 0.21593821 0.63379073 -0.38091096
+		 -0.63005358 0.21803126 0.6337353 -0.37897328 -0.63000208 -0.10290015 -0.027331159
+		 -0.10220623 -0.014229774 -0.10247654 -0.014324725 -0.10317379 -0.027225755 0.015921025
+		 0.024749756 0.015181623 0.011459127 0.015457076 0.011552971 0.016198294 0.024639726
+		 0.8667264 -0.017073631 0.86715949 -0.017287254 0.86759257 -0.017287195 0.8680256
+		 -0.017287135 0.86845857 -0.017073393 0.86845762 -0.011046112 0.86802465 -0.011224508
+		 0.86759162 -0.011224627 0.86715859 -0.011224687 0.8667255 -0.01104629 0 0 0 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4.0959076e-06 0 4.0959076e-06 0 4.0959076e-06
+		 0 4.0959076e-06 0 4.0959076e-06 0 0 0 0 0 0 0 0 0 4.0959076e-06 0 4.0959076e-06 0
+		 0 0.015817195 0.024489641 -0.10213184 -0.014479995 0 0 0 4.0959076e-06 0 4.0959076e-06
+		 0 0 0 4.0959076e-06 0 4.0959076e-06 0 4.0959076e-06 0 4.0959076e-06 0 0 0 0 0 0 0
+		 0 0 0 0 0 0.015105399 0.011696391 -0.10279936 -0.027090721 -0.38240945 -0.63184237
+		 0.44228643 -0.037032127 -0.38312489 -0.63139778 0.44228774 -0.026253274 -0.11156934
+		 -0.027744444 -0.11142334 -0.027999062 -0.37553662 -0.63184148 0.44481039 -0.037032425
+		 0.024708271 0.025134325 0.44481167 -0.026253583 0.22251594 0.63524222 0.2217432 0.63572252
+		 0.44354838 -0.037032247 0.44408858 -0.037032306 0.44408992 -0.026253495 0.44354975
+		 -0.026253428 0.44300821 -0.037032187 0.44300953 -0.026253363;
+createNode polyMapCut -n "polyMapCut21";
+	rename -uid "225D1F41-45C9-5E7D-8CCE-DFB82AF3D3C0";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 3 "e[10]" "e[66]" "e[86]";
+createNode polyMapCut -n "polyMapCut22";
+	rename -uid "E73F9A33-445A-4D82-C9E9-47910947827F";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 11 "e[0:4]" "e[6]" "e[8:23]" "e[25:26]" "e[28:29]" "e[31:64]" "e[66:75]" "e[77]" "e[79]" "e[81:95]" "e[97:105]";
+createNode polyTweakUV -n "polyTweakUV74";
+	rename -uid "49EAF0E1-4F61-1A3A-B9F6-47A8E0C310E6";
+	setAttr ".uopa" yes;
+	setAttr -s 192 ".uvtk[0:191]" -type "float2" 0.3425737 0.54666442 -0.329043
+		 -0.080228686 0.32430059 -0.050296247 0.22703204 -0.074112415 0 0 0 3.0452129e-05
+		 -0.42061481 -0.070716143 -0.52933431 -0.070424438 -0.42061901 -0.098773897 -0.529338
+		 -0.098482311 0.012698889 0.55791473 -0.70455629 -0.60156935 0.12047686 -0.043879662
+		 0.94290262 0.25432557 0.021011014 -0.0011324212 -0.063697726 -0.0011331486 0.10328124
+		 0.55675888 -0.58422244 -0.64529431 -0.42263496 -0.099768519 -0.66893256 -0.64529383
+		 -0.55947673 -0.10281843 -0.32702717 -0.081223726 0.13688481 -0.096765637 -0.55745685
+		 -0.074596465 0.13890475 -0.068543792 -0.5273186 -0.071255088 0 0 0 3.0452129e-05
+		 0 3.0452129e-05 0.3424134 0.54551715 -0.47894007 -0.074031532 0.021268371 -2.8818438e-05
+		 0.1196865 0.55917335 -0.32988226 -0.080750346 -0.4302294 -0.02151674 0.0090126395
+		 -0.056726098 0.22714803 -0.072975516 0.76022148 -0.05237525 0.32059243 -0.61817902
+		 -0.67120588 -0.64639729 0.10302366 0.5578624 -0.58623821 -0.64645785 -0.063697867
+		 3.0420502e-05 -0.43782887 -0.026942113 -0.55049098 0.38652772 -0.70596969 -0.60271668
+		 0.013283551 -0.034052707 0.32826331 -0.6128369 0.99669176 0.28909311 0.12188286 -0.0427307
+		 0.75592929 -0.074514925 0.095353961 -0.59440893 -0.60769719 -0.040557384 -0.66167808
+		 -0.038821638 -0.57755888 -0.045812249 -0.57957458 -0.046807408 -0.57957029 -0.074864984
+		 -0.66368961 -0.067044139 -0.60970879 -0.068779886 0.093342483 -0.62163669 0.095358491
+		 -0.62246674 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3.0452129e-05 0
+		 3.0452129e-05 0 3.0452129e-05 0 3.0452129e-05 0 3.0452129e-05 0 0 0 0 0 0 0 0 0 3.0452129e-05
+		 0 3.0452129e-05 0 0 0.94988447 0.26174301 -0.55519146 0.38734448 0 0 0 3.0452129e-05
+		 0 3.0452129e-05 0 0 0 3.0452129e-05 0 3.0452129e-05 0 3.0452129e-05 0 3.0452129e-05
+		 0 0 0 0 0 0 0 0 0 0 0 0 0.99576765 0.28741837 -0.79610878 0.48756304 0.1012655 0.55576372
+		 -0.10369128 -0.045348167 0.10042614 0.55628526 -0.10368574 3.0451381e-05 -0.41744763
+		 0.010506654 0.04742524 0.57931864 0.11884725 0.55865157 0.035387576 -0.045360863
+		 0.31301364 -0.095698893 0.035393298 1.793135e-05 -0.47634238 -0.07245487 -0.47718167
+		 -0.07193315 0.0027390122 -0.045353413 0.060097337 -0.045357049 0.032354593 1.830695e-05
+		 0.057828784 2.1942433e-05 -0.10065258 -0.045348704 0.00047045946 2.5580179e-05 0.17741728
+		 -0.058353782 -0.38286611 -0.075109363 -0.42263076 -0.071546197 -0.5574609 -0.10281879
+		 -0.55947268 -0.074596226 0.13890064 -0.096765935 0.13688874 -0.068543494 -0.52732235
+		 -0.09947747 -0.60769296 -0.068779588 0.093337953 -0.59341431 -0.66167367 -0.067043781
+		 -0.60971302 -0.040557683 -0.5775547 -0.074034393 -0.6636939 -0.038822055 -0.43883848
+		 -0.023774188 -0.79401934 0.49629688 0.35828009 -0.028602242 0.32919842 -0.616014
+		 0.72104871 -0.078942597 0.94909418 0.26006985 0.34104821 -0.033746183 0.32978991
+		 -0.071206689 0.7575025 -0.076506019 0.72391963 -0.074961007 0.32091707 -0.62223291
+		 0.72401738 -0.049364336 0.12098159 -0.046240237 0.40973687 0.52569151 0.99145234
+		 0.29525644 0.35533202 -0.047850881 0.39311001 0.53121805 0.11670078 -0.049731549
+		 0.7269671 -0.054230563 0.7580955 -0.053736791 -0.034307241 -0.029407097 -0.79955637
+		 0.49267912 0.029965758 0.56323361 -0.43559471 -0.032489937 0.011689961 -0.032018226
+		 -0.037150979 -0.033298783 -0.43058807 -0.017462417 -0.037205994 -0.059537888 -0.70509887
+		 -0.59920019 0.16078568 -0.052991629 -0.54573429 0.37821573 -0.43239817 -0.057536304
+		 -0.70085752 -0.59567326 -0.040197611 -0.054599583 0.011128247 -0.055399597 0.018995181
+		 -0.0011326242 0.1168313 0.55964631 0.057823241 -0.04535675 0.018995076 3.0945008e-05
+		 -0.065713562 -0.0011334196 0.0027445555 2.5299323e-05 -0.66893256 -0.64645743 -0.58623821
+		 -0.64529425 0.00046491623 -0.045353115 -0.065971196 -2.9934279e-05 -0.10064703 3.0062522e-05
+		 -0.32728472 -0.082327306 -0.67094839 -0.64529371 0.047488391 0.57818753 0.032348812
+		 -0.045360506 0.11708869 0.56074989 0.32427165 -0.049169064 0.30568507 -0.010800027
+		 -0.47919753 -0.072928011 0.06010294 2.1667158e-05 -0.58396494 -0.64639783;
+createNode polyMapDel -n "polyMapDel14";
+	rename -uid "20CBBB45-4968-7CDF-4F14-1D9C76E4C41F";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 7 "f[0]" "f[2:6]" "f[10:23]" "f[25:27]" "f[29:31]" "f[36:39]" "f[42:51]";
+createNode polyAutoProj -n "polyAutoProj11";
+	rename -uid "FB99E540-41F1-FE6C-6BB3-A7901BC5E4C7";
+	setAttr ".cch" yes;
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:51]";
+	setAttr ".ix" -type "matrix" 0.49865570501122897 0 0 0 0 2.8063174392092471 0 0 0 0 1.7966743218681618 0
+		 -14.796099697172327 17.829801030275242 -10.951058045337058 1;
+	setAttr ".s" -type "double3" 2.8063201155221158 2.8063201155221158 2.8063201155221158 ;
+	setAttr ".o" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".dl" yes;
+createNode polyTweakUV -n "polyTweakUV75";
+	rename -uid "E087B349-4D70-1F65-A26C-F9B5E51661C1";
+	setAttr ".uopa" yes;
+	setAttr -s 136 ".uvtk[0:135]" -type "float2" -0.034729004 -0.037999004
+		 -0.025394619 0.0072925389 0.03145498 0.022112787 0.022120655 -0.023178756 -0.025150776
+		 0.0084761083 0.031698823 0.023296356 -0.03145498 -0.022112787 -0.022120625 0.023178756
+		 0.034729004 0.037999034 0.025394619 -0.0072925687 0.025150776 -0.0084760785 -0.031698823
+		 -0.023296356 -0.018084973 0.028879762 0.026149452 0.028267622 0.026166633 0.027274728
+		 -0.018067807 0.027886868 -0.017110735 -0.027448088 -0.01709494 -0.028360903 -0.017615408
+		 -0.028353721 -0.018605411 0.028886974 0.027139485 -0.028973043 0.02712369 -0.028060228
+		 -0.026751384 0.028715968 0.017482903 0.028584063 0.017486604 0.027591109 -0.026747689
+		 0.027723014 0.017696241 -0.0286569 0.01769284 -0.027744114 0.018003318 0.028582513
+		 0.018216658 -0.02865845 -0.026538044 -0.028524995 -0.026541442 -0.027612209 0.084204957
+		 -0.051588401 0.091694608 -0.024257302 0.099454641 -0.027478337 0.087715939 -0.062762365
+		 0.092137113 0.0028554201 0.10037926 0.0031108409 -0.11453436 -0.057747543 -0.1147898
+		 -0.073397964 0.092579648 0.029968143 0.10045272 0.033673652 -0.12007833 -0.073561862
+		 -0.11687264 -0.057820007 0.085974976 0.056862462 0.089854464 0.068265468 -0.11276432
+		 0.050703328 -0.11250889 0.066353738 -0.1151026 0.050630864 -0.11779741 0.066189848
+		 -0.091157496 -0.02124016 -0.083203793 -0.048813373 -0.086516693 -0.059870288 -0.09885183
+		 -0.02420567 0.11538899 -0.061503157 0.1159153 -0.077159658 -0.092069209 0.0058830827
+		 -0.10030524 0.0064093471 0.11772552 -0.061652467 0.12119985 -0.077497348 -0.092980921
+		 0.03300634 -0.10090818 0.036970042 -0.086850643 0.059679616 -0.090922743 0.071208432
+		 0.11174214 0.046989825 0.11121589 0.062646315 0.11650044 0.062308632 0.11407867 0.046840522
+		 -0.017851472 0.09581697 -0.036922276 -0.1037029 -0.063390255 -0.098031461 -0.044430673
+		 0.10032517 0.0092887282 0.097179115 -0.0097820759 -0.10234073 0.036428928 0.098541319
+		 0.017358184 -0.10097855 0.045170635 -0.092582762 0.064130217 0.10577387 0.040626764
+		 -0.099048316 0.014238775 -0.095086038 0.040786207 0.1040296 0.067019463 0.098906457
+		 -0.012930334 -0.096982241 0.013617098 0.10213345 -0.040099442 -0.098878503 -0.01355195
+		 0.10023719 -0.06804961 -0.10663319 -0.041656911 0.091321647 -0.14388022 -0.070206389
+		 -0.14485931 -0.031223059 0.14632475 -0.045844212 0.14730388 -0.084827542 -0.14559203
+		 0.0073105693 0.14559203 -0.0073105842 -0.14632475 0.045844227 0.14485931 0.031223066
+		 -0.14730385 0.084827542 0.14388019 0.070206381 0.0043474138 0.034246087 0.0023729801
+		 0.00035440922 -0.0023729801 -0.00035440922 -0.00039851665 0.033537298 0.00039851665
+		 -0.033537298 -0.0043474138 -0.034246087 0.0065492392 0.06544286 0.0018033087 0.064734071
+		 -0.0018033087 -0.064734071 -0.0065492392 -0.06544286 0.024665505 0.14914608 -0.0059372187
+		 -0.14831261 -0.024665505 -0.14914609 0.0059372187 0.14831263 -0.024665564 -0.14914627
+		 0.0059372336 0.14831281 0.024665564 0.14914626 -0.0059372336 -0.14831279 -0.0096120536
+		 -0.06606853 -0.0058892518 -0.034698665 -0.00078745186 -0.033395052 -0.0045102537
+		 -0.064764917 -0.0025509 -0.00065177679 0.0025509 0.00065177679 0.00078745186 0.033395052
+		 0.0058892518 0.034698665 0.0045102537 0.064764917 0.0096120536 0.06606853 0.15050539
+		 0.091959953 0.14788219 0.060135484 -0.14303118 0.0073525906 -0.14040795 0.03917706
+		 0.1454567 0.026391447 -0.14545669 -0.026391447 0.14303121 -0.0073525906 -0.14788219
+		 -0.060135484 0.14040795 -0.03917706 -0.15050542 -0.091959953;
+createNode polyLayoutUV -n "polyLayoutUV7";
+	rename -uid "EEC73A79-4A93-C0BF-B96A-A7B64DEED1A6";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:51]";
+	setAttr ".fr" no;
+	setAttr ".l" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".sc" 0;
+	setAttr ".dl" yes;
+	setAttr ".rbf" 3;
+	setAttr ".lm" 1;
+createNode polyTweakUV -n "polyTweakUV76";
+	rename -uid "EDA6E9B9-40F1-E22C-E5B3-14B65F3603D0";
+	setAttr ".uopa" yes;
+	setAttr -s 136 ".uvtk[0:135]" -type "float2" -0.66188788 -0.16030666 -0.66188824
+		 -0.29483458 -0.44829687 -0.29483518 -0.44829646 -0.16030726 -0.66188824 -0.29834884
+		 -0.44829687 -0.29834944 -0.42706332 0.12626272 -0.4270637 -0.0082651973 -0.21347225
+		 -0.0082657635 -0.21347189 0.12626213 -0.21347189 0.12977642 -0.42706332 0.12977701
+		 0.39117298 0.44120872 0.25911492 0.441208 0.25911495 0.43750316 0.39117301 0.43750381
+		 0.39117408 0.2310324 0.39117411 0.22762641 0.39272782 0.22762641 0.39272672 0.44120872
+		 0.25911599 0.22762573 0.25911602 0.23103172 0.61622572 -0.29164031 0.48416623 -0.29163742
+		 0.48416612 -0.2953423 0.6162256 -0.29534522 0.4841615 -0.50522196 0.48416159 -0.50181597
+		 0.48261246 -0.29163736 0.48260775 -0.5052219 0.61622095 -0.50522488 0.61622107 -0.5018189
+		 0.0032232702 0.65162456 -0.00071197748 0.6595962 -0.005076021 0.65857744 0.0011604428
+		 0.64830518 -0.00071269274 0.66756821 -0.0053144097 0.66756785 0.11418301 0.65163434
+		 0.11418342 0.64703262 -0.00071337819 0.67554033 -0.0050776005 0.67655826 0.1171361
+		 0.64703292 0.11548851 0.65163445 0.0032204688 0.68351263 0.0011570454 0.68683171
+		 0.11418019 0.68352246 0.11417978 0.68812424 0.11548568 0.68352264 0.11713246 0.68812454
+		 0.30767262 0.66294599 0.30373877 0.65497369 0.30580217 0.6516546 0.31203687 0.66192806
+		 0.19277906 0.65496421 0.19277942 0.65036237 0.30767196 0.67091805 0.31227368 0.67091846
+		 0.19147354 0.65496409 0.18982679 0.65036219 0.30767131 0.67889005 0.31203532 0.67990875
+		 0.30373606 0.68686175 0.30579889 0.6901812 0.19277632 0.68685228 0.19277591 0.69145405
+		 0.18982327 0.69145381 0.1914708 0.68685222 0.08396256 -0.53705913 0.083950639 -0.42544848
+		 0.075978994 -0.42938387 0.075990856 -0.54034388 0.091934562 -0.53705823 0.0919227
+		 -0.42544761 0.099906623 -0.5370574 0.099894702 -0.42544678 0.10786718 -0.42938048
+		 0.10787904 -0.54034042 -0.018740773 -0.65759552 -0.026713967 -0.66087657 -0.026753604
+		 -0.77248704 -0.018780172 -0.76855534 -0.034685969 -0.66087371 -0.034725666 -0.7724843
+		 -0.042658031 -0.66087091 -0.042697728 -0.77248144 -0.050628901 -0.65758419 -0.050668359
+		 -0.76854408 -0.052075893 0.56197852 -0.052075773 0.56335562 -0.072640419 0.56335759
+		 -0.072640538 0.56198055 -0.052075684 0.56438625 -0.0726403 0.56438816 -0.052075565
+		 0.56541681 -0.072640181 0.56541878 -0.052075446 0.56679386 -0.072640061 0.56679589
+		 0.5001756 -0.36731446 0.50017583 -0.36858743 0.50063282 -0.36858734 0.50063252 -0.36731437
+		 0.50017607 -0.36986041 0.500633 -0.36986032 0.50017536 -0.36589485 0.50063229 -0.36589476
+		 0.50017631 -0.37127998 0.5006333 -0.3712799 0.74326217 -0.1793308 0.74326599 -0.15180857
+		 0.74251634 -0.15180847 0.74251258 -0.17933068 0.76728177 -0.15180829 0.76727796 -0.17933044
+		 0.76802754 -0.17933053 0.76803136 -0.1518084 0.35090739 -0.63585317 0.34948766 -0.63585311
+		 0.34948766 -0.63635027 0.35090739 -0.63635033 0.34821448 -0.63585311 0.34821448 -0.63635027
+		 0.34694138 -0.63585305 0.34694138 -0.63635021 0.3455216 -0.63585305 0.3455216 -0.63635015
+		 0.51090688 -0.42433888 0.51248801 -0.42435429 0.51279742 -0.39253959 0.51121628 -0.39252421
+		 0.51394999 -0.4243685 0.51425946 -0.39255381 0.51541191 -0.42438272 0.51572138 -0.39256802
+		 0.51699305 -0.42439809 0.51730251 -0.3925834;
+createNode polyMapDel -n "polyMapDel15";
+	rename -uid "3B37CCA5-4A16-2C67-2AB0-6A824B1DC94C";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 7 "f[0]" "f[2:6]" "f[10:23]" "f[25:27]" "f[29:31]" "f[36:39]" "f[42:51]";
+createNode polyAutoProj -n "polyAutoProj12";
+	rename -uid "DAFE9A1D-47FF-1661-4F4E-98BCEBB43117";
+	setAttr ".cch" yes;
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:51]";
+	setAttr ".ix" -type "matrix" 0.42572320666147762 0 0 0 0 3.3509653475787391 0 0 0 0 1.7966743218681618 0
+		 -13.981720884062971 18.102124778559126 -10.951058045337058 1;
+	setAttr ".s" -type "double3" 3.3509685433083263 3.3509685433083263 3.3509685433083263 ;
+	setAttr ".o" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".dl" yes;
+createNode polyTweakUV -n "polyTweakUV77";
+	rename -uid "1E3B27DD-4158-5577-95EE-879DBA1A799E";
+	setAttr ".uopa" yes;
+	setAttr -s 136 ".uvtk[0:135]" -type "float2" -0.049365044 -0.052069187
+		 -0.037733614 0.0087018013 0.045285344 0.030753672 0.033653915 -0.030017316 -0.03742975
+		 0.01028958 0.045589209 0.032341421 -0.045285374 -0.030753613 -0.033653945 0.030017316
+		 0.049365103 0.052069157 0.037733674 -0.0087017417 0.03742981 -0.010289669 -0.045589238
+		 -0.03234148 -0.024384648 0.042260647 0.034879774 0.041413605 0.034908146 0.039960027
+		 -0.024356276 0.040807068 -0.022774994 -0.04020378 -0.022748888 -0.041540116 -0.023446172
+		 -0.041530132 -0.025081903 0.042270601 0.036515534 -0.042387098 0.036489457 -0.041050762
+		 -0.035870567 0.042034268 0.023391681 0.041854441 0.023397705 0.040400743 -0.035864532
+		 0.04058063 0.023739031 -0.041950554 0.023733491 -0.040614188 0.024088899 0.041852295
+		 0.024436248 -0.04195267 -0.035523206 -0.041770697 -0.035528749 -0.040434331 0.098833844
+		 -0.055188358 0.10762531 -0.025478974 0.11673352 -0.028902173 0.10295461 -0.067275181
+		 0.10814524 0.0039298236 0.11781938 0.0042813718 -0.13443492 -0.063664943 -0.13473505
+		 -0.080640748 0.1086652 0.033338614 0.11790624 0.037428565 -0.14094244 -0.080866322
+		 -0.13717946 -0.063764676 0.1009136 0.062446825 0.10546733 0.074848898 -0.13235518
+		 0.053970233 -0.13205504 0.070946053 -0.13509971 0.053870499 -0.13826244 0.070720486
+		 -0.10702123 -0.02171424 -0.097737834 -0.051726431 -0.10164626 -0.063667491 -0.11605671
+		 -0.024818718 0.13530624 -0.068353161 0.13589495 -0.085336983 -0.10804108 0.0077082962
+		 -0.11770587 0.0083978474 0.13804811 -0.068548784 0.14209637 -0.085779428 -0.10906093
+		 0.037130818 -0.11835696 0.041543081 -0.10181724 0.065963864 -0.10657491 0.078523211
+		 0.13122684 0.04933713 0.13063812 0.066320963 0.1368396 0.065878518 0.13396871 0.049141515
+		 -0.018804193 0.11273724 -0.04063189 -0.12145796 -0.069298148 -0.11453307 -0.047597706
+		 0.11829668 0.010631502 0.11406833 -0.011196256 -0.1201269 0.040067255 0.11539936
+		 0.018239558 -0.11879584 0.048444718 -0.10920882 0.07014516 0.12362099 0.041872978
+		 -0.11657625 0.013369083 -0.11172229 0.046440423 0.12179685 0.074751496 0.11558145
+		 -0.016107917 -0.11373901 0.016963422 0.11978006 -0.045584857 -0.11575574 -0.012513518
+		 0.1177634 -0.076034784 -0.12464309 -0.043156266 0.10751456 -0.18731368 -0.077143818
+		 -0.18822441 -0.033793911 0.18952423 -0.051929578 0.19043493 -0.095279485 -0.1888743
+		 0.0090678483 0.1888743 -0.0090678185 -0.1895242 0.051929548 0.18822443 0.033793889
+		 -0.19043496 0.095279485 0.18731368 0.077143818 0.005413264 0.038345993 0.0030764043
+		 0.00058665872 -0.0030764043 -0.00058665872 -0.00073954463 0.037172675 0.00073954463
+		 -0.037172705 -0.005413264 -0.038345993 0.0081124902 0.073076278 0.0019596815 0.071902961
+		 -0.0019596815 -0.071902961 -0.0081124902 -0.073076278 0.029452562 0.19392759 -0.0086326003
+		 -0.19317046 -0.029452562 -0.19392759 0.0086326003 0.19317049 -0.029452562 -0.19392759
+		 0.0086326003 0.19317049 0.029452562 0.19392759 -0.0086326003 -0.19317046 -0.011730537
+		 -0.074111819 -0.0071993768 -0.039086282 -0.00064627826 -0.036943793 -0.0051774234
+		 -0.07196933 -0.0032765567 -0.0010712147 0.0032765567 0.0010712147 0.00064627826 0.036943793
+		 0.0071993768 0.039086223 0.0051774234 0.07196939 0.011730537 0.074111819 0.19454238
+		 0.10585576 0.19213662 0.070504725 -0.18780321 0.0045569539 -0.18539748 0.039907992
+		 0.18996993 0.032973886 -0.18996993 -0.032973886 0.18780324 -0.0045569539 -0.19213665
+		 -0.070504725 0.18539748 -0.039907992 -0.19454238 -0.10585576;
+createNode polyLayoutUV -n "polyLayoutUV8";
+	rename -uid "BE45CA2E-4768-4CDD-CE83-1AB348C50B4C";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:51]";
+	setAttr ".fr" no;
+	setAttr ".l" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".sc" 0;
+	setAttr ".dl" yes;
+	setAttr ".rbf" 3;
+	setAttr ".lm" 1;
+createNode polyTweakUV -n "polyTweakUV78";
+	rename -uid "19E85B81-49CE-95BE-F699-8EAF378A7DF4";
+	setAttr ".uopa" yes;
+	setAttr -s 136 ".uvtk[0:135]" -type "float2" -0.64859962 0.068124115 -0.64860398
+		 -0.030517489 -0.46159086 -0.030525714 -0.46158651 0.06811589 -0.64860409 -0.033094317
+		 -0.46159098 -0.033102572 -0.41377309 -0.24309018 -0.41377744 -0.34173173 -0.22676438
+		 -0.34173998 -0.22676003 -0.24309847 -0.22675991 -0.24052164 -0.413773 -0.24051332
+		 0.34703159 -0.072087318 0.25019947 -0.072073519 0.25019899 -0.075317353 0.34703112
+		 -0.075331151 0.34700534 -0.25611001 0.34700495 -0.25909215 0.34814417 -0.25909227
+		 0.34817085 -0.072087497 0.25017279 -0.25907835 0.25017327 -0.25609618 0.57452619
+		 0.1950649 0.47769451 0.1950689 0.47769436 0.19182497 0.57452607 0.1918211 0.47768685
+		 0.0080648363 0.477687 0.011046976 0.47655517 0.1950689 0.47654757 0.0080648661 0.57451856
+		 0.0080608726 0.57451868 0.011042982 0.44358847 0.45040825 0.43664807 0.46241793 0.42894778
+		 0.46088511 0.43994749 0.44540888 0.4366498 0.47442657 0.42853048 0.4744277 0.63936639
+		 0.45037952 0.63936532 0.44344765 0.43665159 0.48643517 0.42895174 0.48797026 0.644575
+		 0.4434469 0.64166975 0.45037913 0.44359547 0.49844283 0.43995601 0.50344318 0.63937342
+		 0.4984141 0.63937443 0.50534588 0.64167678 0.49841374 0.64458418 0.50534511 0.56902635
+		 0.38478887 0.56206405 0.37279189 0.56569582 0.36778593 0.57672381 0.38324201 0.3662861
+		 0.37312061 0.36627448 0.36618876 0.5690465 0.39679754 0.57716584 0.39678392 0.36398268
+		 0.37312445 0.36106473 0.3661975 0.56906664 0.4088062 0.57676935 0.41032717 0.56214464
+		 0.42082649 0.56579328 0.4258202 0.36636674 0.42115515 0.36637843 0.428087 0.36116862
+		 0.42809576 0.36406332 0.42115903 0.27080297 -0.6125173 0.27076542 -0.41559127 0.25875813
+		 -0.42253569 0.25879544 -0.61831367 0.28281164 -0.61251497 0.28277409 -0.41558895
+		 0.29482031 -0.61251271 0.2947827 -0.41558665 0.30679268 -0.42252651 0.30683005 -0.61830449
+		 0.15296847 -0.64760351 0.1409604 -0.65339887 0.14098096 -0.85032499 0.15298891 -0.84338164
+		 0.12895173 -0.65340006 0.12897235 -0.85032624 0.11694306 -0.65340132 0.11696368 -0.85032755
+		 0.1049338 -0.64760852 0.1049543 -0.84338659 -0.31587821 0.4346208 -0.31587842 0.44000465
+		 -0.42308801 0.44000036 -0.42308781 0.43461651 -0.3158786 0.44384652 -0.42308819 0.44384229
+		 -0.31587875 0.44768843 -0.42308834 0.44768417 -0.31587896 0.45307231 -0.42308855
+		 0.45306802 0.20023069 -0.40453178 0.20402315 -0.40453106 0.20402279 -0.40262693 0.20023039
+		 -0.40262765 0.20781562 -0.40453035 0.20781529 -0.40262622 0.19585013 -0.40453258
+		 0.19584978 -0.40262845 0.21219617 -0.40452954 0.21219581 -0.40262541 0.77974033 -0.22430784
+		 0.77973783 -0.10684375 0.77740264 -0.10684381 0.7774052 -0.22430789 0.82848775 -0.10684381
+		 0.82849026 -0.22430789 0.83082545 -0.22430784 0.83082294 -0.10684375 0.49654731 -0.63505071
+		 0.49216658 -0.63505155 0.49216694 -0.63712287 0.4965477 -0.63712204 0.48837399 -0.6350522
+		 0.48837432 -0.63712358 0.48458135 -0.63505292 0.48458171 -0.63712424 0.48020065 -0.63505375
+		 0.48020098 -0.63712507 0.43851322 -0.46964818 0.44295457 -0.46966219 0.44333902 -0.34791216
+		 0.43889767 -0.34789816 0.4469547 -0.46967486 0.44733915 -0.3479248 0.45095477 -0.46968749
+		 0.45133922 -0.34793743 0.45539618 -0.4697015 0.45578063 -0.34795147;
+createNode polyMapDel -n "polyMapDel16";
+	rename -uid "A4B8B80E-4EF1-7EC7-2F4A-F696C8F5B9C6";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 7 "f[0]" "f[2:6]" "f[10:23]" "f[25:27]" "f[29:31]" "f[36:39]" "f[42:51]";
+createNode polyAutoProj -n "polyAutoProj13";
+	rename -uid "4244288D-47DB-BA26-D6C5-E4852A99EAC5";
+	setAttr ".cch" yes;
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:51]";
+	setAttr ".ix" -type "matrix" 0.37521010187742787 0 0 0 0 2.8063174392092471 0 0 0 0 1.7966743218681618 0
+		 -13.244770171296118 17.829801030275242 -10.951058045337058 1;
+	setAttr ".s" -type "double3" 2.8063201155221158 2.8063201155221158 2.8063201155221158 ;
+	setAttr ".o" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".dl" yes;
+createNode polyTweakUV -n "polyTweakUV79";
+	rename -uid "A705B435-43DC-B711-972B-B5A76A67C9D3";
+	setAttr ".uopa" yes;
+	setAttr -s 136 ".uvtk[0:135]" -type "float2" -0.034731209 -0.038001269
+		 -0.025396407 0.0072928667 0.031457067 0.022114217 0.022122264 -0.023179948 -0.025152564
+		 0.0084764063 0.031700909 0.023297727 -0.031457037 -0.022114277 -0.022122234 0.023179919
+		 0.034731209 0.038001269 0.025396407 -0.0072929263 0.025152564 -0.0084763765 -0.031700879
+		 -0.023297727 -0.018084973 0.028879762 0.026149452 0.028267622 0.026166633 0.027274728
+		 -0.018067807 0.027886868 -0.017110735 -0.027448088 -0.01709494 -0.028360903 -0.017615408
+		 -0.028353721 -0.018605411 0.028886974 0.027139485 -0.028973043 0.02712369 -0.028060228
+		 -0.026751384 0.028715968 0.017482903 0.028584063 0.017486604 0.027591109 -0.026747689
+		 0.027723014 0.017696241 -0.0286569 0.01769284 -0.027744114 0.018003318 0.028582513
+		 0.018216658 -0.02865845 -0.026538044 -0.028524995 -0.026541442 -0.027612209 0.11137964
+		 -0.05761525 0.12128393 -0.026115507 0.13154817 -0.029665992 0.11602439 -0.070370421
+		 0.12186716 0.0050016791 0.13276881 0.0054491013 -0.15148725 -0.06840387 -0.15182392
+		 -0.086365834 0.12245043 0.03611888 0.13286364 0.040517993 -0.15881889 -0.08665292
+		 -0.15458003 -0.068530813 0.11371256 0.066853538 0.118843 0.0800099 -0.14915432 0.056064915
+		 -0.14881764 0.074026853 -0.15224707 0.055937979 -0.15581262 0.073739767 -0.12062342
+		 -0.021692708 -0.11021234 -0.053548679 -0.11463583 -0.066132739 -0.13080943 -0.024868667
+		 0.15234643 -0.073913172 0.15298188 -0.091884747 -0.12172432 0.0094411373 -0.13261318
+		 0.01028569 0.15543553 -0.074152783 0.15996861 -0.092426658 -0.12282524 0.040574998
+		 -0.1332925 0.045352869 -0.11461598 0.070986748 -0.1199562 0.084328108 0.14794278
+		 0.050622251 0.14730728 0.068593808 0.15429401 0.068051904 0.15103188 0.050382648
+		 -0.019390941 0.12725514 -0.043518841 -0.13667655 -0.073811173 -0.12866902 -0.04982394
+		 0.13372391 0.01175189 0.1285519 -0.01237601 -0.13537982 0.042894661 0.12984866 0.01876682
+		 -0.13408306 0.05076018 -0.12348199 0.074747413 0.13891089 0.042201936 -0.13161337
+		 0.012156844 -0.12597728 0.051244557 0.13698155 0.081061721 0.1298123 -0.01903826
+		 -0.12807804 0.020049453 0.13488084 -0.050233364 -0.13017881 -0.011145651 0.13278002
+		 -0.08257854 -0.1400165 -0.043718696 0.12140924 -0.17562082 -0.075475782 -0.17657834
+		 -0.033946007 0.17788363 -0.051248521 0.17884111 -0.09277831 -0.17723098 0.0086512417
+		 0.17723095 -0.0086512715 -0.1778836 0.051248536 0.17657834 0.033946015 -0.17884111
+		 0.092778303 0.17562085 0.07547579 0.0051482618 0.037958741 0.0029119551 0.00053346157
+		 -0.0029119551 -0.00053346157 -0.00067564845 0.036891818 0.00067564845 -0.036891818
+		 -0.0051482618 -0.037958741 0.0078227222 0.071491539 0.0019988418 0.070424616 -0.0019988418
+		 -0.070424616 -0.0078227222 -0.071491539 0.028332233 0.18303895 -0.0079626292 -0.18226346
+		 -0.028332233 -0.18303895 0.0079626292 0.18226349 -0.028332293 -0.18303916 0.0079626441
+		 0.18226367 0.028332293 0.18303919 -0.0079626441 -0.18226367 -0.011288196 -0.072417319
+		 -0.0068338513 -0.038616121 -0.00061535835 -0.036683202 -0.005069688 -0.0704844 -0.0031092465
+		 -0.00096642971 0.0031092465 0.00096642971 0.00061535835 0.036683202 0.0068338513
+		 0.038616121 0.005069688 0.0704844 0.011288196 0.072417319 0.18505445 0.10307711 0.18256477
+		 0.068738222 -0.17819712 0.0055788755 -0.17570743 0.039917767 0.18038097 0.031579673
+		 -0.18038094 -0.031579673 0.17819712 -0.0055788755 -0.18256478 -0.068738222 0.17570743
+		 -0.039917767 -0.18505445 -0.10307711;
+createNode polyLayoutUV -n "polyLayoutUV9";
+	rename -uid "2A60908F-494C-5EAA-E556-37BD15848A8C";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:51]";
+	setAttr ".fr" no;
+	setAttr ".l" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".sc" 0;
+	setAttr ".dl" yes;
+	setAttr ".rbf" 3;
+	setAttr ".lm" 1;
+createNode polyTweakUV -n "polyTweakUV80";
+	rename -uid "56A32C7A-4916-285E-FDB7-509682735198";
+	setAttr ".uopa" yes;
+	setAttr -s 136 ".uvtk[0:135]" -type "float2" -0.66188639 0.16282058 -0.66188633
+		 0.028300256 -0.44830111 0.028300345 -0.44830114 0.16282064 -0.66188633 0.024786144
+		 -0.44830111 0.024786174 -0.42706206 -0.19688553 -0.427062 -0.33140576 -0.21347678
+		 -0.3314057 -0.21347681 -0.19688544 -0.21347681 -0.19337127 -0.42706203 -0.19337136
+		 0.39057979 0.44120872 0.25852311 0.441208 0.25852314 0.43750322 0.39057982 0.43750387
+		 0.39058089 0.23103461 0.39058086 0.22762868 0.39213458 0.22762868 0.39213353 0.44120872
+		 0.25852424 0.22762799 0.25852421 0.23103392 0.61563247 -0.29163805 0.48357436 -0.29163516
+		 0.4835743 -0.29533997 0.61563241 -0.29534292 0.48356968 -0.50521743 0.48356977 -0.50181144
+		 0.48202065 -0.2916351 0.48201594 -0.50521737 0.61562777 -0.50522035 0.61562788 -0.50181442
+		 -0.024270684 0.61129367 -0.030482203 0.62076283 -0.037371457 0.61955303 -0.027527452
+		 0.60735095 -0.030482531 0.63023221 -0.037746936 0.63023198 0.15089303 0.61129987
+		 0.15089321 0.60583383 -0.030482888 0.6397016 -0.037372231 0.64091098 0.15555438 0.60583401
+		 0.15295391 0.61129999 -0.024272025 0.64917123 -0.027529061 0.65311378 0.15089169
+		 0.64917743 0.15089148 0.65464348 0.15295255 0.64917749 0.15555267 0.65464365 0.33373612
+		 0.62323743 0.32752609 0.61376733 0.33078349 0.60982507 0.34062558 0.62202871 0.15236247
+		 0.61374569 0.15236318 0.60827959 0.33373493 0.63270682 0.34099934 0.63270772 0.15030158
+		 0.61374539 0.14770198 0.60827899 0.33373377 0.64217621 0.34062293 0.6433866 0.32752144
+		 0.65164477 0.33077782 0.65558785 0.15235776 0.65162313 0.1523571 0.65708923 0.14769596
+		 0.65708864 0.15029693 0.65162295 0.18706483 -0.56851292 0.1870786 -0.39232177 0.17760873
+		 -0.39853221 0.17759508 -0.5736962 0.19653422 -0.56851369 0.19654799 -0.39232251 0.20600367
+		 -0.56851441 0.20601737 -0.39232326 0.21548629 -0.39853519 0.21547264 -0.57369912
+		 0.13918954 -0.63220876 0.12971926 -0.63739109 0.12968874 -0.81358218 0.1391592 -0.80737263
+		 0.12024987 -0.63738942 0.12021935 -0.81358051 0.11078048 -0.63738781 0.11074996 -0.8135789
+		 0.10131198 -0.63220215 0.10128164 -0.80736607 -0.022766203 0.54454923 -0.022765696
+		 0.54919207 -0.10666156 0.54920113 -0.10666203 0.54455829 -0.022765368 0.55235648
+		 -0.1066612 0.55236554 -0.022765011 0.55552083 -0.10666084 0.55553001 -0.022764504
+		 0.56016374 -0.10666037 0.5601728 0.18129593 -0.40437204 0.18457621 -0.40437293 0.18457663
+		 -0.40280795 0.18129635 -0.40280706 0.1878565 -0.40437382 0.18785691 -0.40280885 0.17737299
+		 -0.40437096 0.17737338 -0.40280598 0.19177946 -0.4043749 0.19177991 -0.40280992 0.78461534
+		 -0.21335417 0.78476214 -0.11776751 0.78271985 -0.11776437 0.78257298 -0.21335107
+		 0.80799955 -0.11776416 0.80785269 -0.2133511 0.80989504 -0.21335423 0.8100419 -0.1177673
+		 0.48228082 -0.6352458 0.47835773 -0.63524526 0.47835749 -0.63694763 0.48228061 -0.63694817
+		 0.47507733 -0.63524479 0.47507709 -0.63694715 0.47179693 -0.63524431 0.47179669 -0.63694674
+		 0.46787384 -0.63524377 0.4678736 -0.6369462 0.49124882 -0.45989609 0.49528417 -0.45991352
+		 0.49572656 -0.35754344 0.49169126 -0.357526 0.49882373 -0.45992884 0.49926618 -0.35755876
+		 0.50236332 -0.45994413 0.50280571 -0.35757405 0.50639868 -0.45996156 0.50684106 -0.35759148;
+createNode polyMapDel -n "polyMapDel17";
+	rename -uid "1ECC259E-4A85-B882-C0E6-949CDE8B69A3";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 7 "f[0]" "f[2:6]" "f[10:23]" "f[25:27]" "f[29:31]" "f[36:39]" "f[42:51]";
+createNode polyAutoProj -n "polyAutoProj14";
+	rename -uid "BDCCEAFD-4835-66D2-FD16-90BFDD442137";
+	setAttr ".cch" yes;
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:51]";
+	setAttr ".ix" -type "matrix" 0.56237067722561163 0 0 0 0 2.4088716614670567 0 0 0 0 1.7966743218681618 0
+		 -12.429801417568582 17.631078291656131 -10.951058045337058 1;
+	setAttr ".s" -type "double3" 2.4088739587460921 2.4088739587460921 2.4088739587460921 ;
+	setAttr ".o" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".dl" yes;
+createNode polyTweakUV -n "polyTweakUV81";
+	rename -uid "225D2D93-4FFF-91AB-B29D-5897471D54BB";
+	setAttr ".uopa" yes;
+	setAttr -s 136 ".uvtk[0:135]" -type "float2" -0.022550464 -0.025418252
+		 -0.015825987 0.0054326952 0.020191908 0.014597028 0.013467371 -0.016253948 -0.015650332
+		 0.0062390864 0.020367563 0.01540339 -0.020191818 -0.014596939 -0.013467342 0.016253889
+		 0.022550404 0.025418162 0.015825927 -0.0054326653 0.015650272 -0.0062390566 -0.020367473
+		 -0.01540333 -0.012282312 0.01826328 0.017900318 0.017859757 0.017910033 0.01723206
+		 -0.012272596 0.017635584 -0.011730999 -0.017345041 -0.011722058 -0.017922103 -0.012077153
+		 -0.017917335 -0.012637377 0.018268049 0.018460557 -0.018325627 0.018451616 -0.017748594
+		 -0.018244952 0.018159449 0.011936997 0.018066227 0.011939243 0.017438531 -0.018242717
+		 0.017531753 0.012066458 -0.01812011 0.012064395 -0.017543077 0.012292089 0.018065095
+		 0.01242155 -0.018121243 -0.018115491 -0.018026888 -0.018117562 -0.017449796 0.073827013
+		 -0.048436716 0.080392763 -0.023025826 0.08719638 -0.026062131 0.076905549 -0.058857232
+		 0.080779985 0.0022156388 0.088006154 0.0024138391 -0.100415 -0.053215802 -0.10063852
+		 -0.067786098 0.081167206 0.027457058 0.088069767 0.030869283 -0.10527518 -0.067913279
+		 -0.10246506 -0.053272039 0.075375959 0.052529033 0.078776926 0.063127287 -0.098866075
+		 0.047749948 -0.09864255 0.062320247 -0.10091612 0.047693718 -0.1032792 0.062193081
+		 -0.07990475 -0.020514533 -0.072902307 -0.04612647 -0.075795501 -0.056449413 -0.086648002
+		 -0.023338124 0.10123694 -0.056340382 0.10171461 -0.07091549 -0.080732346 0.0047352612
+		 -0.087954253 0.0051588565 0.10328576 -0.056460559 0.10634857 -0.071187288 -0.081559941
+		 0.029985011 -0.088514611 0.033612058 -0.076212689 0.054872606 -0.079795033 0.065575384
+		 0.097926557 0.044658702 0.097448826 0.059233814 0.10208273 0.058962021 0.099975437
+		 0.044538531 -0.016961098 0.083826959 -0.034017265 -0.091100216 -0.058684587 -0.086307496
+		 -0.041727841 0.087599814 0.008307457 0.085200906 -0.0087487102 -0.089726269 0.033576012
+		 0.086574852 0.016519845 -0.088352352 0.042389661 -0.080811739 0.059346408 0.093095541
+		 0.039078414 -0.086627305 0.014444232 -0.083281696 0.036710441 0.09138763 0.061214805
+		 0.087023735 -0.010845065 -0.085075319 0.011421144 0.089594007 -0.036134422 -0.086869001
+		 -0.013868213 0.087800384 -0.062078834 -0.093801796 -0.039942443 0.079849243 -0.11252511
+		 -0.063207671 -0.11354724 -0.028484106 0.11512303 -0.040451258 0.11614513 -0.075174809
+		 -0.11433512 0.0059835762 0.11433512 -0.0059835762 -0.11512303 0.040451244 0.11354727
+		 0.028484099 -0.11614513 0.075174823 0.11252511 0.063207678 0.0035194755 0.030500054
+		 0.0018638968 0.00022616982 -0.0018638968 -0.00022616982 -0.00020831823 0.030047715
+		 0.00020831823 -0.030047685 -0.0035194755 -0.030500054 0.0053266585 0.058299929 0.0015988648
+		 0.057847559 -0.0015988648 -0.057847589 -0.0053266585 -0.058299959 0.020859003 0.11704689
+		 -0.0041310936 -0.11616357 -0.020859003 -0.11704688 0.0041310936 0.11616355 -0.020858988
+		 -0.11704682 0.0041310936 0.11616349 0.020858988 0.11704683 -0.0041310936 -0.11616352
+		 -0.0078934133 -0.058690488 -0.0048246235 -0.030786753 -0.00079810619 -0.029951215
+		 -0.003866896 -0.057854891 -0.0020132512 -0.00041776896 0.0020132512 0.00041776896
+		 0.00079810619 0.029951215 0.0048246235 0.030786812 0.003866896 0.057854891 0.0078934133
+		 0.058690429 0.11920133 0.080084682 0.116438 0.051666498 -0.11124685 0.008675158 -0.10848355
+		 0.037093341 0.11384246 0.0214957 -0.11384244 -0.0214957 0.11124685 -0.008675158 -0.11643802
+		 -0.051666498 0.10848358 -0.037093341 -0.11920132 -0.080084682;
+createNode polyLayoutUV -n "polyLayoutUV10";
+	rename -uid "1DEB1517-4539-F5B9-8D27-32BAA8072F00";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:51]";
+	setAttr ".fr" no;
+	setAttr ".l" 0;
+	setAttr ".ps" 0.20000000298023224;
+	setAttr ".sc" 0;
+	setAttr ".dl" yes;
+	setAttr ".rbf" 3;
+	setAttr ".lm" 1;
+createNode polyTweakUV -n "polyTweakUV82";
+	rename -uid "2FB8A2FE-4E81-AB59-48DF-E6976FF25073";
+	setAttr ".uopa" yes;
+	setAttr -s 136 ".uvtk[0:135]" -type "float2" -0.67241317 -0.12299588 -0.67240828
+		 -0.28898895 -0.44618854 -0.28898227 -0.44619349 -0.12298924 -0.67240816 -0.29332507
+		 -0.44618839 -0.29331842 -0.4375906 0.21437484 -0.43758571 0.048381776 -0.211366 0.048388392
+		 -0.21137089 0.21438146 -0.21137097 0.21871758 -0.43759072 0.21871096 0.42187625 -0.056675762
+		 0.25893414 -0.056644797 0.25893337 -0.06056878 0.42187551 -0.060599655 0.42183405
+		 -0.27927777 0.4218334 -0.2828851 0.42375046 -0.28288546 0.42379335 -0.05667612 0.25889122
+		 -0.2828542 0.25889188 -0.27924687 0.64451945 0.20212024 0.4815771 0.2021032 0.48157752
+		 0.1981793 0.64451993 0.19819635 0.48160067 -0.024106443 0.48160031 -0.02049914 0.47966
+		 0.20210302 0.47968358 -0.024106711 0.64454311 -0.024089485 0.64454269 -0.020482123
+		 0.55878615 0.4170047 0.55731481 0.42036843 0.55568206 0.41993916 0.55801404 0.4156045
+		 0.55731547 0.42373189 0.55559397 0.42373222 0.6002968 0.41699678 0.60029644 0.41505527
+		 0.55731606 0.42709535 0.55568355 0.42752528 0.60140103 0.41505507 0.6007852 0.41699669
+		 0.55878866 0.43045855 0.55801713 0.43185908 0.60029936 0.43045062 0.60029972 0.43239212
+		 0.6007877 0.4304505 0.60140431 0.43239191 0.42341614 0.56237698 0.42194375 0.55901372
+		 0.42271543 0.55761319 0.42504877 0.56194717 0.38043302 0.55901903 0.38043278 0.55707753
+		 0.42341661 0.56574047 0.42513815 0.56574023 0.37994462 0.55901909 0.37932819 0.55707765
+		 0.423417 0.5691039 0.42504972 0.56953335 0.42194548 0.57246757 0.42271751 0.57386786
+		 0.38043475 0.57247287 0.38043499 0.57441437 0.3793304 0.57441455 0.37994635 0.57247293
+		 0.32398844 -0.48782694 0.32398534 -0.44607288 0.32062197 -0.44754505 0.32062507 -0.48905569
+		 0.32735187 -0.4878267 0.32734877 -0.44607261 0.33071536 -0.48782644 0.3307122 -0.44607237
+		 0.33407581 -0.44754407 0.33407885 -0.48905471 -0.012952805 -0.67045218 -0.016316235
+		 -0.67168069 -0.016316056 -0.71343476 -0.012952626 -0.71196282 -0.019679666 -0.67168069
+		 -0.019679546 -0.71343476 -0.023043156 -0.67168069 -0.023042977 -0.71343482 -0.026406586
+		 -0.67045224 -0.026406467 -0.71196282 -0.39047244 0.67926073 -0.39047262 0.67639357
+		 -0.35690343 0.67639172 -0.35690328 0.67925888 -0.39047274 0.67418343 -0.35690355
+		 0.67418158 -0.39047286 0.67197335 -0.35690367 0.67197144 -0.39047301 0.66910613 -0.35690382
+		 0.66910428 0.15161148 -0.34929413 0.15161175 -0.34767348 0.15116894 -0.34767342 0.1511687
+		 -0.34929407 0.15161198 -0.34605283 0.15116921 -0.34605277 0.15161121 -0.35106319
+		 0.15116838 -0.3510631 0.15161231 -0.34428376 0.15116948 -0.3442837 0.79618526 0.33603805
+		 0.79618752 0.30752754 0.79719526 0.3075276 0.79719299 0.33603817 0.82573819 -0.18403983
+		 0.82573593 -0.15552926 0.82472813 -0.15552932 0.8247304 -0.18403992 0.42860478 -0.63600355
+		 0.43037316 -0.63601828 0.43037719 -0.63553679 0.4286088 -0.63552207 0.43199319 -0.63603175
+		 0.43199718 -0.63555026 0.43361324 -0.63604522 0.4336172 -0.63556373 0.43538162 -0.63605994
+		 0.43538558 -0.63557845 0.40013975 0.1950025 0.40013987 0.19654012 0.37621742 0.19654202
+		 0.37621731 0.1950044 0.40013999 0.1979844 0.37621751 0.1979863 0.40014011 0.19942874
+		 0.3762176 0.19943064 0.40014023 0.20096636 0.37621772 0.20096827;
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "44548B57-4B5F-CD4B-1B23-83A2FA449D7C";
+	rename -uid "72C8464C-4249-0502-6AF0-D1B5BEC4677A";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
 	setAttr ".tgi[0].vl" -type "double2" -7667.8568381638906 -1384.7363395333446 ;
 	setAttr ".tgi[0].vh" -type "double2" -5619.0473957667391 -67.644555135175978 ;
@@ -85019,7 +86509,7 @@ select -ne :initialShadingGroup;
 	setAttr -cb on ".ihi";
 	setAttr -av -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 53 ".dsm";
+	setAttr -s 56 ".dsm";
 	setAttr -k on ".mwc";
 	setAttr -cb on ".an";
 	setAttr -cb on ".il";
@@ -85042,6 +86532,7 @@ select -ne :initialParticleSE;
 	setAttr -cb on ".fo";
 	setAttr -cb on ".epo";
 	setAttr ".ro" yes;
+select -ne :initialMaterialInfo;
 select -ne :defaultRenderGlobals;
 	addAttr -ci true -h true -sn "dss" -ln "defaultSurfaceShader" -dt "string";
 	setAttr ".ren" -type "string" "arnold";
@@ -85310,9 +86801,8 @@ connectAttr "polyCylinder4.out" "soft_chair_arm_rShape.i";
 connectAttr "polyCube5.out" "pCubeShape2.i";
 connectAttr "polyCube6.out" "pCubeShape11.i";
 connectAttr "polySplit47.out" "soft_chair_base1Shape.i";
-connectAttr "polySplit53.out" "pCubeShape16.i";
-connectAttr "sweepMeshCreator2.outMeshArray[0]" "flower_stemShape.i";
-connectAttr "polySplitRing10.out" "flower_centerShape.i";
+connectAttr "polyTweakUV76.out" "book_normalShape.i";
+connectAttr "polyTweakUV76.uvtk[0]" "book_normalShape.uvst[0].uvtw";
 connectAttr "polyCube7.out" "pCubeShape17.i";
 connectAttr "polySplit56.out" "pCubeShape18.i";
 connectAttr "polyProjectCurve1.oc" "polyProjectionCurve1.cr";
@@ -85361,6 +86851,7 @@ connectAttr "set9.mwc" "flower_petal_shape3Shape.iog.og[3].gco";
 connectAttr "groupId179.id" "flower_petal_shape3Shape.iog.og[4].gid";
 connectAttr ":initialShadingGroup.mwc" "flower_petal_shape3Shape.iog.og[4].gco";
 connectAttr "groupId180.id" "flower_petal_shape3Shape.ciog.cog[0].cgid";
+connectAttr "sweepMeshCreator2.outMeshArray[0]" "flower_stemShape.i";
 connectAttr "groupParts55.og" "petals_group_1Shape.i";
 connectAttr "groupId185.id" "petals_group_1Shape.iog.og[0].gid";
 connectAttr "set6.mwc" "petals_group_1Shape.iog.og[0].gco";
@@ -85376,6 +86867,13 @@ connectAttr "set9.mwc" "petals_group_2Shape.iog.og[1].gco";
 connectAttr "groupId191.id" "petals_group_2Shape.iog.og[2].gid";
 connectAttr ":initialShadingGroup.mwc" "petals_group_2Shape.iog.og[2].gco";
 connectAttr "groupId192.id" "petals_group_2Shape.ciog.cog[1].cgid";
+connectAttr "polySplitRing10.out" "flower_centerShape.i";
+connectAttr "polyTweakUV78.out" "book_tall_thin_variantShape.i";
+connectAttr "polyTweakUV78.uvtk[0]" "book_tall_thin_variantShape.uvst[0].uvtw";
+connectAttr "polyTweakUV80.out" "book_normal_thinShape.i";
+connectAttr "polyTweakUV80.uvtk[0]" "book_normal_thinShape.uvst[0].uvtw";
+connectAttr "polyTweakUV82.out" "book_small_wideShape.i";
+connectAttr "polyTweakUV82.uvtk[0]" "book_small_wideShape.uvst[0].uvtw";
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "lambert1SG.message" ":defaultLightSet.message";
@@ -86703,39 +88201,21 @@ connectAttr "polySplit43.out" "polySplit44.ip";
 connectAttr "polySplit44.out" "polySplit45.ip";
 connectAttr "polySplit45.out" "polySplit46.ip";
 connectAttr "polySplit46.out" "polySplit47.ip";
-connectAttr "polySurfaceShape63.o" "polyExtrudeFace76.ip";
-connectAttr "pCubeShape16.wm" "polyExtrudeFace76.mp";
+connectAttr "|book_normal|polySurfaceShape63.o" "polyExtrudeFace76.ip";
+connectAttr "book_normalShape.wm" "polyExtrudeFace76.mp";
 connectAttr "polyExtrudeFace76.out" "polyExtrudeFace77.ip";
-connectAttr "pCubeShape16.wm" "polyExtrudeFace77.mp";
+connectAttr "book_normalShape.wm" "polyExtrudeFace77.mp";
 connectAttr "polyTweak45.out" "polySmartExtrude2.ip";
-connectAttr "pCubeShape16.wm" "polySmartExtrude2.mp";
+connectAttr "book_normalShape.wm" "polySmartExtrude2.mp";
 connectAttr "polyExtrudeFace77.out" "polyTweak45.ip";
 connectAttr "polySmartExtrude2.out" "polySmartExtrude3.ip";
-connectAttr "pCubeShape16.wm" "polySmartExtrude3.mp";
+connectAttr "book_normalShape.wm" "polySmartExtrude3.mp";
 connectAttr "polySmartExtrude3.out" "polySplit48.ip";
 connectAttr "polySplit48.out" "polySplit49.ip";
 connectAttr "polySplit49.out" "polySplit50.ip";
 connectAttr "polySplit50.out" "polySplit51.ip";
 connectAttr "polySplit51.out" "polySplit52.ip";
 connectAttr "polySplit52.out" "polySplit53.ip";
-connectAttr "curveShape4.ws" "sweepMeshCreator2.inCurveArray[0]";
-connectAttr "polyCylinder5.out" "polySplitRing8.ip";
-connectAttr "flower_centerShape.wm" "polySplitRing8.mp";
-connectAttr "polySplitRing8.out" "polySplitRing9.ip";
-connectAttr "flower_centerShape.wm" "polySplitRing9.mp";
-connectAttr "polyTweak46.out" "polyDelEdge4.ip";
-connectAttr "polySplitRing9.out" "polyTweak46.ip";
-connectAttr "polyTweak47.out" "polySplit54.ip";
-connectAttr "polyDelEdge4.out" "polyTweak47.ip";
-connectAttr "polySplit54.out" "polySplit55.ip";
-connectAttr "polyTweak48.out" "polySplitRing10.ip";
-connectAttr "flower_centerShape.wm" "polySplitRing10.mp";
-connectAttr "polySplit55.out" "polyTweak48.ip";
-connectAttr "pCubeShape17.o" "polySplit56.ip";
-connectAttr "pCubeShape18.o" "polyProjectCurve1.ims";
-connectAttr "pCubeShape18.wm" "polyProjectCurve1.imt";
-connectAttr "pCubeShape18.o" "polySplit57.ip";
-connectAttr "polyProjectCurve1.cps[0]" "polySplit57.sps[0]";
 connectAttr "groupId161.msg" "set6.gn" -na;
 connectAttr "groupId165.msg" "set6.gn" -na;
 connectAttr "groupId169.msg" "set6.gn" -na;
@@ -86751,11 +88231,6 @@ connectAttr "petals_group_1Shape.iog.og[0]" "set6.dsm" -na;
 connectAttr "petals_group_1Shape.ciog.cog[0]" "set6.dsm" -na;
 connectAttr "petals_group_2Shape.iog.og[0]" "set6.dsm" -na;
 connectAttr "petals_group_2Shape.ciog.cog[1]" "set6.dsm" -na;
-connectAttr "polySplit57.out" "groupParts48.ig";
-connectAttr "groupId161.id" "groupParts48.gi";
-connectAttr "groupParts48.og" "componentTagBase1.ig";
-connectAttr "componentTagBase1.og" "deleteComponent7.ig";
-connectAttr "deleteComponent7.og" "polyDelEdge5.ip";
 connectAttr "groupId162.msg" "set7.gn" -na;
 connectAttr "groupId166.msg" "set7.gn" -na;
 connectAttr "groupId170.msg" "set7.gn" -na;
@@ -86764,9 +88239,6 @@ connectAttr "flower_petal_shapeShape.iog.og[1]" "set7.dsm" -na;
 connectAttr "flower_petal_shape1Shape.iog.og[1]" "set7.dsm" -na;
 connectAttr "flower_petal_shape2Shape.iog.og[1]" "set7.dsm" -na;
 connectAttr "flower_petal_shape3Shape.iog.og[1]" "set7.dsm" -na;
-connectAttr "polyDelEdge5.out" "groupParts49.ig";
-connectAttr "groupId162.id" "groupParts49.gi";
-connectAttr "groupParts49.og" "deleteComponent8.ig";
 connectAttr "groupId163.msg" "set8.gn" -na;
 connectAttr "groupId167.msg" "set8.gn" -na;
 connectAttr "groupId171.msg" "set8.gn" -na;
@@ -86775,9 +88247,6 @@ connectAttr "flower_petal_shapeShape.iog.og[2]" "set8.dsm" -na;
 connectAttr "flower_petal_shape1Shape.iog.og[2]" "set8.dsm" -na;
 connectAttr "flower_petal_shape2Shape.iog.og[2]" "set8.dsm" -na;
 connectAttr "flower_petal_shape3Shape.iog.og[2]" "set8.dsm" -na;
-connectAttr "deleteComponent8.og" "groupParts50.ig";
-connectAttr "groupId163.id" "groupParts50.gi";
-connectAttr "groupParts50.og" "deleteComponent9.ig";
 connectAttr "groupId164.msg" "set9.gn" -na;
 connectAttr "groupId168.msg" "set9.gn" -na;
 connectAttr "groupId172.msg" "set9.gn" -na;
@@ -86790,11 +88259,41 @@ connectAttr "flower_petal_shape2Shape.iog.og[3]" "set9.dsm" -na;
 connectAttr "flower_petal_shape3Shape.iog.og[3]" "set9.dsm" -na;
 connectAttr "petals_group_1Shape.iog.og[1]" "set9.dsm" -na;
 connectAttr "petals_group_2Shape.iog.og[1]" "set9.dsm" -na;
+connectAttr "polyCylinder5.out" "polySplitRing8.ip";
+connectAttr "flower_centerShape.wm" "polySplitRing8.mp";
+connectAttr "polySplitRing8.out" "polySplitRing9.ip";
+connectAttr "flower_centerShape.wm" "polySplitRing9.mp";
+connectAttr "polySplitRing9.out" "polyTweak46.ip";
+connectAttr "polyTweak46.out" "polyDelEdge4.ip";
+connectAttr "polyDelEdge4.out" "polyTweak47.ip";
+connectAttr "polyTweak47.out" "polySplit54.ip";
+connectAttr "polySplit54.out" "polySplit55.ip";
+connectAttr "polySplit55.out" "polyTweak48.ip";
+connectAttr "polyTweak48.out" "polySplitRing10.ip";
+connectAttr "flower_centerShape.wm" "polySplitRing10.mp";
+connectAttr "pCubeShape18.o" "polyProjectCurve1.ims";
+connectAttr "pCubeShape18.wm" "polyProjectCurve1.imt";
+connectAttr "pCubeShape17.o" "polySplit56.ip";
+connectAttr "pCubeShape18.o" "polySplit57.ip";
+connectAttr "polyProjectCurve1.cps[0]" "polySplit57.sps[0]";
+connectAttr "polySplit57.out" "groupParts48.ig";
+connectAttr "groupId161.id" "groupParts48.gi";
+connectAttr "groupParts48.og" "componentTagBase1.ig";
+connectAttr "componentTagBase1.og" "deleteComponent7.ig";
+connectAttr "deleteComponent7.og" "polyDelEdge5.ip";
+connectAttr "polyDelEdge5.out" "groupParts49.ig";
+connectAttr "groupId162.id" "groupParts49.gi";
+connectAttr "groupParts49.og" "deleteComponent8.ig";
+connectAttr "deleteComponent8.og" "groupParts50.ig";
+connectAttr "groupId163.id" "groupParts50.gi";
+connectAttr "groupParts50.og" "deleteComponent9.ig";
 connectAttr "deleteComponent9.og" "groupParts51.ig";
 connectAttr "groupId164.id" "groupParts51.gi";
 connectAttr "groupParts51.og" "deleteComponent10.ig";
 connectAttr "deleteComponent10.og" "polyExtrudeFace79.ip";
 connectAttr "flower_petal_shapeShape.wm" "polyExtrudeFace79.mp";
+connectAttr "polyExtrudeFace79.out" "groupParts52.ig";
+connectAttr "groupId181.id" "groupParts52.gi";
 connectAttr "flower_petal_shape2Shape.o" "polyUnite1.ip[0]";
 connectAttr "flower_petal_shape3Shape.o" "polyUnite1.ip[1]";
 connectAttr "flower_petal_shapeShape.o" "polyUnite1.ip[2]";
@@ -86803,14 +88302,50 @@ connectAttr "flower_petal_shape2Shape.wm" "polyUnite1.im[0]";
 connectAttr "flower_petal_shape3Shape.wm" "polyUnite1.im[1]";
 connectAttr "flower_petal_shapeShape.wm" "polyUnite1.im[2]";
 connectAttr "flower_petal_shape1Shape.wm" "polyUnite1.im[3]";
-connectAttr "polyExtrudeFace79.out" "groupParts52.ig";
-connectAttr "groupId181.id" "groupParts52.gi";
-connectAttr "polyUnite1.out" "groupParts53.ig";
-connectAttr "groupId185.id" "groupParts53.gi";
-connectAttr "groupParts53.og" "groupParts54.ig";
-connectAttr "groupId186.id" "groupParts54.gi";
 connectAttr "groupParts54.og" "groupParts55.ig";
 connectAttr "groupId187.id" "groupParts55.gi";
+connectAttr "groupParts53.og" "groupParts54.ig";
+connectAttr "groupId186.id" "groupParts54.gi";
+connectAttr "polyUnite1.out" "groupParts53.ig";
+connectAttr "groupId185.id" "groupParts53.gi";
+connectAttr "curveShape4.ws" "sweepMeshCreator2.inCurveArray[0]";
+connectAttr "polySplit53.out" "polyTweakUV69.ip";
+connectAttr "polyTweakUV69.out" "polyLayoutUV3.ip";
+connectAttr "polyLayoutUV3.out" "polyTweakUV70.ip";
+connectAttr "polyTweakUV70.out" "polyMapCut20.ip";
+connectAttr "polyMapCut20.out" "polyTweakUV71.ip";
+connectAttr "polyTweakUV71.out" "polyLayoutUV4.ip";
+connectAttr "polyLayoutUV4.out" "polyTweakUV72.ip";
+connectAttr "polyTweakUV72.out" "polyLayoutUV5.ip";
+connectAttr "polyLayoutUV5.out" "polyLayoutUV6.ip";
+connectAttr "polyLayoutUV6.out" "polyTweakUV73.ip";
+connectAttr "polyTweakUV73.out" "polyMapCut21.ip";
+connectAttr "polyMapCut21.out" "polyMapCut22.ip";
+connectAttr "polyMapCut22.out" "polyTweakUV74.ip";
+connectAttr "polyTweakUV74.out" "polyMapDel14.ip";
+connectAttr "polyMapDel14.out" "polyAutoProj11.ip";
+connectAttr "book_normalShape.wm" "polyAutoProj11.mp";
+connectAttr "polyAutoProj11.out" "polyTweakUV75.ip";
+connectAttr "polyTweakUV75.out" "polyLayoutUV7.ip";
+connectAttr "polyLayoutUV7.out" "polyTweakUV76.ip";
+connectAttr "polySurfaceShape64.o" "polyMapDel15.ip";
+connectAttr "polyMapDel15.out" "polyAutoProj12.ip";
+connectAttr "book_tall_thin_variantShape.wm" "polyAutoProj12.mp";
+connectAttr "polyAutoProj12.out" "polyTweakUV77.ip";
+connectAttr "polyTweakUV77.out" "polyLayoutUV8.ip";
+connectAttr "polyLayoutUV8.out" "polyTweakUV78.ip";
+connectAttr "polySurfaceShape65.o" "polyMapDel16.ip";
+connectAttr "polyMapDel16.out" "polyAutoProj13.ip";
+connectAttr "book_normal_thinShape.wm" "polyAutoProj13.mp";
+connectAttr "polyAutoProj13.out" "polyTweakUV79.ip";
+connectAttr "polyTweakUV79.out" "polyLayoutUV9.ip";
+connectAttr "polyLayoutUV9.out" "polyTweakUV80.ip";
+connectAttr "polySurfaceShape66.o" "polyMapDel17.ip";
+connectAttr "polyMapDel17.out" "polyAutoProj14.ip";
+connectAttr "book_small_wideShape.wm" "polyAutoProj14.mp";
+connectAttr "polyAutoProj14.out" "polyTweakUV81.ip";
+connectAttr "polyTweakUV81.out" "polyLayoutUV10.ip";
+connectAttr "polyLayoutUV10.out" "polyTweakUV82.ip";
 connectAttr "bookshelf_doorframe_mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
 		;
 connectAttr "lambert3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
@@ -86937,7 +88472,7 @@ connectAttr "pCubeShape12.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "soft_chair_base1Shape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "soft_chair_arm_l1Shape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "soft_chair_arm_r1Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape16.iog" ":initialShadingGroup.dsm" -na;
+connectAttr "book_normalShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "flower_vaseShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "flower_stemShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "flower_centerShape.iog" ":initialShadingGroup.dsm" -na;
@@ -86957,6 +88492,9 @@ connectAttr "flower_petal_shape1Shape.ciog.cog[0]" ":initialShadingGroup.dsm" -n
 		;
 connectAttr "petals_group_1Shape.iog.og[2]" ":initialShadingGroup.dsm" -na;
 connectAttr "petals_group_2Shape.iog.og[2]" ":initialShadingGroup.dsm" -na;
+connectAttr "book_tall_thin_variantShape.iog" ":initialShadingGroup.dsm" -na;
+connectAttr "book_normal_thinShape.iog" ":initialShadingGroup.dsm" -na;
+connectAttr "book_small_wideShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "groupId15.msg" ":initialShadingGroup.gn" -na;
 connectAttr "groupId16.msg" ":initialShadingGroup.gn" -na;
 connectAttr "groupId21.msg" ":initialShadingGroup.gn" -na;

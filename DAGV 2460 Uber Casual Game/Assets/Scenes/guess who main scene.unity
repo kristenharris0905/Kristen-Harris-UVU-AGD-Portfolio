@@ -2662,7 +2662,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameBoard
   winning_tile_name: 
-  BotPlayer: {fileID: 557006925}
+  BotPlayer: {fileID: 0}
   playerTile1: {fileID: 3639057488256104362}
   playerTile2: {fileID: 883844398550625706}
   playerTile3: {fileID: 2351604082021270578}

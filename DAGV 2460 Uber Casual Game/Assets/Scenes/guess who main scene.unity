@@ -1580,15 +1580,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 8729b66c33f4dc646a17af345b4d037e, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.11088602
+      value: 0.01
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8729b66c33f4dc646a17af345b4d037e, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.11088602
+      value: 0.01
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8729b66c33f4dc646a17af345b4d037e, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.11088602
+      value: 0.01
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8729b66c33f4dc646a17af345b4d037e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1596,7 +1596,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8729b66c33f4dc646a17af345b4d037e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.16
+      value: 0.66
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8729b66c33f4dc646a17af345b4d037e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1629,6 +1629,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 8729b66c33f4dc646a17af345b4d037e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8729b66c33f4dc646a17af345b4d037e, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8729b66c33f4dc646a17af345b4d037e, type: 3}
       propertyPath: m_Name
@@ -2133,6 +2137,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: player_tile_4
       objectReference: {fileID: 0}
+    - target: {fileID: 6355810532680845095, guid: bee4e594c535d614c96f9e2f7357e1b1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d14e5a4d794cdf2439b63563e58fa434, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2190,6 +2198,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: player_tile_3
       objectReference: {fileID: 0}
+    - target: {fileID: 6355810532680845095, guid: bee4e594c535d614c96f9e2f7357e1b1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9eeaf91b24bae0446a5cfa02e858231b, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2255,6 +2267,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: player_tile_1
       objectReference: {fileID: 0}
+    - target: {fileID: 6355810532680845095, guid: bee4e594c535d614c96f9e2f7357e1b1, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6355810532680845095, guid: bee4e594c535d614c96f9e2f7357e1b1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 84f7ef86e26b67f4ca9ebbd26df96589, type: 2}
+    - target: {fileID: 6355810532680845095, guid: bee4e594c535d614c96f9e2f7357e1b1, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 84f7ef86e26b67f4ca9ebbd26df96589, type: 2}
     - target: {fileID: 8607257598303463192, guid: bee4e594c535d614c96f9e2f7357e1b1, type: 3}
       propertyPath: testingnewthing.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -2472,6 +2496,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: player_tile_5
       objectReference: {fileID: 0}
+    - target: {fileID: 6355810532680845095, guid: bee4e594c535d614c96f9e2f7357e1b1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9324796336b94f747b23122c5d58c2cb, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2529,6 +2557,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: player_tile_6
       objectReference: {fileID: 0}
+    - target: {fileID: 6355810532680845095, guid: bee4e594c535d614c96f9e2f7357e1b1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 041bebaad84a20d4ca13835f438ad8b6, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2662,7 +2694,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameBoard
   winning_tile_name: 
-  BotPlayer: {fileID: 0}
+  BotPlayer: {fileID: 557006925}
   playerTile1: {fileID: 3639057488256104362}
   playerTile2: {fileID: 883844398550625706}
   playerTile3: {fileID: 2351604082021270578}
@@ -2819,6 +2851,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: player_tile_2
       objectReference: {fileID: 0}
+    - target: {fileID: 6355810532680845095, guid: bee4e594c535d614c96f9e2f7357e1b1, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6355810532680845095, guid: bee4e594c535d614c96f9e2f7357e1b1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: dd9ccd3b62705c847a7e7700be5ee154, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
